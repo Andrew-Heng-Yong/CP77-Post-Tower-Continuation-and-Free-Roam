@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "packed": {
+    "depot": "towercontinued\\nomad_camp\\relocated_services.questphase",
+    "archive": "C2D99DF574BB5546CCBF3FADAEC2F3EA0DE40AF1BDA316AD950BC1D6E37B3DEC",
+    "xl": "3A5CCED94F5092D93A87CD1160B80D14A2889A3109171AC1FFA013ED59F2B0DE",
+    "owner": "3CC671BF130845C0DD5623C6937259D98863AF32FC3D6A9AA6C5F05BE78D1A52",
+    "preserved": 1779,
+    "members": 1780,
+    "xl_addition": "    - path: towercontinued\\nomad_camp\\relocated_services.questphase\r\n      parent: ep1\\quest\\ep1.quest\r\n      input:\r\n        node: [1]\r\n        socket: Out\r\n"
+  },
+  "registration": {
+    "files": 61,
+    "all_phases": 912,
+    "ep1_registrations": 835,
+    "native_ids": 5,
+    "camp_id": 4842
+  },
+  "archive_providers": 142,
+  "source_member_matches": 193,
+  "save_fixtures": {
+    "ManualSave-32": {
+      "sha256": "7C2EC5BC0FA8612B07722813412229BB2C415B495F1A475D993D6F0FA15685A0",
+      "tower_journal": 3,
+      "admitted": true
+    },
+    "AutoSave-13": {
+      "sha256": "562A1ADF86211C083B06F42436E024546136931CBC1EA8D54A9158EC9D95F35B",
+      "tower_journal": 3,
+      "admitted": true
+    },
+    "ManualSave-31": {
+      "sha256": "2E0F3C99AF3E98601CFC6363BBC068635D0C50ABB32F8E81B2A57B056B02F43D",
+      "tower_journal": 2,
+      "admitted": false
+    }
+  },
+  "workspots": {
+    "leased adult": 8,
+    "exterior child": 12,
+    "exterior adult": 70
+  },
+  "retail": {
+    "gunsmith": "Vendors.bls_ina_se1_gunsmith_01",
+    "ripperdoc": "Vendors.bls_ina_se1_ripperdoc_01"
+  },
+  "baseline_manifest": "68047E16978357E716891B44F472A5A86B134E29160AC86B1A36F68CBD654C36",
+  "inputs": {
+    "work/package_01/readback.json": "3BD4E502D229788633D0F3F4D480E672BAABB897E7881BBDA79AEC74F41DDE71",
+    "work/package_01/packed.questphase.json": "16F958A81E194C8C1EB55BE6C1D69040EE4E4FEE3EBB752486ADFE85E48AAB53",
+    "work/save_checks.json": "4EEE590254C5BD9D2EAAB00A6010DFF319F9950430563B63290B924A65A6B3D9",
+    "work/inputs/providers.json": "D90D1A785C4A0E9E8AE7BB3A382D23E9B4B4F4E1F07E28A30ED4259674C5FE9B",
+    "work/switch_source.json": "A7C93C9CFE250588F2EA1EB44411AAABC6E137E3B268E58F4EECA12EB5009BB2"
+  },
+  "managed_files": 53,
+  "changed": [
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+      "bytes": 15106048,
+      "sha256": "C2D99DF574BB5546CCBF3FADAEC2F3EA0DE40AF1BDA316AD950BC1D6E37B3DEC"
+    },
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive.xl",
+      "bytes": 136376,
+      "sha256": "3A5CCED94F5092D93A87CD1160B80D14A2889A3109171AC1FFA013ED59F2B0DE"
+    }
+  ],
+  "gameplay": "PENDING"
+}

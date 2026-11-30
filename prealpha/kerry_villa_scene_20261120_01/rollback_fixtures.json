@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "candidate": "4C1F5055345F6B0F5E69AA01AEE45039E89D8B161B8D43C31045CCA7115D10CB",
+  "rollback": "77702C7FB13CF464C5B5A1F163FFF834801D5677A7CFF0C07FD24AC01F19B784",
+  "cases": [
+    "restore the working trial",
+    "interrupt after replacement",
+    "refuse unrelated modification"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "cases": [
+    "installation and rollback",
+    "interrupted verification",
+    "unrecognized replacement"
+  ],
+  "baseline": "ED02C104FB1F2164D0358EB70BC1BB1B12C5E0E9792492C7F51D0584743C16DF",
+  "candidate": "B352CEF19095ABB484FF0BFA11C96DBCCA50F054B2DB62F6382356B04E1B73A2",
+  "saved_listener": "1/64078/3 node 3"
+}

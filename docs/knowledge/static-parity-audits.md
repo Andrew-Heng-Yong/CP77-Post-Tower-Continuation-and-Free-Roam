@@ -1,5 +1,7 @@
 # Static vanilla-parity auditing
 
+The [24 November installed entry audit](../../prealpha/quest_entry_audit_20261124_01/REPORT.md) reconciles the current R6.3 selection to 80 gigs and 80 side jobs, with a [title-by-title index](../../prealpha/quest_entry_audit_20261124_01/ENTRIES.md). It covers how entries become visible and records the Voodoo Treasure and Bartmoss findings. Qualification of complete quest lifecycles, rewards and arbitrary in-progress saves remains open.
+
 ## A1 — Existing verified building blocks
 
 **Status:** component mechanisms are recorded; a comprehensive current quest-restoration auditor is **not built** by this documentation task.

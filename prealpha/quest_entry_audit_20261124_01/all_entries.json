@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "07_nc_underground",
+    "title": "The Beast in Me",
+    "family": "base side job",
+    "entry": "Incoming Claire call begins story hook; native race stage SMS occurs later within the one SQ024 owner.",
+    "journal": "quests/meta/07_nc_underground",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq002_veterans",
+    "title": "Gun Music",
+    "family": "base side job",
+    "entry": "World nomad encounter; Carol outcome SMS.",
+    "journal": "quests/minor_quest/mq002_veterans",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq003_orbitals",
+    "title": "Space Oddity",
+    "family": "base side job",
+    "entry": "World encounter / terminal investigation.",
+    "journal": "quests/minor_quest/mq003_orbitals",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq005_alley",
+    "title": "Only Pain",
+    "family": "base side job",
+    "entry": "World alley encounter.",
+    "journal": "quests/minor_quest/mq005_alley",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq006_rollercoaster",
+    "title": "Love Rollercoaster",
+    "family": "base side job",
+    "entry": "World encounter and Jean introduction; no initial phone message requirement. Repeatable coaster owner must release its lease before story ownership.",
+    "journal": "quests/minor_quest/mq006_rollercoaster",
+    "registered_before_ending": null,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq007_smartgun",
+    "title": "Machine Gun",
+    "family": "base side job",
+    "entry": "World loot/weapon conversation.",
+    "journal": "quests/minor_quest/mq007_smartgun",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq008_party",
+    "title": "Stadium Love",
+    "family": "base side job",
+    "entry": "World party conversation.",
+    "journal": "quests/minor_quest/mq008_party",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq010_barry",
+    "title": "Happy Together",
+    "family": "base side job",
+    "entry": "World/neighbor conversation starts the job; native timed return and outcome gates remain. No initial phone controller is indicated.",
+    "journal": "quests/minor_quest/mq010_barry",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq011_wilson",
+    "title": "Shoot to Thrill",
+    "family": "base side job",
+    "entry": "Wilson hook call / text branch.",
+    "journal": "quests/minor_quest/mq011_wilson",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq012_stud",
+    "title": "Burning Desire/Night Moves",
+    "family": "base side job",
+    "entry": "World Stud interaction; later callback.",
+    "journal": "quests/minor_quest/mq012_stud",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq013_punks",
+    "title": "A Day in the Life",
+    "family": "base side job",
+    "entry": "World vendor conversation.",
+    "journal": "quests/minor_quest/mq013_punks",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq015_wizardbook",
+    "title": "Spellbound",
+    "family": "base side job",
+    "entry": "Native Nix activation/in-person approach precedes the player-to-R3n0 call; Nix service phone-return support is a distinct conditional route.",
+    "journal": "quests/minor_quest/mq015_wizardbook",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq016_bartmoss",
+    "title": "KOLD MIRAGE",
+    "family": "base side job",
+    "entry": "World/freezer interaction with Nix service coordination.",
+    "journal": "quests/minor_quest/mq016_bartmoss",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq017_streetkid",
+    "title": "Small Man, Big Mouth",
+    "family": "base side job",
+    "entry": "Kirk call; native Streetkid gates.",
+    "journal": "quests/minor_quest/mq017_streetkid",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq018_writer",
+    "title": "Killing In The Name",
+    "family": "base side job",
+    "entry": "Message/website/contact investigation; Nancy calls later.",
+    "journal": "quests/minor_quest/mq018_writer",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq019_paparazzi",
+    "title": "Violence",
+    "family": "base side job",
+    "entry": "Lizzy introduction SMS and read acknowledgement start the journal hook; later player-to-Lizzy holocall is progression, not the start message.",
+    "journal": "quests/minor_quest/mq019_paparazzi",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq021_guide",
+    "title": "Fortunate Son",
+    "family": "base side job",
+    "entry": "World camp conversation; Bob outcome SMS.",
+    "journal": "quests/minor_quest/mq021_guide",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq022_ezekiel",
+    "title": "Ezekiel Saw the Wheel",
+    "family": "base side job",
+    "entry": "World diner encounter.",
+    "journal": "quests/minor_quest/mq022_ezekiel",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq024_sandra",
+    "title": "Full Disclosure",
+    "family": "base side job",
+    "entry": "Sandra initial message; later player outgoing call.",
+    "journal": "quests/minor_quest/mq024_sandra",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq025_02_kabuki",
+    "title": "Beat on the Brat: Kabuki",
+    "family": "base side job",
+    "entry": "Fred/tutorial and native boxing parent produce the fight journal branches; SMS (including Pacifica delay) is later parent-owned progression, not a missing incoming start-call controller.",
+    "journal": "quests/minor_quest/mq025_02_kabuki",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq025_03_arroyo",
+    "title": "Beat on the Brat: Arroyo",
+    "family": "base side job",
+    "entry": "Fred/tutorial and native boxing parent produce the fight journal branches; SMS (including Pacifica delay) is later parent-owned progression, not a missing incoming start-call controller.",
+    "journal": "quests/minor_quest/mq025_03_arroyo",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq025_05_glen",
+    "title": "Beat on the Brat: The Glen",
+    "family": "base side job",
+    "entry": "Fred/tutorial and native boxing parent produce the fight journal branches; SMS (including Pacifica delay) is later parent-owned progression, not a missing incoming start-call controller.",
+    "journal": "quests/minor_quest/mq025_05_glen",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq025_06_pacifica",
+    "title": "Beat on the Brat: Pacifica",
+    "family": "base side job",
+    "entry": "Fred/tutorial and native boxing parent produce the fight journal branches; SMS (including Pacifica delay) is later parent-owned progression, not a missing incoming start-call controller.",
+    "journal": "quests/minor_quest/mq025_06_pacifica",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq025_07_fight_club",
+    "title": "Beat on the Brat: Rancho Coronado",
+    "family": "base side job",
+    "entry": "Fred/tutorial and native boxing parent produce the fight journal branches; SMS (including Pacifica delay) is later parent-owned progression, not a missing incoming start-call controller.",
+    "journal": "quests/minor_quest/mq025_07_fight_club",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq025_psycho_brawl",
+    "title": "Beat on the Brat",
+    "family": "base side job",
+    "entry": "Fred/tutorial and native boxing parent produce the fight journal branches; SMS (including Pacifica delay) is later parent-owned progression, not a missing incoming start-call controller.",
+    "journal": "quests/minor_quest/mq025_psycho_brawl",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq028_stalker",
+    "title": "Every Breath You Take",
+    "family": "base side job",
+    "entry": "Blue Moon call before later quest activity.",
+    "journal": "quests/minor_quest/mq028_stalker",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq029_tourist",
+    "title": "The Highwayman",
+    "family": "base side job",
+    "entry": "World investigation.",
+    "journal": "quests/minor_quest/mq029_tourist",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq030_melisa",
+    "title": "Bullets",
+    "family": "base side job",
+    "entry": "World shop encounter; Zane follow-up SMS.",
+    "journal": "quests/minor_quest/mq030_melisa",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq032_sacrum",
+    "title": "Sacrum Profanum / Losing My Religion",
+    "family": "base side job",
+    "entry": "World monk conversation.",
+    "journal": "quests/minor_quest/mq032_sacrum",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq035_ozob",
+    "title": "Send in the Clowns",
+    "family": "base side job",
+    "entry": "Message followed by player outgoing audio call.",
+    "journal": "quests/minor_quest/mq035_ozob",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq036_overload",
+    "title": "Sweet Dreams",
+    "family": "base side job",
+    "entry": "World interaction with Stefan.",
+    "journal": "quests/minor_quest/mq036_overload",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq037_brendan",
+    "title": "Coin Operated Boy",
+    "family": "base side job",
+    "entry": "World conversation chain.",
+    "journal": "quests/minor_quest/mq037_brendan",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq037_brendan_hooligan001",
+    "title": "Spray Paint",
+    "family": "base side job",
+    "entry": "World encounter inside Brendan chain.",
+    "journal": "quests/minor_quest/mq037_brendan_hooligan001",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq038_neweridentity",
+    "title": "Big in Japan",
+    "family": "base side job",
+    "entry": "World conversation/POI; later Dennis call.",
+    "journal": "quests/minor_quest/mq038_neweridentity",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq040_biosculpt",
+    "title": "Raymond Chandler Evening",
+    "family": "base side job",
+    "entry": "World/bar entry; Pepe/Cynthia calls later.",
+    "journal": "quests/minor_quest/mq040_biosculpt",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq041_corpo",
+    "title": "War Pigs",
+    "family": "base side job",
+    "entry": "Frank incoming holocall / rejected-call SMS alternative.",
+    "journal": "quests/minor_quest/mq041_corpo",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq042_nomad",
+    "title": "These Boots Are Made for Walkin'",
+    "family": "base side job",
+    "entry": "Vehicle GPS messages after native Nomad hook.",
+    "journal": "quests/minor_quest/mq042_nomad",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq044_jakes_vehicle",
+    "title": "Sex on Wheels",
+    "family": "base side job",
+    "entry": "Jake/El Capitan message invitation.",
+    "journal": "quests/minor_quest/mq044_jakes_vehicle",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq045_victor_debt",
+    "title": "Paid in Full",
+    "family": "base side job",
+    "entry": "In-person debt objective: native post-ripperdoc fact opens unpaid debt; no initial incoming phone call required.",
+    "journal": "quests/minor_quest/mq045_victor_debt",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq046_cave_vehicle",
+    "title": "Murk Man Returns Again Once More Forever",
+    "family": "base side job",
+    "entry": "World proximity/vehicle discovery.",
+    "journal": "quests/minor_quest/mq046_cave_vehicle",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq047_ad_vehicle",
+    "title": "Dressed to Kill",
+    "family": "base side job",
+    "entry": "World proximity/vehicle discovery.",
+    "journal": "quests/minor_quest/mq047_ad_vehicle",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq049_edgerunners",
+    "title": "Over the Edge",
+    "family": "base side job",
+    "entry": "World BD interaction followed by messages.",
+    "journal": "quests/minor_quest/mq049_edgerunners",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq050_ken_block_tribute",
+    "title": "I'm in Love with My Car",
+    "family": "base side job",
+    "entry": "World encounter / vehicle discovery.",
+    "journal": "quests/minor_quest/mq050_ken_block_tribute",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq058_semimaru_crystalcoat",
+    "title": "Where Eagles Dare",
+    "family": "base side job",
+    "entry": "Native vehicle-brand message/selection chain.",
+    "journal": "quests/minor_quest/mq058_semimaru_crystalcoat",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq059_freedom",
+    "title": "Freedom",
+    "family": "base side job",
+    "entry": "World encounter; messages during and after job.",
+    "journal": "quests/minor_quest/mq059_freedom",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq060_nitro",
+    "title": "Nitro (Youth Energy)",
+    "family": "base side job",
+    "entry": "Native website/location/AND prerequisites.",
+    "journal": "quests/minor_quest/mq060_nitro",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mq305_combat_zone_report",
+    "title": "Shot by Both Sides",
+    "family": "expansion side job",
+    "entry": "Dogtown’s first gig tier and Hands’ story conditions feed his briefing and the read-message objective.",
+    "journal": "ep1/quests/minor_quest/mq305_combat_zone_report",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "mq306_dumpster",
+    "title": "No Easy Way Out",
+    "family": "expansion side job",
+    "entry": "Dogtown’s first gig tier unlocks Coach Fred’s opening text. Its variant depends on V’s boxing history.",
+    "journal": "ep1/quests/minor_quest/mq306_dumpster",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "mws_se5_07",
+    "title": "Shape of a Pony",
+    "family": "base side job",
+    "entry": "Muamar/Porsche message and native purchase/investigation sequence; later replies and three/four-hour message timers stay inside the native owner.",
+    "journal": "quests/minor_quest/mws_se5_07",
+    "registered_before_ending": null,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "mws_wat_08_trauma_drama",
+    "title": "Career Opportunities",
+    "family": "base side job",
+    "entry": "Arcade leaderboard result produces manufacturer messages; position-one message/visited acknowledgement activates the job and website/reward progression.",
+    "journal": "quests/minor_quest/mws_wat_08_trauma_drama",
+    "registered_before_ending": null,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "q003_stout",
+    "title": "Venus in Furs",
+    "family": "base side job",
+    "entry": "Message invitation after preserved Pickup outcome.",
+    "journal": "quests/main_quest/prologue/q003_stout",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "q304_car_retrieval",
+    "title": "Moving Heat",
+    "family": "expansion side job",
+    "entry": "The q305 or q306 completion and the native content token lead to Ashley’s first message.",
+    "journal": "ep1/quests/minor_quest/q304_car_retrieval",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "q304_splinter_stash",
+    "title": "Voodoo Treasure",
+    "family": "expansion side job",
+    "entry": "Stash information can earn a remote objective. The restored owner additionally waits for the loaded, closed stash door.",
+    "journal": "ep1/quests/minor_quest/q304_splinter_stash",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "q305_postcontent",
+    "title": "This Corrosion",
+    "family": "expansion side job",
+    "entry": "Earn a haunted crafting spec, then follow the native contact and crafting path.",
+    "journal": "ep1/quests/main_quest/q305_postcontent",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "sq023_bd_passion",
+    "title": "There Is A Light That Never Goes Out",
+    "family": "base side job",
+    "entry": "Continuation of shared SQ023 owner.",
+    "journal": "quests/side_quest/sq023_bd_passion",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq023_hit_order",
+    "title": "Sinnerman",
+    "family": "base side job",
+    "entry": "Wakako call at native hook; Rachel later.",
+    "journal": "quests/side_quest/sq023_hit_order",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq023_real_passion",
+    "title": "They Won't Go When I Go",
+    "family": "base side job",
+    "entry": "Continuation of shared SQ023 owner.",
+    "journal": "quests/side_quest/sq023_real_passion",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq024_badlands_race",
+    "title": "The Beast in Me: Badlands",
+    "family": "base side job",
+    "entry": "Native SQ024 follow-up race stage; Claire SMS/read/reply and call availability are driven by preceding garage/race outcomes, not an independent fresh quest bootstrap.",
+    "journal": "quests/side_quest/sq024_badlands_race",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq024_city_race",
+    "title": "The Beast in Me: City Center",
+    "family": "base side job",
+    "entry": "Native SQ024 follow-up race stage; Claire SMS/read/reply and call availability are driven by preceding garage/race outcomes, not an independent fresh quest bootstrap.",
+    "journal": "quests/side_quest/sq024_city_race",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq024_santo_domingo_race",
+    "title": "The Beast in Me: Santo Domingo",
+    "family": "base side job",
+    "entry": "Native SQ024 follow-up race stage; Claire SMS/read/reply and call availability are driven by preceding garage/race outcomes, not an independent fresh quest bootstrap.",
+    "journal": "quests/side_quest/sq024_santo_domingo_race",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq024_the_big_race",
+    "title": "The Beast in Me: The Big Race",
+    "family": "base side job",
+    "entry": "Native SQ024 follow-up race stage; Claire SMS/read/reply and call availability are driven by preceding garage/race outcomes, not an independent fresh quest bootstrap.",
+    "journal": "quests/side_quest/sq024_the_big_race",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025_0_pickup",
+    "title": "Human Nature",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025_0_pickup",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025_compensation",
+    "title": "Tune Up",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025_compensation",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025_delamain",
+    "title": "Epistrophy",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025_delamain",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025b_delamain_insurgence",
+    "title": "Don't Lose Your Mind",
+    "family": "base side job",
+    "entry": "Message/call sequel after earned Epistrophy completion.",
+    "journal": "quests/side_quest/sq025b_delamain_insurgence",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c01_angry",
+    "title": "Epistrophy: Wellsprings",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c01_angry",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c02_sad",
+    "title": "Epistrophy: North Oak",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c02_sad",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c03_mean",
+    "title": "Epistrophy: Coastview",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c03_mean",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c04_manic",
+    "title": "Epistrophy: Rancho Coronado",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c04_manic",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c05_scared",
+    "title": "Epistrophy: Northside",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c05_scared",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c06_mean",
+    "title": "Epistrophy: Badlands",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c06_mean",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq025c07_suicidal",
+    "title": "Epistrophy: The Glen",
+    "family": "base side job",
+    "entry": "S25 native crash/reception/briefing starts Human Nature, Tune Up and Epistrophy; scan calls and found/returned messages are later native family progression. S22 only supports its exact existing scan seam.",
+    "journal": "quests/side_quest/sq025c07_suicidal",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq_q001_wakako",
+    "title": "The Gig",
+    "family": "base side job",
+    "entry": "Fresh native reward route and bounded already-paid cash-to-tattoo resume are separate. Resume intentionally omits earlier message/cash replay.",
+    "journal": "quests/side_quest/sq_q001_wakako",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sq_q001_wilson",
+    "title": "The Gun",
+    "family": "base side job",
+    "entry": "Native Wilson SMS is followed by an explicit Read_ acknowledgement before the meet-Wilson objective; POI can activate earlier from wrapper Entered.",
+    "journal": "quests/side_quest/sq_q001_wilson",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "sidejobs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_02",
+    "title": "Big Pete's Got Big Problems",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 2 on the Badlands gig counter.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_02",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_03",
+    "title": "Flying Drugs",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_bls_ina_tier_1`.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_04",
+    "title": "Radar Love",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_bls_ina_tier_3`, `sts_bls_ina_tier_3_2`.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_04",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_05",
+    "title": "Goodbye, Night City",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_bls_ina_tier_3`, `sts_bls_ina_tier_3_2`.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_06",
+    "title": "No Fixers",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 2 on the Badlands gig counter.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_07",
+    "title": "Dancing on a Minefield",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_bls_ina_tier_1`.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_07",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_08",
+    "title": "Trevor's Last Ride",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 2 on the Badlands gig counter.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_08",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_09",
+    "title": "MIA",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_bls_ina_tier_3`, `sts_bls_ina_tier_3_1`.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_09",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_bls_ina_11",
+    "title": "Sparring Partner",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_bls_ina_tier_3`, `sts_bls_ina_tier_3_1`.",
+    "journal": "quests/street_stories/badlands/inland_avenue/sts_bls_ina_11",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_cct_cpz_01",
+    "title": "Serial Suicide",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 1 on the City Center gig counter.",
+    "journal": "quests/street_stories/city_center/corpo_plaza/sts_cct_cpz_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_cct_dtn_02",
+    "title": "An Inconvenient Killer",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 1 on the City Center gig counter.",
+    "journal": "quests/street_stories/city_center/downtown/sts_cct_dtn_02",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_cct_dtn_03",
+    "title": "A Lack of Empathy",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_cct_dtn_tier_1`.",
+    "journal": "quests/street_stories/city_center/downtown/sts_cct_dtn_03",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_cct_dtn_04",
+    "title": "Guinea Pigs",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 3 on the City Center gig counter.",
+    "journal": "quests/street_stories/city_center/downtown/sts_cct_dtn_04",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_cct_dtn_05",
+    "title": "The Frolics of Councilwoman Cole",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 3 on the City Center gig counter.",
+    "journal": "quests/street_stories/city_center/downtown/sts_cct_dtn_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_01",
+    "title": "Dogtown Saints",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact.",
+    "journal": "ep1/quests/street_stories/sts_ep1_01",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_03",
+    "title": "The Man Who Killed Jason Foreman",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact. Tier references `sts_ep1_tier_2`.",
+    "journal": "ep1/quests/street_stories/sts_ep1_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_04",
+    "title": "Prototype in the Scraper",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact.",
+    "journal": "ep1/quests/street_stories/sts_ep1_04",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_06",
+    "title": "Heaviest of Hearts",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact. Tier references `PTFRU9_EP1Tier3_Ready`.",
+    "journal": "ep1/quests/street_stories/sts_ep1_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_07",
+    "title": "Roads to Redemption",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact. Tier references `PTFRU9_EP1Tier3_Ready`.",
+    "journal": "ep1/quests/street_stories/sts_ep1_07",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_08",
+    "title": "Spy in the Jungle",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact. Tier references `sts_ep1_tier_2`.",
+    "journal": "ep1/quests/street_stories/sts_ep1_08",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_08_steven_meeting_night_city",
+    "title": "The Show Must Go On",
+    "family": "expansion side job",
+    "entry": "Spy in the Jungle outcome and the native Steven handoff, including a 66-game-hour wait.",
+    "journal": "ep1/quests/minor_quest/sts_ep1_08_steven_meeting_night_city",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "sts_ep1_10",
+    "title": "Waiting for Dodger",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact.",
+    "journal": "ep1/quests/street_stories/sts_ep1_10",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_12",
+    "title": "Treating Symptoms",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact.",
+    "journal": "ep1/quests/street_stories/sts_ep1_12",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_ep1_12_pickup",
+    "title": "Corpo of the Month",
+    "family": "expansion side job",
+    "entry": "Treating Symptoms outcome, 32-hour wait and leaving the area.",
+    "journal": "ep1/quests/minor_quest/sts_ep1_12_pickup",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "sts_ep1_13",
+    "title": "Talent Academy",
+    "family": "gig",
+    "entry": "Dogtown content-area trigger and native fixer contact. Tier references `sts_ep1_tier_2`.",
+    "journal": "ep1/quests/street_stories/sts_ep1_13",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_gle_01",
+    "title": "Eye for an Eye",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 7 on the Heywood gig counter.",
+    "journal": "quests/street_stories/heywood/glen/sts_hey_gle_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_gle_03",
+    "title": "Psychofan",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_gle_tier_1`, `sts_hey_gle_tier_1_1`, `sts_hey_gle_tier_1_2`.",
+    "journal": "quests/street_stories/heywood/glen/sts_hey_gle_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_gle_04",
+    "title": "Fifth Column",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_gle_tier_1`, `sts_hey_gle_tier_1_1`.",
+    "journal": "quests/street_stories/heywood/glen/sts_hey_gle_04",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_gle_05",
+    "title": "Going Up or Down?",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 10 on the Heywood gig counter.",
+    "journal": "quests/street_stories/heywood/glen/sts_hey_gle_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_gle_06",
+    "title": "Life's Work",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_gle_tier_1`, `sts_hey_gle_tier_1_1`.",
+    "journal": "quests/street_stories/heywood/glen/sts_hey_gle_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_rey_01",
+    "title": "Bring Me the Head of Gustavo Orta",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_rey_tier_1`, `sts_hey_rey_tier_1_1`, `sts_hey_rey_tier_1_2`.",
+    "journal": "quests/street_stories/heywood/vista_del_rey/sts_hey_rey_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_rey_02",
+    "title": "Sr. Ladrillo's Private Collection",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 7 on the Heywood gig counter.",
+    "journal": "quests/street_stories/heywood/vista_del_rey/sts_hey_rey_02",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_rey_06",
+    "title": "Jeopardy",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_rey_tier_1`, `sts_hey_rey_tier_1_1`.",
+    "journal": "quests/street_stories/heywood/vista_del_rey/sts_hey_rey_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_rey_08",
+    "title": "Old Friends",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_rey_tier_1`, `sts_hey_rey_tier_1_1`, `sts_hey_rey_tier_1_2`.",
+    "journal": "quests/street_stories/heywood/vista_del_rey/sts_hey_rey_08",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_rey_09",
+    "title": "Getting Warmer...",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 5 on the Westbrook gig counter.",
+    "journal": "quests/street_stories/heywood/vista_del_rey/sts_hey_rey_09",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_spr_01",
+    "title": "On a Tight Leash",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_hey_spr_tier_1`, `sts_hey_spr_tier_1_1`.",
+    "journal": "quests/street_stories/heywood/wellsprings/sts_hey_spr_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_spr_03",
+    "title": "The Lord Giveth and Taketh Away",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 7 on the Heywood gig counter.",
+    "journal": "quests/street_stories/heywood/wellsprings/sts_hey_spr_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_hey_spr_06",
+    "title": "Hot Merchandise",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 11 on the Heywood gig counter.",
+    "journal": "quests/street_stories/heywood/wellsprings/sts_hey_spr_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_pac_cvi_02",
+    "title": "Two Wrongs Makes Us Right",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_pac_cvi_tier_1`.",
+    "journal": "quests/street_stories/pacifica/coastview/sts_pac_cvi_02",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_pac_wwd_05",
+    "title": "For My Son",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 8 on the Santo Domingo gig counter.",
+    "journal": "quests/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_01",
+    "title": "Serious Side Effects",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_arr_tier_1`.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_01",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_03",
+    "title": "Race to the Top",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_arr_tier_1`.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_05",
+    "title": "Breaking News",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_arr_tier_2`, `sts_std_arr_tier_2_1`.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_06",
+    "title": "Nasty Hangover",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 10 on the Santo Domingo gig counter.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_10",
+    "title": "Severance Package",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_arr_tier_2`, `sts_std_arr_tier_2_2`.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_10",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_11",
+    "title": "Hacking the Hacker",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_arr_tier_2`, `sts_std_arr_tier_2_1`.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_11",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_arr_12",
+    "title": "Desperate Measures",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 10 on the Santo Domingo gig counter.",
+    "journal": "quests/street_stories/santo_domingo/arroyo/sts_std_arr_12",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_rcr_01",
+    "title": "The Union Strikes Back",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 10 on the Santo Domingo gig counter.",
+    "journal": "quests/street_stories/santo_domingo/rancho_coronado/sts_std_rcr_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_rcr_02",
+    "title": "Cuckoo's Nest",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_rcr_tier_2`, `sts_std_rcr_tier_2_2`.",
+    "journal": "quests/street_stories/santo_domingo/rancho_coronado/sts_std_rcr_02",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_rcr_03",
+    "title": "Going-away Party",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 8 on the Santo Domingo gig counter.",
+    "journal": "quests/street_stories/santo_domingo/rancho_coronado/sts_std_rcr_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_std_rcr_05",
+    "title": "Family Matters",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_std_rcr_tier_2`, `sts_std_rcr_tier_2_1`.",
+    "journal": "quests/street_stories/santo_domingo/rancho_coronado/sts_std_rcr_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_01",
+    "title": "Concrete Cage Trap",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_3`, `sts_wat_kab_tier_3_2`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_02",
+    "title": "Hippocratic Oath",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_02",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_03",
+    "title": "Backs Against the Wall",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`, `sts_wat_kab_tier_1_3`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_04",
+    "title": "Fixer, Merc, Soldier, Spy",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_3`, `sts_wat_kab_tier_3_2`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_04",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_05",
+    "title": "Last Login",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_2`, `sts_wat_kab_tier_2_1`, `sts_wat_kab_tier_2_2`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_06",
+    "title": "Shark in the Water",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`, `sts_wat_kab_tier_1_4`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_07",
+    "title": "Monster Hunt",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_07",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_08",
+    "title": "Woman of La Mancha",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`, `sts_wat_kab_tier_1_3`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_08",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_101",
+    "title": "Small Man, Big Evil",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_2`, `sts_wat_kab_tier_2_1`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_101",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_102",
+    "title": "Welcome to America, Comrade",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`, `sts_wat_kab_tier_1_2`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_102",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_kab_107",
+    "title": "Troublesome Neighbors",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_kab_tier_1`, `sts_wat_kab_tier_1_1`, `sts_wat_kab_tier_1_2`.",
+    "journal": "quests/street_stories/watson/kabuki/sts_wat_kab_107",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_lch_01",
+    "title": "Catch a Tyger's Toe",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_lch_tier_1`, `sts_wat_lch_tier_1_1`, `sts_wat_lch_tier_1_3`.",
+    "journal": "quests/street_stories/watson/little_china/sts_wat_lch_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_lch_03",
+    "title": "Bloodsport",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_lch_tier_2`, `sts_wat_lch_tier_2_2`.",
+    "journal": "quests/street_stories/watson/little_china/sts_wat_lch_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_lch_05",
+    "title": "Playing for Keeps",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_lch_tier_1`, `sts_wat_lch_tier_1_1`.",
+    "journal": "quests/street_stories/watson/little_china/sts_wat_lch_05",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_lch_06",
+    "title": "The Heisenberg Principle",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_lch_tier_3`, `sts_wat_lch_tier_3_2`.",
+    "journal": "quests/street_stories/watson/little_china/sts_wat_lch_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_01",
+    "title": "Occupational Hazard",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_3`, `sts_wat_nid_tier_3_2`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_02",
+    "title": "Many Ways to Skin a Cat",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_1`, `sts_wat_nid_tier_1_1`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_02",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_03",
+    "title": "Flight of the Cheetah",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_1`, `sts_wat_nid_tier_1_1`, `sts_wat_nid_tier_1_4`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_04",
+    "title": "Dirty Biz",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_1`, `sts_wat_nid_tier_1_1`, `sts_wat_nid_tier_1_2`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_04",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_05",
+    "title": "Rite of Passage",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_1`, `sts_wat_nid_tier_1_1`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_05",
+    "registered_before_ending": 2,
+    "current_serialized_states": [
+      4
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_06",
+    "title": "Lousy Kleppers",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_3`, `sts_wat_nid_tier_3_1`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_07",
+    "title": "Scrolls before Swine",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_2`, `sts_wat_nid_tier_2_2`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_07",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wat_nid_12",
+    "title": "Freedom of the Press",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wat_nid_tier_3`, `sts_wat_nid_tier_3_1`.",
+    "journal": "quests/street_stories/watson/northside_industrial_district/sts_wat_nid_12",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_hil_01",
+    "title": "Until Death Do Us Part",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wbr_hil_tier_1`, `sts_wbr_hil_tier_1_1`, `sts_wbr_hil_tier_1_2`.",
+    "journal": "quests/street_stories/wesbrook/charter_hill/sts_wbr_hil_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_hil_06",
+    "title": "Family Heirloom",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 8 on the Westbrook gig counter.",
+    "journal": "quests/street_stories/wesbrook/charter_hill/sts_wbr_hil_06",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_hil_07",
+    "title": "Tyger and Vulture",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wbr_hil_tier_1`, `sts_wbr_hil_tier_1_1`.",
+    "journal": "quests/street_stories/wesbrook/charter_hill/sts_wbr_hil_07",
+    "registered_before_ending": 1,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_jpn_01",
+    "title": "Olive Branch",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wbr_jpn_tier_1`, `sts_wbr_jpn_tier_1_1`, `sts_wbr_jpn_tier_1_2`.",
+    "journal": "quests/street_stories/wesbrook/japan_town/sts_wbr_jpn_01",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_jpn_02",
+    "title": "We Have Your Wife",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wbr_jpn_tier_1`, `sts_wbr_jpn_tier_1_1`.",
+    "journal": "quests/street_stories/wesbrook/japan_town/sts_wbr_jpn_02",
+    "registered_before_ending": 3,
+    "current_serialized_states": [
+      3
+    ],
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_jpn_03",
+    "title": "A Shrine Defiled",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 7 on the Westbrook gig counter.",
+    "journal": "quests/street_stories/wesbrook/japan_town/sts_wbr_jpn_03",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_jpn_05",
+    "title": "Wakako's Favorite",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. The tier unlock checks for at least 5 on the Westbrook gig counter.",
+    "journal": "quests/street_stories/wesbrook/japan_town/sts_wbr_jpn_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "sts_wbr_jpn_12",
+    "title": "Greed Never Pays",
+    "family": "gig",
+    "entry": "District fixer offer and the gig’s native approach conditions. Tier references `sts_wbr_jpn_tier_1`, `sts_wbr_jpn_tier_1_1`, `sts_wbr_jpn_tier_1_2`.",
+    "journal": "quests/street_stories/wesbrook/japan_town/sts_wbr_jpn_12",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "gigs/entries.json"
+  },
+  {
+    "id": "wst_ep1_04",
+    "title": "Addicted to Chaos",
+    "family": "expansion side job",
+    "entry": "The dog tag from The Man Who Killed Jason Foreman opens the native garage-objective route.",
+    "journal": "ep1/quests/minor_quest/wst_ep1_04",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "wst_ep1_05",
+    "title": "Go Your Own Way",
+    "family": "expansion side job",
+    "entry": "Hasan’s qualifying gig outcome, followed by the native 3-day 16-hour wait.",
+    "journal": "ep1/quests/minor_quest/wst_ep1_05",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "wst_ep1_09",
+    "title": "One Way or Another",
+    "family": "expansion side job",
+    "entry": "Roads to Redemption outcome and location sequence, including two 22-hour waits.",
+    "journal": "ep1/quests/minor_quest/wst_ep1_09",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  },
+  {
+    "id": "wst_ep1_11_bill_meeting",
+    "title": "New Person, Same Old Mistakes",
+    "family": "expansion side job",
+    "entry": "Waiting for Dodger outcome. The Dodger-dead route includes a 32-game-hour wait for Bill’s invitation.",
+    "journal": "ep1/quests/minor_quest/wst_ep1_11_bill_meeting",
+    "registered_before_ending": 1,
+    "current_serialized_states": null,
+    "evidence": "expansion/entries.json"
+  }
+]

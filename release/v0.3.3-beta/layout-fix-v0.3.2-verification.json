@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "release": "v0.3.2-beta",
+  "layout": "archive, bin, r6, red4ext at game root; readme is documentation",
+  "base": {
+    "zip": "Post-Tower-Continuation-and-Free-Roam-v0.3.2-beta.zip",
+    "bytes": 15213955,
+    "sha256": "5D6669C684BAB9C3E2995745C911255D31BEB0B91ED3FFFA0DB6CE7915DDEAE6",
+    "entries": 57,
+    "runtime_files": 53
+  },
+  "atelier_addon": {
+    "zip": "Post-Tower-Virtual-Atelier-Compatibility-v1.2.zip",
+    "bytes": 1897,
+    "sha256": "631FBACAF5006D41D3B82420D45E737D912B7EC07FCA57410775ACECAFFE7FBB",
+    "entries": 3,
+    "runtime_files": 2
+  },
+  "moved_runtime_paths": [
+    "red4ext/plugins/PTFR_StartupRecap/LICENSES.txt",
+    "red4ext/plugins/PTFR_StartupRecap/PTFR_StartupRecap.dll"
+  ],
+  "source_base_sha256": "1EA3153D147B85095EE2E728CF923E15FAAFB22531AC2CCE6BE20CA2B6D70F68",
+  "installed_baseline_sha256": "9E3F58722FF81DCF2850F942A9F6A26F290123B6481F31DC4A6D5D7CCDDCED9C",
+  "runtime_bytes_unchanged": true,
+  "gameplay_verification": "unchanged; in-game recap and add-on tests pending",
+  "game_writes": 0,
+  "save_writes": 0
+}

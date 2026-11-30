@@ -1,0 +1,7 @@
+quest:
+  phases:
+    - path: towercontinued\compat\computer_anywhere\h10_entry.questphase
+      parent: ep1\quest\ep1.quest
+      input:
+        node: [1]
+        socket: Out

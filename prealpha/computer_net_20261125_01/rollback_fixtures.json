@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "verification_sha256": "A9C9C62C048B726D9614E281EDABA5AE2F48ED9A7295F91CF3DECFB26579062E",
+  "cases": [
+    "install and rollback",
+    "interrupted replacement",
+    "unrelated edit at target"
+  ]
+}

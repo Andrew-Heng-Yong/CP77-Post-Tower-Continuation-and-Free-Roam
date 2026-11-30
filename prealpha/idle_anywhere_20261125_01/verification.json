@@ -1,0 +1,33 @@
+{
+  "download": "3E26E2BB1FE3BC4252765732849D10A36A309B0303723616017B10A42CB367F8",
+  "files": [
+    {
+      "path": "archive/pc/mod/IdleAnywhere.archive",
+      "bytes": 299008,
+      "sha256": "38F5A1FABC575B9882D684F5DE9B691F5658CEFCE195CCB40C9E199FDEF06D3A"
+    },
+    {
+      "path": "archive/pc/mod/IdleAnywhere.archive.xl",
+      "bytes": 1034,
+      "sha256": "304A645CD96B86D942C474B05D63FED6C86834A0FD07604A97B94178389B9CDB"
+    },
+    {
+      "path": "r6/tweaks/IdleAnywhere.yaml",
+      "bytes": 1169,
+      "sha256": "F7BDB5B750F7B98D1F3E0CCE23813F267A71B86424BF821A95EB26CB23BEC89D"
+    },
+    {
+      "path": "r6/scripts/liftcheck.reds",
+      "bytes": 371,
+      "sha256": "C0F8DA99E54A65E1263C91C6D98B001186E86BF8BE29E2158175D76E644BBA8C"
+    }
+  ],
+  "archive_resources": 51,
+  "xl_references": 20,
+  "tweak_records": 7,
+  "scan_sha256": "5B51527BD51B22527B725FA2E85B69D50AA454E853FCCB888DB933DB5F9815CE",
+  "shared_script": "r6/scripts/liftcheck.reds",
+  "identical_shared_prop": "base\\quest\\deceptious_quests\\invisible_entity.ent",
+  "quest_core_slot": "base\\quest\\deceptious_quests\\deceptious_quest_05.questphase",
+  "recovery_cases": 4
+}

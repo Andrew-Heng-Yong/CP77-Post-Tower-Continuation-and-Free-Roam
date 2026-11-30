@@ -1,0 +1,11 @@
+quest:
+  phases:
+    - path: towercontinued\compat\computer_anywhere\h10_entry.questphase
+      parent: ep1\quest\ep1.quest
+      input:
+        node: [1]
+        socket: Out
+resource:
+  copy:
+    base\quest\deceptious_quests\deceptious_quest_23.questphase:
+      - towercontinued\compat\computer_anywhere\tablet.questphase

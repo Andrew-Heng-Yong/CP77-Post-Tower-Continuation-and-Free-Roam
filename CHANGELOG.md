@@ -1,5 +1,73 @@
 # Change log
 
+## Open Beta 0.3.4 — 25 November 2026
+
+### Fixes
+
+- **Kerry’s villa.** Apartment interactions now start closer to the house, and the villa’s shard cases stay loaded while V moves around the property. Removed unused scene and prop requests and corrected the lip-sync reference involved in a crash when V walked into the house. [Driveway approach](prealpha/kerry_villa_approach_20261120_01/REPORT.md) · [Shard cases](prealpha/kerry_villa_stability_20261120_01/REPORT.md) · [Scene references](prealpha/kerry_villa_scene_20261120_01/REPORT.md) · [Unused props](prealpha/kerry_villa_entry_20261124_01/REPORT.md) · [Lip-sync fix](prealpha/kerry_villa_walkin_20261124_02/REPORT.md)
+- **Kerry’s front door.** The house door starts closed once V earns post-Tower access. After that first visit, you can leave it open or closed. [Front door](prealpha/kerry_front_door_20261124_01/REPORT.md)
+- **Apartment showers.** Removed the Relic coughing-blood sequence for cured V in Northside, Japantown, The Glen, Corpo Plaza and Kerry’s villa. [Shower changes](prealpha/apartment_shower_20261124_01/REPORT.md)
+- **Aldecaldos camp.** Restored the missing gunsmith and ripperdoc at the relocated camp. They appear when V approaches their open shops, and residents can use their usual activity spots again. [Camp fix](prealpha/nomad_camp_20261123_01/REPORT.md)
+- **Voodoo Treasure.** If V earned Slider’s information, **Find the stash** can now appear before V reaches the door. V can still discover an untouched stash in person. Opening the door or walking away just as the quest starts no longer breaks that entry. [Quest entry](prealpha/voodoo_entry_20261124_01/REPORT.md)
+- **H10 computer.** Fixed the Net tab getting stuck on NC Inquirer. After V reads the introductory article, the Keystone Home button opens the 2079 directory with all eight sites. [Net tab fix](prealpha/computer_net_20261125_01/REPORT.md)
+- **Loading-screen interview.** Retimed the English post-Tower recap so Masao Adams waits for Stanley to finish. His replies previously overlapped two of Stanley’s lines. [Dialogue timing](prealpha/recap_adams_timing_20261124_01/REPORT.md)
+
+### Mod compatibility
+
+The base download now includes H10 compatibility for both Anywhere mods. You can use either original mod, both, or neither. If you want either feature, install the original mod or mods you want along with **Deceptious Quest Core** and **Radial Menu Upgrade**. [Anywhere setup](release/v0.3.4-beta/MANUAL_CLEANUP_INSTRUCTIONS.md#computer-anywhere-and-idle-anywhere)
+
+- **Computer Anywhere 2.2.1.** Visiting V’s restored H10 apartment activates the portable tablet. This fixes the weapon wheel getting stuck on *Computer Anywhere Required* after the mod was installed. [Tablet fix](prealpha/computer_anywhere_activation_20261125_01/REPORT.md)
+- **Idle Anywhere 2.4.1.** Visiting the restored apartment activates the weapon-wheel actions for smoking, eating, and drinking soda or alcohol. [Idle actions](prealpha/idle_anywhere_20261125_01/REPORT.md)
+- **Virtual Atelier 1.6.4.** The existing **Virtual Atelier Compatibility v1.2** add-on is a separate optional download. It fixes NC Inquirer showing behind the shop in the built-in Atelier tab. [Atelier add-on guide](release/v0.3.2-beta/ATELIER.md)
+
+Both Anywhere mods worked together in game on a post-Tower save with the development patches. The release ZIP passed offline checks with either mod, both, and neither installed. An in-game test of the exact ZIP is pending. [In-game observation](prealpha/idle_anywhere_20261125_01/OBSERVATION_20261125.md) · [Release checks](release/v0.3.4-beta/REPORT.md)
+
+## Open Beta 0.3.3 — 19 November 2026
+
+- Moved the required RED4ext recap plugin to the ZIP root so the four runtime folders can be merged into the game folder in one step. Runtime files are unchanged. The 0.3.2 ZIP and Virtual Atelier add-on 1.2 remain available beside it. [Package report](release/v0.3.3-beta/REPORT.md)
+
+## Open Beta 0.3.2 — 19 November 2026
+
+This update includes the changes made since 0.2.0. The release has a base ZIP and a separate Virtual Atelier compatibility add-on. [Package report](release/v0.3.2-beta/REPORT.md)
+
+### Johnny removal and scene rewiring
+
+- Removed reviewed Johnny appearances, lines and conversation choices, along with V's replies, from restored jobs and encounters. Rewired scenes to skip those exchanges while preserving quest signals and outcomes. [Dialogue review](docs/johnny_dialogue_removal_plan_20261107.md) · [Scene rewiring](prealpha/johnny_batch6_jb4/REPORT.md)
+- Removed Johnny exchanges and their scene time from **Welcome to Paradise!** and the optional metro encounters. [Tour](prealpha/welcome_to_paradise_cut_20261118_01/REPORT.md) · [Metro](prealpha/ncart_post_tower_20261118_01/REPORT.md)
+
+### Cyberware and recovery
+
+- Added the post-Tower cyberware treatments. Combat Arms and Hands move to owned inventory. Refitted hand tattoos retain their appearance, and the Personal Link retains its native function. [Cyberware rules](prealpha/cyberware_treatment_20261111_01/REPORT.md) · [Treatment details](docs/cyberware_treatment_20261111.md)
+- Limited fitted optics to zoom by suppressing their other equipment bonuses, including those from Tier 5 Basic Kiroshi. Fixed a shared headshot modifier that could hold setup at 41%. [Optics fix](prealpha/cyberware_optics_20261119_01/REPORT.md)
+- Made perk refunds respect occupied cyberware slots. A refund can wait until free roam if a fitted implant or capacity limit prevents it. [Equipment and refunds](prealpha/setup_perk_equipment_20261119_01/REPORT.md)
+- Added 30-day recovery from **25 to 125 maximum HP** and **25 to 75 maximum Stamina**, including time skips. Added a facial-injury recovery request from day 14 and corrected delayed cap updates. [Recovery](prealpha/tower_recovery_20261111_01/REPORT.md) · [Timing fixes](prealpha/tower_evening_recovery_20261112_01/REPORT.md)
+
+### Activities and quests
+
+- Restored NCART rides with V's existing City Pass and unstarted **Welcome to Paradise!** tours with their native Street Cred requirement, wait and Aera call. [Metro](prealpha/ncart_post_tower_20261118_01/REPORT.md) · [Tour](prealpha/welcome_to_paradise_20261118_01/REPORT.md)
+- Repaired the **KOLD MIRAGE** freezer start and **Raymond Chandler Evening** bar re-entry. Raymond resumed in the user's AutoSave-2 test. [KOLD MIRAGE](prealpha/kold_mirage_gate_20261116_01/REPORT.md) · [Raymond](prealpha/raymond_bar_return_20261119_02/REPORT.md)
+- Expanded eligible discovery entries and repaired selected quest entry, progression, cleanup and holocall paths. [Discovery entries](prealpha/prepared_encounters_pe1/REPORT.md) · [Quest repairs](prealpha/quest_parity_qp2/REPORT.md) · [Holocalls](docs/phone_studios_ph3_20261029.md)
+- Added the first monk's English lip-sync in **Losing My Religion** and stopped outdated Judy travel texts. [Lip-sync](prealpha/monk_lipsync_ml1_jb4/REPORT.md) · [Texts](prealpha/judy_travel_sms_20261106_01/REPORT.md)
+- Hid **The Prophet’s Song** discovery marker in eligible post-Tower free roam while its quest restoration remains deferred. [Exclusion](docs/whitelist_prophets_song_20261109.md) · [Marker fix](release/v0.3.0-beta/REPORT.md)
+
+### Ending and world presentation
+
+- Covered the credits-to-setup transition, reduced loading-screen elements and added a log of setup actions and results. Autosaves pause during setup and resume with the player's prior setting. [Credits cover](prealpha/credits_cover_lc5_20261116_01/REPORT.md) · [Setup log](prealpha/tower_setup_debug_log_20261119_01/REPORT.md) · [Autosaves](prealpha/tower_setup_autosave_20261119_01/REPORT.md)
+- Added a first-load Arasaka recap for post-Tower saves using Yorinobu artwork and Stanley's Delamain radio interview. [Startup recap](prealpha/tower_startup_recap_20261119_01/REPORT.md)
+- Added body and stock-arm refreshes after the ending and removed raised road and sidewalk duplicates near Viktor and Afterlife, including on a fresh load. [Appearance](prealpha/tower_arm_settle_20261117_01/REPORT.md) · [Mesh cleanup](prealpha/world_overlap_reload_wo2_20261116_01/REPORT.md)
+- Restored Misty's rooftop lift and chair, added rooftop lighting cleanup, and restored supporting workspots at Lizzie's Bar and Heavy Hearts. [Lift](prealpha/misty_rooftop_lift_20261117_01/REPORT.md) · [Chair](prealpha/misty_roof_chair_prompt_20261118_01/REPORT.md) · [Lighting](prealpha/misty_roof_pickup_release_20261118_01/REPORT.md) · [World support](prealpha/heavy_hearts_hh1/REPORT.md)
+- Improved handoff and loading-cover teardown during reloads and fast travel, and repaired history-capture and Johnny-visibility crashes. [Handoff](prealpha/quest_parity_qp2/REPORT.md) · [Cover](prealpha/tower_evening_recovery_20261112_01/REPORT.md) · [Crash repair](prealpha/johnny_load_crash_20261111_01/REPORT.md)
+
+### Mid-journey restoration — paused
+
+- Prototyped stage-specific continuation and shared checkpoints for several interrupted jobs. Selected cases passed offline fixtures, but the shared handoff is incomplete. [Resume work](prealpha/resume_dispatcher_rd10_kirk_20261113_01/REPORT.md) · [Prototype status](ROADMAP.md#mid-quest-resume-after-the-tower)
+- Archived the experiment and stopped new claims through older resume routes. Previously claimed owners retain their saved progress. Current restoration admits supported unstarted histories. [Archive](prealpha/mid_quest_resume_archive_20261115_01/REPORT.md) · [Current status](prealpha/mid_quest_resume_retire_20261115_01/REPORT.md)
+
+### Downloads and testing
+
+- Packaged the base mod as **0.3.2 beta** and the optional Virtual Atelier shop display fix as **add-on 1.2**. The add-on supports Virtual Atelier 1.6.4, including installations with the earlier manual correction. [Downloads](release/v0.3.2-beta/REPORT.md) · [Add-on guide](release/v0.3.2-beta/ATELIER.md)
+- Player-confirmed tests cover metro rides, Aera's first call, the KOLD MIRAGE start, Raymond's bar re-entry, the credits cover, arm refresh and mesh cleanup. The recap, optics and refund changes, Prophet marker, full tour, repeat metro rides, latest chair and automatic lighting fixes, and wider quest progression still need in-game checks. [Testing record](docs/knowledge/current-state.md)
+
 ## Open Beta 0.2.0 — prepared 29 October 2026
 
 - Packaging revision: replaced cleanup automation with an AI cleanup guide and

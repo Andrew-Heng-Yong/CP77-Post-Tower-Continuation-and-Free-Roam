@@ -1,0 +1,237 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "11A6E91DC5ACA01C60C854AC64EA932126EA453EE9BF2BF29019629F6F19F1C8",
+  "language": "en-us",
+  "guard_ms": 20,
+  "signal_measurement": "10 ms windows, RMS at or above -55 dBFS",
+  "timing": [
+    {
+      "cue": 1,
+      "voice": "2DB7484E4062A000",
+      "speaker": "Stanley",
+      "old_start_ms": 0,
+      "start_ms": 0,
+      "wem_sha256": "BBE4863009D0576AD35C83E32A85026897D1AC6BF5FFD71558F2F58BA22DA3C8",
+      "rate": 48000,
+      "channels": 1,
+      "declared_frames": 725628,
+      "decoded_frames": 725696,
+      "clip_ms": 15119,
+      "signal_start_ms": 330,
+      "signal_end_ms": 14730
+    },
+    {
+      "cue": 2,
+      "voice": "2DB7B7F1C162A000",
+      "speaker": "Adams",
+      "old_start_ms": 13280,
+      "start_ms": 15139,
+      "wem_sha256": "D450F59CC68B8DB57A4A574DC109BE3A6F19AE5981F541A9ACFF6A04D2C6C83E",
+      "rate": 48000,
+      "channels": 2,
+      "declared_frames": 102973,
+      "decoded_frames": 103488,
+      "clip_ms": 2156,
+      "signal_start_ms": 340,
+      "signal_end_ms": 1670
+    },
+    {
+      "cue": 3,
+      "voice": "2E1DE02CF43BC000",
+      "speaker": "Stanley",
+      "old_start_ms": 15525,
+      "start_ms": 17384,
+      "wem_sha256": "909DF792B2776E1295D7A882A217EA9D79BD7633136E7B522E8F477D5EA51A39",
+      "rate": 48000,
+      "channels": 1,
+      "declared_frames": 548966,
+      "decoded_frames": 549824,
+      "clip_ms": 11455,
+      "signal_start_ms": 350,
+      "signal_end_ms": 10980
+    },
+    {
+      "cue": 4,
+      "voice": "2E1DE045383BC000",
+      "speaker": "Adams",
+      "old_start_ms": 25245,
+      "start_ms": 28859,
+      "wem_sha256": "6CF162A6118CF31B9ABCA2D9F8A1469E94DC5C960BEADB51A7AEA2C46E38C33A",
+      "rate": 48000,
+      "channels": 2,
+      "declared_frames": 480709,
+      "decoded_frames": 481088,
+      "clip_ms": 10023,
+      "signal_start_ms": 340,
+      "signal_end_ms": 9550
+    },
+    {
+      "cue": 5,
+      "voice": "2E1DE065663BC000",
+      "speaker": "Adams",
+      "old_start_ms": 35635,
+      "start_ms": 39249,
+      "wem_sha256": "89E377E71846BFAE0A1877884B65B06C21431701D80C851D64DEA77FB1E8975C",
+      "rate": 48000,
+      "channels": 2,
+      "declared_frames": 278825,
+      "decoded_frames": 279744,
+      "clip_ms": 5828,
+      "signal_start_ms": 350,
+      "signal_end_ms": 5350
+    },
+    {
+      "cue": 6,
+      "voice": "2E1DE07C823BC000",
+      "speaker": "Stanley",
+      "old_start_ms": 41360,
+      "start_ms": 45097,
+      "wem_sha256": "794E953311EF15D7549CC6903D537A2416840B8908D858606E3926246D8265FA",
+      "rate": 48000,
+      "channels": 1,
+      "declared_frames": 302166,
+      "decoded_frames": 303040,
+      "clip_ms": 6314,
+      "signal_start_ms": 350,
+      "signal_end_ms": 5950
+    },
+    {
+      "cue": 7,
+      "voice": "2E1DE08E483BC000",
+      "speaker": "Adams",
+      "old_start_ms": 47426,
+      "start_ms": 51431,
+      "wem_sha256": "0CD052C851C2F86F9BBE31D32283C8C12F34F30E1EF780419255CCF2FD25BB7F",
+      "rate": 48000,
+      "channels": 2,
+      "declared_frames": 349616,
+      "decoded_frames": 350336,
+      "clip_ms": 7299,
+      "signal_start_ms": 340,
+      "signal_end_ms": 6840
+    },
+    {
+      "cue": 8,
+      "voice": "2E1DF06DE43BC000",
+      "speaker": "Adams",
+      "old_start_ms": 56830,
+      "start_ms": 60835,
+      "wem_sha256": "6EC3386F6433806C0112B8D6421FAD4584AE5E7641552999644010E7FC76824C",
+      "rate": 48000,
+      "channels": 2,
+      "declared_frames": 221019,
+      "decoded_frames": 221888,
+      "clip_ms": 4623,
+      "signal_start_ms": 340,
+      "signal_end_ms": 4110
+    },
+    {
+      "cue": 9,
+      "voice": "2E1DF2A1133BC000",
+      "speaker": "Stanley",
+      "old_start_ms": 62065,
+      "start_ms": 66070,
+      "wem_sha256": "0EAEFE5B63901613ACBFBDA4F035C6BE259F920C50B92425D6BC77C8D36C1813",
+      "rate": 48000,
+      "channels": 1,
+      "declared_frames": 412510,
+      "decoded_frames": 413376,
+      "clip_ms": 8612,
+      "signal_start_ms": 340,
+      "signal_end_ms": 8250
+    }
+  ],
+  "handoffs": [
+    {
+      "cue": 2,
+      "from_speaker": "Stanley",
+      "to_speaker": "Adams",
+      "old_clip_gap_ms": -1839,
+      "new_clip_gap_ms": 20,
+      "old_signal_gap_ms": -1110,
+      "new_signal_gap_ms": 749
+    },
+    {
+      "cue": 3,
+      "from_speaker": "Adams",
+      "to_speaker": "Stanley",
+      "old_clip_gap_ms": 89,
+      "new_clip_gap_ms": 89,
+      "old_signal_gap_ms": 925,
+      "new_signal_gap_ms": 925
+    },
+    {
+      "cue": 4,
+      "from_speaker": "Stanley",
+      "to_speaker": "Adams",
+      "old_clip_gap_ms": -1735,
+      "new_clip_gap_ms": 20,
+      "old_signal_gap_ms": -920,
+      "new_signal_gap_ms": 835
+    },
+    {
+      "cue": 5,
+      "from_speaker": "Adams",
+      "to_speaker": "Adams",
+      "old_clip_gap_ms": 367,
+      "new_clip_gap_ms": 367,
+      "old_signal_gap_ms": 1190,
+      "new_signal_gap_ms": 1190
+    },
+    {
+      "cue": 6,
+      "from_speaker": "Adams",
+      "to_speaker": "Stanley",
+      "old_clip_gap_ms": -103,
+      "new_clip_gap_ms": 20,
+      "old_signal_gap_ms": 725,
+      "new_signal_gap_ms": 848
+    },
+    {
+      "cue": 7,
+      "from_speaker": "Stanley",
+      "to_speaker": "Adams",
+      "old_clip_gap_ms": -247,
+      "new_clip_gap_ms": 21,
+      "old_signal_gap_ms": 456,
+      "new_signal_gap_ms": 724
+    },
+    {
+      "cue": 8,
+      "from_speaker": "Adams",
+      "to_speaker": "Adams",
+      "old_clip_gap_ms": 2105,
+      "new_clip_gap_ms": 2105,
+      "old_signal_gap_ms": 2904,
+      "new_signal_gap_ms": 2904
+    },
+    {
+      "cue": 9,
+      "from_speaker": "Adams",
+      "to_speaker": "Stanley",
+      "old_clip_gap_ms": 612,
+      "new_clip_gap_ms": 612,
+      "old_signal_gap_ms": 1465,
+      "new_signal_gap_ms": 1465
+    }
+  ],
+  "final_decoded_end_ms": 74682,
+  "providers": 142,
+  "provider_inventory_sha256": "ADC07F56EBBCF69FF421C21127E02F471B51D6F91576E2F7A52D9FA066CDA8C8",
+  "packed": {
+    "depot": "towercontinued\\ui\\startup_recap\\arasaka.inkanim",
+    "before": "A4D83E6F49E8EE7991276EF0826216DB35C1E7FBF202C4DDD1BB27C527DA6B9F",
+    "after": "8963CBCA70E10C19160BDB9DA239742B03003D24138C3A2815FBB70FD35D28C1",
+    "archive": "6EBF408D08AA534ABD0009455B3555188C929CEF3D1FC007281F9C0619ED1A99",
+    "members": 1780,
+    "other_members_preserved": 1779
+  },
+  "changed": [
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+      "bytes": 15106048,
+      "sha256": "6EBF408D08AA534ABD0009455B3555188C929CEF3D1FC007281F9C0619ED1A99"
+    }
+  ],
+  "gameplay": "PENDING"
+}

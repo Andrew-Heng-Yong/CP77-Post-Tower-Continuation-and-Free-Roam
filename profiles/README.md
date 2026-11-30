@@ -42,7 +42,7 @@ Cyberware also uses a whitelist: eleven Basic Kiroshi records and two Casius rec
 
 ## Tattoo permission does not permit smart targeting
 
-Both `Items.CasiusTattoo` and `Items.AdvancedCasiusTattoo` retain item permission for their appearance. A functional denial takes priority over an item permission. Basic Kiroshi keeps its separately approved stock effects; this does not introduce a general stripping of all passive bonuses.
+Both `Items.CasiusTattoo` and `Items.AdvancedCasiusTattoo` retain item permission for their appearance. A functional denial takes priority over an item permission. The 19 November optics rule retains zoom and normal Focus Mode access for fitted optics, including Basic Kiroshi. It suppresses their other equipment effects. [Optics rule](../prealpha/cyberware_optics_20261119_01/REPORT.md)
 
 The earlier claim that Johnny's tattoo has no practical Smart Link effect was too strong. Empty inspected equip packages do not establish the complete effective behavior, including parts, native paths and other mods. Neither the current whitelist nor removing smart-weapon perks independently proves that smart lock-on/homing is disabled.
 

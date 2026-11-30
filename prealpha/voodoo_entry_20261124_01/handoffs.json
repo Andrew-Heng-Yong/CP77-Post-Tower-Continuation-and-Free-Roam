@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "verification_sha256": "BB33ADE253A777C93CBEBB7A77219FD8C465B9EBBADE83028392C5C4769A61C0",
+  "checked_edges": {
+    "packed_voodoo_boot.questphase.json": 21,
+    "packed_voodoo_stash_remote.questphase.json": 18
+  },
+  "model_cases": [
+    "saved remote two-tick delay and temporary safety loss",
+    "saved local delay and opening the door",
+    "saved local delay and unloading the door",
+    "repeat native output and completed-owner reentry"
+  ],
+  "limit": "Modeled callback dispatch from serialized edges. The engine supplies journal notifications, world streaming and native phase output."
+}

@@ -1,0 +1,18 @@
+# Post Tower Continuation and Free Roam v0.3.4 beta
+
+The base ZIP includes post-Tower H10 support for Computer Anywhere and Idle Anywhere. Players can install either original mod, both, or neither. Players using an Anywhere mod also install Deceptious Quest Core and Radial Menu Upgrade. Installing or updating the base brings in both H10 integrations. Virtual Atelier v1.2 remains a separate optional download. [Base ZIP](../../dist/v0.3.4-beta/Post-Tower-Continuation-and-Free-Roam-v0.3.4-beta.zip) · [SHA-256](../../dist/v0.3.4-beta/Post-Tower-Continuation-and-Free-Roam-v0.3.4-beta.zip.sha256) · [Installation guide](MANUAL_CLEANUP_INSTRUCTIONS.md)
+
+## Package contents
+
+All 53 pre-existing runtime files match the player’s current Tower installation and the 25 November Net tab manifest. They include the Kerry villa, apartment shower, Aldecaldos camp, interview timing, Voodoo Treasure and H10 Net tab changes. The two compatibility archives, their two ArchiveXL registrations and one REDscript bring the total to 58 runtime files. The ZIP also includes the two installation and cleanup guides and their two manifests. [Current Tower baseline](../../prealpha/computer_net_20261125_01/installed_manifest.json)
+
+Each entry checks its own mod’s world trigger, the radial menu trigger and Quest Core’s trigger before starting from the restored apartment. Idle Anywhere uses the author’s installed quest phase. For Computer Anywhere, ArchiveXL loads a private in-memory copy of the player’s installed tablet phase. A Codeware callback removes the Arasaka Tower prefab request from that copy. Deceptious’s controllers, scenes, scripts and assets come from the original downloads. [ArchiveXL resource copies](https://github.com/psiberx/cp2077-archive-xl/blob/deec289401e3c96b92ddf4c6a0264d4471850600/src/App/Extensions/ResourceLink/Extension.cpp) · [Codeware resource loading](https://github.com/psiberx/cp2077-codeware/blob/6dfdbceff7882d8ad8632ab1ff8d42bcef20a8ad/src/App/Callback/Controllers/ResourceLoadHook.hpp) · [Computer Anywhere](https://www.nexusmods.com/cyberpunk2077/mods/12520) · [Idle Anywhere](https://www.nexusmods.com/cyberpunk2077/mods/8038)
+
+## Verification
+
+- Two REDscript compiles passed. The base and its required framework APIs used 57 sources. The player’s full installation plus the adapter used 168.
+- Offline archive and quest-graph checks exercised all 16 combinations of the two original mods, Quest Core and the radial menu. Each H10 entry started only with its matching mod and both dependencies. Ten additional cases covered installing a mod later, resuming at a saved wait or running child, losing the Quest Core trigger during the delay, and staying inactive during The Tower.
+- The scan covered 149 archives and 68 ArchiveXL configurations. Both entry node IDs are unique among 837 expansion-root registrations and five native nodes. Applying the prefab edit to the installed Computer Anywhere 2.2.1 resource offline reproduced the locally tested tablet phase byte for byte.
+- A clean extraction and two updates from the public v0.3.3 ZIP verified all 58 runtime files. One update used the previous base alone. The other included the original Anywhere mods and their dependencies and preserved all 13 optional-mod files. [Package and fixture results](../../dist/v0.3.4-beta/package-verification.json)
+
+The player previously confirmed tablet use on the development installation. The v0.3.4 package, including the in-memory tablet callback and the four idle actions, awaits an in-game test. This run produced a local distribution ZIP. [Earlier tablet observation](../../prealpha/computer_anywhere_activation_20261125_01/OBSERVATION_20261125.md)

@@ -1,0 +1,152 @@
+{
+  "installation": {
+    "managed_files": 53,
+    "archives": 137
+  },
+  "crash": {
+    "dump_sha256": "DD9CD11ACBCC2F7791E5B699E60E8317AAB7203C5DA3015E82EF16CAAE344E4A",
+    "exe_sha256": "D36E74C47592E9C656AE250078CB40B2BE63C782AF5BFBEFF2280D43E653FAB4",
+    "thread": 34188,
+    "fault": "Cyberpunk2077.exe+0x257b06",
+    "invalid_read": "0x7ff71ce65bd2",
+    "checked_return_rvas": [
+      "0x269c67",
+      "0x269c1b",
+      "0x26980d",
+      "0x26aaf4",
+      "0x26b46d",
+      "0x3a48f8",
+      "0x3a481e",
+      "0x3a3ddb",
+      "0x3a3ccf",
+      "0x260ed4",
+      "0xbfcb28",
+      "0x1b4b99"
+    ],
+    "mixer": "animAnimNode_FacialMixerSlot",
+    "request_type": "animMixerSlotParams",
+    "requested_clip_count": 1,
+    "female_clip": "f_32D40647678AE000",
+    "female_cname": "1ed01298c9a7ffc5",
+    "male_clip": "m_32D40647678AE000",
+    "male_cname": "3845a98355c937b2",
+    "loc_id": "3662559300708655104",
+    "graph_depot_key": "3e36468e426e442c",
+    "sets_in_list": 5,
+    "bad_zero_based_index": 4,
+    "bad_handle_value": "Cyberpunk2077.exe+0x3059c88",
+    "preceding_set_depot_key": "f8bb0e880e596af4",
+    "graph": "base\\animations\\facial\\_facial_graphs\\player_woman_paperdoll_sermo.animgraph",
+    "preceding_set": "base\\localization\\en-us\\lipsync\\base\\open_world\\street_stories\\heywood\\vista_del_rey\\sts_hey_rey_06\\scenes\\sts_hey_rey_06_gangers\\v.anims"
+  },
+  "broadcast": {
+    "depot": "base\\media\\radio\\scenes\\radio_growl.scene",
+    "entry": "fluff_06_change",
+    "section": 21,
+    "line": 6145,
+    "speaker": "Ash",
+    "context": "Voice",
+    "indexed_lines": 270103,
+    "matching_indexed_lines": 1,
+    "station": "radio_station_12_growl_fm",
+    "queue_node": [
+      17,
+      29,
+      40
+    ],
+    "matching_growl_announcements_in_each_phase": 35
+  },
+  "shower": {
+    "scene_nodes": 44,
+    "dialogue_events": 0,
+    "choice_node": 47,
+    "destinations": [
+      51,
+      1064
+    ],
+    "body_animation": "stand__2h_on_sides__01__to__stand_wall_lean0__2h_on_wall__01",
+    "body_cname": "69cb4e573992dde0"
+  },
+  "mirror": {
+    "nodes": 52,
+    "changed_fields": 1,
+    "changed_node": 4409,
+    "change": "IsOutside trigger reference",
+    "female_entry_route": [
+      4,
+      1044,
+      1045,
+      1047,
+      4444
+    ],
+    "first_100ms_events": 3,
+    "first_100ms_event_type": "body animation",
+    "device_power_on_ms": 500,
+    "camera_fov_start_ms": 850,
+    "camera_fov": 26,
+    "plane_visibility_delay_from_power_ms": 1000,
+    "scene_effect_instances": 0
+  },
+  "providers": [
+    {
+      "depot": "base\\characters\\head\\pma\\h0_001_ma_c__player\\h0_001_ma_c__player_rigsetup.facialsetup",
+      "archive": "basegame_4_appearance.archive",
+      "sha256": "8826E49C3C71DC0C20C0777E0CFEC01817A19CC757D1EF6DBB017CA426BA7E68"
+    },
+    {
+      "depot": "base\\media\\radio\\scenes\\radio_growl.scene",
+      "archive": "basegame_4_gamedata.archive",
+      "sha256": "7D8C95DC22308094494527C3A0859FC0AC67631A231B453A37CF7D8CBAFADF26"
+    },
+    {
+      "depot": "base\\open_world\\scenes\\mirrors\\mirror_scene_kerrys_villa.scene",
+      "archive": "basegame_4_gamedata.archive",
+      "sha256": "214AEF6ACF3FA6235171CF6FA4A172997F2D957C9024D29D0B79347FB254EA7F"
+    },
+    {
+      "depot": "base\\animations\\facial\\_facial_graphs\\player_woman_paperdoll_sermo.animgraph",
+      "archive": "basegame_4_gamedata.archive",
+      "sha256": "1E631615513459BAD3389FFF41488A0E98F2B875B6AD5DA68C6DC9760D9C02C7"
+    },
+    {
+      "depot": "base\\media\\radio\\radio_content.questphase",
+      "archive": "basegame_4_gamedata.archive",
+      "sha256": "D59A7C81DD585DDA8D80E2C5B90E06F5D473636C1E3F2A4549F94B50A14B5696"
+    },
+    {
+      "depot": "base\\localization\\en-us\\lipsync\\base\\open_world\\street_stories\\heywood\\vista_del_rey\\sts_hey_rey_06\\scenes\\sts_hey_rey_06_gangers\\v.anims",
+      "archive": "lang_en_voice.archive",
+      "sha256": "F92FD0A8530CADB26F5AFC6A7B9C49729A0F7C18376C9712B2DDDB448C447C17"
+    },
+    {
+      "depot": "towercontinued\\world_interactions\\radio_gate.questphase",
+      "archive": "zzzz_PTFR_Combined.archive",
+      "sha256": "430FE5AC36E92A0080EBA122EC2E965659A3E6FFCCAD8817F1B106C75C695C96"
+    },
+    {
+      "depot": "towercontinued\\world_interactions\\radio_owner.questphase",
+      "archive": "zzzz_PTFR_Combined.archive",
+      "sha256": "8796636002BA98FC9F7BB530A46D5229FF93BCF29F83C0742532BC3E8ADDC746"
+    },
+    {
+      "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+      "archive": "zzzz_PTFR_Combined.archive",
+      "sha256": "8824520DFB6D8BFF508C2F6F0C2CEA3157BD853C6F3360E7C2459809D43C9A6A"
+    },
+    {
+      "depot": "towercontinued\\relationship_mirrors\\m20_gate.questphase",
+      "archive": "zzzz_PTFR_Combined.archive",
+      "sha256": "9484715290EDB96B5CFB9BB317B0C627519FFD4418FAD6C9D579153145DC2992"
+    },
+    {
+      "depot": "towercontinued\\relationship_mirrors\\m20.scene",
+      "archive": "zzzz_PTFR_Combined.archive",
+      "sha256": "F1D8D141C6BC0C95BEC954AD6118D490A4F788D75D8B98116D07DB9DA4B52680"
+    },
+    {
+      "depot": "towercontinued\\relationship_mirrors\\m20_owner.questphase",
+      "archive": "zzzz_PTFR_Combined.archive",
+      "sha256": "C5813158C893253DC9F9831656B59B4B97906D2091EABE72A7FD7708EBA4E450"
+    }
+  ]
+}

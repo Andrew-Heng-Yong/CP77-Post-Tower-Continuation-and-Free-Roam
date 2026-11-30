@@ -1,0 +1,275 @@
+{
+  "placements": {
+    "entrance": {
+      "node": "$/03_night_city/c_westbrook/north_oaks/loc_q108_kerrys_villa_prefabIKUFJJA/loc_q108_kerrys_villa_gameplay_prefabP4GEGUI/#loc_q108_kerrys_villa_devices/{sq011_dvc_kerry_villa_door}_prefabV74ME4I/#sq011_dvc_kerry_villa_door",
+      "entity": 13571971157488049661,
+      "controller": 11467757050947448966,
+      "position": {
+        "$type": "Vector4",
+        "W": 0,
+        "X": 154.060562,
+        "Y": 1069.52197,
+        "Z": 203
+      },
+      "template": "base\\gameplay\\devices\\doors\\custom\\quest\\kerrys_villa.ent",
+      "default": "LOCKED",
+      "auto_close": 0,
+      "mode": "INTERACTIVE",
+      "opened": 0
+    },
+    "side": {
+      "node": "$/03_night_city/c_westbrook/north_oaks/loc_q108_kerrys_villa_prefabIKUFJJA/loc_q108_kerrys_villa_gameplay_prefabP4GEGUI/#loc_q108_kerrys_villa_devices/{sq011_dvc_kerry_side_gate}_prefabSPCJWXA/#sq011_dvc_kerry_side_gate",
+      "entity": 15228894341525552419,
+      "controller": 14921697557676831728,
+      "position": {
+        "$type": "Vector4",
+        "W": 0,
+        "X": 121.713043,
+        "Y": 1107.56067,
+        "Z": 203.014755
+      },
+      "template": "base\\gameplay\\devices\\doors\\final\\single_door.ent",
+      "default": "LOCKED",
+      "auto_close": 1,
+      "mode": "INTERACTIVE",
+      "opened": 0
+    }
+  },
+  "actions": {
+    "quest": {
+      "2412": [
+        "ForceClose",
+        "ForceLock"
+      ],
+      "2415": [
+        "ForceUnlock",
+        "ForceOpen"
+      ],
+      "4464": [
+        "ForceUnlock"
+      ]
+    },
+    "fixup": {
+      "40": [
+        "ForceLock"
+      ],
+      "46": [
+        "ForceUnlock"
+      ]
+    }
+  },
+  "providers": {
+    "archives": 142,
+    "members": [
+      {
+        "alias": "apartment",
+        "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+        "provider": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+        "sha256": "A6648A67402A144254CB0AD981A03F9015328F64907C338ADF58C85E7006561A"
+      },
+      {
+        "alias": "entrance",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_2_16_3_0.streamingsector",
+        "provider": "archive/pc/content/basegame_3_nightcity.archive",
+        "sha256": "02315CF35113EFC8D0A329291691579B28F7292F725F21960D2DAA7C5F94859F"
+      },
+      {
+        "alias": "entrance",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_2_16_3_0.streamingsector",
+        "provider": "archive/pc/ep1/ep1_1_nightcity.archive",
+        "sha256": "B16A0C09C75C868321A50A1243BFFA7704CF4246CCE612CA248C761AB205AD60"
+      },
+      {
+        "alias": "entrance",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_2_16_3_0.streamingsector",
+        "provider": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+        "sha256": "66BC85E53AF1CF66A8A4642A1FA2F53052B474C4F49205FB59ECA863C246FE5C"
+      },
+      {
+        "alias": "fixup",
+        "depot": "base\\quest\\bugfixing\\sidequests\\sq011\\sq011_quest_bugfixes.questphase",
+        "provider": "archive/pc/content/basegame_4_gamedata.archive",
+        "sha256": "69D330A7043DBC93EE4931F2A55ECFABFD9A9253D5BF1B72E64A491D2B176F5A"
+      },
+      {
+        "alias": "quest",
+        "depot": "base\\quest\\side_quests\\sq011\\scenes\\sq011_01_kerry_mansion.scene",
+        "provider": "archive/pc/content/basegame_4_gamedata.archive",
+        "sha256": "A76CC673C14F414315823DB02166623BFB4BB48229306F6EE35847F4A441FE94"
+      },
+      {
+        "alias": "side",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_1_17_3_0.streamingsector",
+        "provider": "archive/pc/content/basegame_3_nightcity.archive",
+        "sha256": "34BE3615DB37B08B60B732834D70948737E0D9FA75AECD5861066F1897F6F0F3"
+      },
+      {
+        "alias": "side",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_1_17_3_0.streamingsector",
+        "provider": "archive/pc/ep1/ep1_1_nightcity.archive",
+        "sha256": "95D51E57D31D56AB6B035EB9164AE16DC66F6018EFC86D8D99E682428A3E9154"
+      },
+      {
+        "alias": "side",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_1_17_3_0.streamingsector",
+        "provider": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+        "sha256": "51D2067597CCE7745870FF6F7C96796122E0941ACAB4C46C22AC10BD63BF099D"
+      },
+      {
+        "alias": "template",
+        "depot": "base\\gameplay\\devices\\doors\\custom\\quest\\kerrys_villa.ent",
+        "provider": "archive/pc/content/basegame_3_nightcity.archive",
+        "sha256": "D6E0D1DA4BED95068403BE6A0F79DAA1947356843B24962DE6EB4225EB4DC8BA"
+      },
+      {
+        "alias": "visitor",
+        "depot": "towercontinued\\housing_h1\\native\\kerry_visitor_owner.questphase",
+        "provider": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+        "sha256": "F740DAB1BBFA775BF5AA5AB293E7F6E6FDAC7EE0EF59BF1511C59CA1826ADFBF"
+      }
+    ]
+  },
+  "saves": {
+    "AutoSave-10": {
+      "sha256": "8EAF1BB67126EED34D518A520DB1654482E10BE2BD78D7ECD58F8FE14DB9A33E",
+      "facts": {
+        "PostTowerFreeRoamActive": 1,
+        "PTFRP0_DR13": 1,
+        "PTFRH1_Ready": 1,
+        "PTFRH1_Revision": 1,
+        "PTFRH1_Fault": null,
+        "PTFRH1_kerry_ScopeIssued": 1,
+        "PTFRH1_kerry_ServiceActive": null,
+        "sq028_kerry_friend": 1,
+        "sq028_kerry_relationship": null,
+        "sq011_done": 1,
+        "q307_done": 1,
+        "q307_finished": 1,
+        "q307_2079": 1,
+        "q307_active": 0,
+        "q307_main_game_killed": 1,
+        "q307_ep1_killed": 1,
+        "q307_debug_reset": null,
+        "PTFRH1_RelationshipsApplied": 1,
+        "PTFRPA2_Started": 1,
+        "q101_done": 1,
+        "PTFRH1_h10_LossApplied": 1,
+        "PTFRH1_northside_LossApplied": 1,
+        "PTFRH1_japantown_LossApplied": 1,
+        "PTFRH1_glen_LossApplied": 1,
+        "PTFRH1_corpo_LossApplied": 1
+      },
+      "controllers": {
+        "entrance": {
+          "isOpened": 1,
+          "isLocked": 0,
+          "isSealed": 0,
+          "isBusy": 0,
+          "deviceState": "ON"
+        },
+        "side": {
+          "isOpened": 0,
+          "isLocked": 0,
+          "isSealed": 0,
+          "isBusy": 0,
+          "deviceState": "ON"
+        }
+      },
+      "metres_from_entrance": 68.65
+    },
+    "AutoSave-13": {
+      "sha256": "16CA1D6BF44E449E3AFB23B1DE68E6397A1105CECF53DA10246E101A15339E6E",
+      "facts": {
+        "PostTowerFreeRoamActive": 1,
+        "PTFRP0_DR13": 1,
+        "PTFRH1_Ready": 1,
+        "PTFRH1_Revision": 1,
+        "PTFRH1_Fault": null,
+        "PTFRH1_kerry_ScopeIssued": 1,
+        "PTFRH1_kerry_ServiceActive": null,
+        "sq028_kerry_friend": 1,
+        "sq028_kerry_relationship": null,
+        "sq011_done": 1,
+        "q307_done": 1,
+        "q307_finished": 1,
+        "q307_2079": 1,
+        "q307_active": 0,
+        "q307_main_game_killed": 1,
+        "q307_ep1_killed": 1,
+        "q307_debug_reset": null,
+        "PTFRH1_RelationshipsApplied": 1,
+        "PTFRPA2_Started": 1,
+        "q101_done": 1,
+        "PTFRH1_h10_LossApplied": 1,
+        "PTFRH1_northside_LossApplied": 1,
+        "PTFRH1_japantown_LossApplied": 1,
+        "PTFRH1_glen_LossApplied": 1,
+        "PTFRH1_corpo_LossApplied": 1
+      },
+      "controllers": {
+        "entrance": {
+          "isOpened": 1,
+          "isLocked": 0,
+          "isSealed": 0,
+          "isBusy": 0,
+          "deviceState": "ON"
+        },
+        "side": {
+          "isOpened": 0,
+          "isLocked": 0,
+          "isSealed": 0,
+          "isBusy": 0,
+          "deviceState": "ON"
+        }
+      },
+      "metres_from_entrance": 2563.5
+    },
+    "ManualSave-10": {
+      "sha256": "62742BF7E77451D5498AB724EEECD10CD2E35AFEF3442361D67A29BBDD486B3B",
+      "facts": {
+        "PostTowerFreeRoamActive": null,
+        "PTFRP0_DR13": null,
+        "PTFRH1_Ready": null,
+        "PTFRH1_Revision": null,
+        "PTFRH1_Fault": null,
+        "PTFRH1_kerry_ScopeIssued": null,
+        "PTFRH1_kerry_ServiceActive": null,
+        "sq028_kerry_friend": 1,
+        "sq028_kerry_relationship": null,
+        "sq011_done": 1,
+        "q307_done": null,
+        "q307_finished": null,
+        "q307_2079": 1,
+        "q307_active": 1,
+        "q307_main_game_killed": 1,
+        "q307_ep1_killed": 1,
+        "q307_debug_reset": null,
+        "PTFRH1_RelationshipsApplied": null,
+        "PTFRPA2_Started": null,
+        "q101_done": 1,
+        "PTFRH1_h10_LossApplied": null,
+        "PTFRH1_northside_LossApplied": null,
+        "PTFRH1_japantown_LossApplied": null,
+        "PTFRH1_glen_LossApplied": null,
+        "PTFRH1_corpo_LossApplied": null
+      },
+      "controllers": {
+        "entrance": {
+          "isOpened": 1,
+          "isLocked": 0,
+          "isSealed": 0,
+          "isBusy": 0,
+          "deviceState": "ON"
+        },
+        "side": {
+          "isOpened": 0,
+          "isLocked": 0,
+          "isSealed": 0,
+          "isBusy": 0,
+          "deviceState": "ON"
+        }
+      },
+      "metres_from_entrance": 1740.94
+    }
+  }
+}

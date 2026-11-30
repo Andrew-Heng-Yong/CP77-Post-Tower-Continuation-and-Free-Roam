@@ -1,0 +1,157 @@
+{
+  "save_sha256": "8EAF1BB67126EED34D518A520DB1654482E10BE2BD78D7ECD58F8FE14DB9A33E",
+  "provider_check_sha256": "7F56EECCC243C8D5BF97FF95C9E520EFB1D4842B8DD04DBDEAFE903AAA42461B",
+  "contact_providers": [
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cyberpunk 2077\\archive\\pc\\content\\basegame_4_gamedata.archive",
+      "sha256": "36881E13EC32B63EA1D253496FF762A097634AC1A51A4391F9378BA36C3FE57E",
+      "json_sha256": "1EC917D421D75ED9B0C5B16785B9C2E62A36C26F5D83A28C98D1E2848FB6C7A2",
+      "contact_type": "Texter",
+      "callable_default": false,
+      "entry_overrides": 0,
+      "mq018_path_and_class_matches": 143
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cyberpunk 2077\\archive\\pc\\ep1\\ep1_2_gamedata.archive",
+      "sha256": "EEACDD83B242429EB977F49AE967E71B5B812AE4455DD50CD1465825AEA38AE6",
+      "json_sha256": "BEF2EBE57CA7D71A940C6AC5CD657FBD6CADEEDFFA867251ADEF1730CB4F4496",
+      "contact_type": "Texter",
+      "callable_default": false,
+      "entry_overrides": 0,
+      "mq018_path_and_class_matches": 143
+    }
+  ],
+  "ep1_catalogue_no_contact": "66C1DA56B776490428683832D86776BBF63A4A7B054E2925917B2F7C65C47D1C",
+  "active_only_filter": true,
+  "status_setter": "native",
+  "runtime_callability": "native",
+  "compiled_readback": "E80CACEC4103A3170A55DB56100B09DEAB067ED4654FC13682DA8896F552399A",
+  "source_sha256": "B4616DA447C24697159AE6E9B95F61A3A5F6A92F056A5D3F725F878BD553DF8C",
+  "persistent_parent_state": 1,
+  "active_thread_and_messages": {
+    "contacts/bartmoss/bartmoss_spam": [
+      2
+    ],
+    "contacts/bartmoss/bartmoss_spam/msg01": [
+      2
+    ],
+    "contacts/bartmoss/bartmoss_spam/msg02": [
+      2
+    ],
+    "contacts/bartmoss/bartmoss_spam/msg05": [
+      2
+    ],
+    "contacts/bartmoss/bartmoss_spam/msg06": [
+      2
+    ],
+    "contacts/bartmoss/bartmoss_spam/msg07": [
+      2
+    ]
+  },
+  "unserialized_required_quest_paths": 143,
+  "saved_sample_fact_checks": {
+    "mq018_active": {
+      "saved": 1,
+      "required": [
+        1,
+        1
+      ]
+    },
+    "mq018_done": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_fortune_found": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_fortuneteller_finished": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_loop": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_paid_fortune": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_shutup": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_started": {
+      "saved": 1,
+      "required": [
+        1,
+        1
+      ]
+    },
+    "mq018_swedenborg_disabled": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_swedenborg_exposed": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_swedenborg_trolled": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_swedenborg_unchanged": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    },
+    "mq018_visit_website": {
+      "saved": null,
+      "required": [
+        0,
+        0
+      ]
+    }
+  },
+  "additional_history_checks": {
+    "mq018_web_bartmosscollective_visited": null,
+    "mq018_debug": null,
+    "mq018_call_nancy_chicken": null,
+    "ep1_standalone": null,
+    "q001_done": 1,
+    "q003_done": 1,
+    "q005_done": 1,
+    "q101_done": 1,
+    "q110_done": 1
+  },
+  "limits": "Absent fact rows were screened using zero as the gameplay default. Unserialized journal states, settled player safety, dynamic callability, mutation and actual menu display require runtime evidence."
+}

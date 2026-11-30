@@ -5,16 +5,22 @@ Cyberpunk 2077: Phantom Liberty, while preserving the ending and its consequence
 
 ## Download the mod
 
-**Open Beta 0.2.0 is prepared locally**, including the user-confirmed
-Viktor clinic-door repair and the required Atelier compatibility correction.
-See the [beta installation guide](release/INSTALL-v0.2.0-beta.md) and
-[release notes](release/NOTES-v0.2.0-beta.md). Installed filenames stay stable:
-future full updates merge into the game folder with **Replace the files in the
-destination**. For an older installation, ask an AI to read
-`readme/AI_CLEANUP_INSTRUCTIONS.md`, or follow the manual cleanup guide beside
-it. The ZIP contains only `archive`, `bin`, `r6` and `readme`. No old ZIP or
-backup is required. The required Atelier edit is documented in the manual guide.
-The public download below remains the previous release until the beta is published.
+**Open Beta 0.3.4 is packaged locally.** For a fresh install or an update,
+merge `archive`, `bin`, `r6` and `red4ext` from the base ZIP into your
+Cyberpunk 2077 folder. The `red4ext` folder contains the first-load Arasaka
+recap plugin.
+[Base ZIP](dist/v0.3.4-beta/Post-Tower-Continuation-and-Free-Roam-v0.3.4-beta.zip) · [Installation guide](release/v0.3.4-beta/MANUAL_CLEANUP_INSTRUCTIONS.md) · [Beta changes](CHANGELOG.md) · [Local package report](release/v0.3.4-beta/REPORT.md)
+
+Post-Tower H10 support for **Computer Anywhere** and **Idle Anywhere** comes
+with the base. Players who want those features install their choice of the
+original mods, Deceptious Quest Core, and Radial Menu Upgrade. [Anywhere setup](release/v0.3.4-beta/MANUAL_CLEANUP_INSTRUCTIONS.md#computer-anywhere-and-idle-anywhere)
+
+A post-Tower playtest also confirmed a live guitar gig and an incoming Missing Persons fixer text. [Mods tested after The Tower](docs/mod_compatibility_20261127.md)
+
+**Using Virtual Atelier 1.6.4?** Download **Virtual Atelier Compatibility v1.2**
+ZIP and merge its `bin` and `r6` folders into the game folder. It fixes the
+news page showing behind the Atelier shop. Players without Atelier need only
+the base download. [Atelier ZIP](dist/0.3.2%20and%200.3.3/Post-Tower-Virtual-Atelier-Compatibility-v1.2.zip) · [Add-on guide](release/v0.3.2-beta/ATELIER.md)
 
 **[Download Post Tower Continuation and Free Roam Alpha Test ZIP](https://github.com/Andrew-Heng-Yong/CP77-Post-Tower-Continuation-and-Free-Roam/releases/download/v0.1.1-alpha.20261024/TowerContinuation-v0.1.1-alpha.20261024.zip)**
 
@@ -24,9 +30,9 @@ The public download below remains the previous release until the beta is publish
 
 Choose the named **TowerContinuation ZIP** under the release's **Assets**. GitHub's
 automatic **Source code** downloads are for development and do not contain the
-packaged mod. This **24 October Alpha Test** includes the current
-Tower mod snapshot. Framework dependencies are separate. Use a separate test save
-and read the installation instructions first.
+packaged mod. The **24 October Alpha Test** is an earlier snapshot. Framework
+dependencies are separate. Use a separate test save and read the installation
+instructions first.
 
 **Post Tower Continuation and Free Roam** is the mod's official name.
 `PTFR`, `TowerContinuation`, and `TowerContinued` remain in internal IDs and

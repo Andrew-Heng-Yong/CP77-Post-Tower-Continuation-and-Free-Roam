@@ -1,0 +1,53 @@
+{
+  "archives": 142,
+  "requested": 5,
+  "rows": [
+    {
+      "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+      "provider": "archive/pc/content/basegame_4_gamedata.archive",
+      "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+      "inputs": [
+        "In1"
+      ],
+      "error": null
+    },
+    {
+      "depot": "base\\open_world\\street_stories\\street_stories.questphase",
+      "provider": "archive/pc/content/basegame_4_gamedata.archive",
+      "sha256": "56229D19BBBB0E918849AFFCB24384975E30A11B0C1E57803CD367DE5522A8A7",
+      "inputs": [
+        "In1",
+        "sts_hey_rey_02_bugfixing"
+      ],
+      "error": null
+    },
+    {
+      "depot": "base\\open_world\\vendors\\vehicles_metaquest\\phases\\vehicles_metaquest_new.questphase",
+      "provider": "archive/pc/content/basegame_4_gamedata.archive",
+      "sha256": "7745182EB508DC5C8D5A4436FB6349F6CEEF0B435480F9F4EFC070458447E298",
+      "inputs": [
+        "In1",
+        "EP1_Standalone"
+      ],
+      "error": null
+    },
+    {
+      "depot": "ep1\\openworld\\street_stories\\ep1_street_stories.questphase",
+      "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+      "sha256": "F713CE495ADB6EC64920CAC8E1783896EE286678424D01A976B24E744431BB00",
+      "inputs": [
+        "In1"
+      ],
+      "error": null
+    },
+    {
+      "depot": "ep1\\openworld\\fixers\\mr_hands\\phases\\mr_hands_fixers_loop.questphase",
+      "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+      "sha256": "62186CFE9A52C5B5E09C7E9EBF71DFA4A779D672ADDCA561892C5F7C094E3149",
+      "inputs": [
+        "In1"
+      ],
+      "error": null
+    }
+  ]
+}

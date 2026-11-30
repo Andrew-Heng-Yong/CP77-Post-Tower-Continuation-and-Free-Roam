@@ -1,0 +1,45 @@
+{
+  "status": "OFFLINE_VERIFIED",
+  "archive": {
+    "relative": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+    "release": "A557791C2E1A42691A6158F97DEBC7AC6FC65A60ACF07F7A4EA8DDEABF9D3BD2",
+    "hold": "77702C7FB13CF464C5B5A1F163FFF834801D5677A7CFF0C07FD24AC01F19B784",
+    "candidate": "4C1F5055345F6B0F5E69AA01AEE45039E89D8B161B8D43C31045CCA7115D10CB",
+    "bytes": 14426112,
+    "before_scene": "262F502611BB5AD67A0691CD88784D86AFD3CA94D800E6C9B179D41458E91775",
+    "after_scene": "8824520DFB6D8BFF508C2F6F0C2CEA3157BD853C6F3360E7C2459809D43C9A6A",
+    "restored_owner": "44FB1941A911AA211AE8D237E93EE09B70158AAD9A30CB8E36FBF962F02156E4",
+    "members": 1776,
+    "preserved_vs_release": 1775,
+    "preserved_vs_hold": 1774,
+    "archives_scanned": 137
+  },
+  "removed_start_ids": [
+    1476,
+    490,
+    493,
+    495,
+    1384
+  ],
+  "removed_notable_ids": [
+    6,
+    1229,
+    1235,
+    1689
+  ],
+  "removed_debug_records": {
+    "sceneNodesDebugSymbols": 77,
+    "sceneEventsDebugSymbols": 20,
+    "workspotsDebugSymbols": 4
+  },
+  "retained_nodes": 44,
+  "prompts": {
+    "4": "dlc6_apart_ch_sit_down",
+    "47": "dlc6_apart_ch_shower_start",
+    "1739": "dlc6_apart_ch_wardrobe",
+    "1616": "dlc6_apart_ch_sit_down_bedroom"
+  },
+  "saved_entry_wait": "1/64078/3 node 3",
+  "fixture_save_sha256": "45E53F9DCEF6C3D098D6329527AAB46ED16E9491FCA91A1697F5A5931DE210BE",
+  "gameplay_verification": "pending"
+}

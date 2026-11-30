@@ -12,7 +12,9 @@ Inspect `prealpha/phone_studios_ph3/prepare_01.py`: it enumerates the three core
 
 ## P2 — Final beta distribution layout
 
-**Status:** final recorded four-folder package PASS, VD1 snapshot. **Prerequisites:** its exact recorded 51-file manifest/candidate and explicit release-packaging authorization.
+The 0.3.4 beta base includes both Anywhere integrations. Its 58 runtime files merge from `archive`, `bin`, `r6` and `red4ext` directly into the game root. The `readme` folder contains the two guides and two manifests. The computer integration obtains its tablet controller from the player’s installed Computer Anywhere through an ArchiveXL resource copy. The separately distributed Virtual Atelier v1.2 add-on supplies its own CET and REDscript files. Earlier base ZIPs and the Atelier ZIP remain in `dist/0.3.2 and 0.3.3`. [Current package report](../../release/v0.3.4-beta/REPORT.md) · [Atelier add-on installation](../../release/v0.3.2-beta/ATELIER.md)
+
+**Historical v0.2.0 status:** recorded four-folder package PASS, VD1 snapshot. **Prerequisites:** its exact recorded 51-file manifest/candidate and explicit release-packaging authorization.
 
 `tools/package_release_020_readme.py` is the final recorded builder. It reads the VD1 candidate and `release/manifest-v0.2.0-beta.json`; it overwrites the prepared dist ZIP/manifests and removes obsolete helper entries under controlled paths. **Do not run it during documentation work or as a way to package PH3.** Its historical invocation is:
 

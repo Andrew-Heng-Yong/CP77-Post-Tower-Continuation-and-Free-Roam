@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "E8EFFFBB90697E13F967AA73E8E85854A1312E76176D8AE2C4972746FC60E9D4",
+  "changed": [
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+      "bytes": 15106048,
+      "sha256": "FF21891FF9C79B175A1A8B86B4EB392ABEBC8B8E30F8E26CE95449B36819EDF4"
+    }
+  ],
+  "packed": {
+    "archive": "FF21891FF9C79B175A1A8B86B4EB392ABEBC8B8E30F8E26CE95449B36819EDF4",
+    "members": 1780,
+    "unchanged_members": 1775,
+    "changes": {
+      "corpo": {
+        "depot": "towercontinued\\housing_h1\\native\\corpo_services.scene",
+        "before": "48944166F10CDAFD986EA9D445B9FFE7A117FA704794A3DDC7BAF508C39D13CA",
+        "after": "3AB19611655463E9EE14615B4DB1E73EA76B47F16CE6D59A3DB47BBE4240BD1C"
+      },
+      "glen": {
+        "depot": "towercontinued\\housing_h1\\native\\glen_services.scene",
+        "before": "F7E03689F9A74A3A6A7EA80ED9A3C72306A6F73256311E7CC09DF1C6AE032DFC",
+        "after": "6575BA3026891B72C7699EF72748FB5A0B1506A494BD7E3D82CB0340657E3550"
+      },
+      "japantown": {
+        "depot": "towercontinued\\housing_h1\\native\\japantown_services.scene",
+        "before": "1490EF0B72C66B0AF2E8CA807DA3F8A2D13F5D7279A49EFB00E286BA847D3B00",
+        "after": "D9C64C93B4975983116509C82B9C02173EDBE99D1E8A6C99B9724F6300CA920C"
+      },
+      "kerry": {
+        "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+        "before": "8824520DFB6D8BFF508C2F6F0C2CEA3157BD853C6F3360E7C2459809D43C9A6A",
+        "after": "B8B905E7729126D9449048E222281DA7C5029EB3B9C94E638C8CF0219815F5C0"
+      },
+      "northside": {
+        "depot": "towercontinued\\housing_h1\\native\\northside_services.scene",
+        "before": "B20C5B6FA3B6FD8E2217FB7340D6B3C355A9622BFD8D171B6DCB12943C55BCDD",
+        "after": "16A2E03B73C07A06B43DCEF395119EADDEA81E931248B6911177484C870CEE0C"
+      }
+    }
+  },
+  "provider_inventory_sha256": "7C5DE93B7B88DC178CB70ABA2733648F3A0816EC77E2E5B39DDFF86EE2F79C23",
+  "archives_scanned": 142,
+  "homes": {
+    "northside": {
+      "depot": "towercontinued\\housing_h1\\native\\northside_services.scene",
+      "caller": [
+        "root/32",
+        12
+      ],
+      "scene_nodes": 140,
+      "blood_nodes_disconnected": [
+        175,
+        176,
+        209
+      ],
+      "refreshed_node": 1534,
+      "normal_shower_cycle": [
+        47,
+        51,
+        172,
+        193,
+        202,
+        179,
+        61,
+        47
+      ]
+    },
+    "japantown": {
+      "depot": "towercontinued\\housing_h1\\native\\japantown_services.scene",
+      "caller": [
+        "root/32",
+        12
+      ],
+      "scene_nodes": 274,
+      "blood_nodes_disconnected": [
+        175,
+        176,
+        209
+      ],
+      "refreshed_node": 1673,
+      "normal_shower_cycle": [
+        47,
+        51,
+        172,
+        193,
+        202,
+        179,
+        61,
+        47
+      ]
+    },
+    "glen": {
+      "depot": "towercontinued\\housing_h1\\native\\glen_services.scene",
+      "caller": [
+        "root/32",
+        12
+      ],
+      "scene_nodes": 221,
+      "blood_nodes_disconnected": [
+        175,
+        176,
+        209
+      ],
+      "refreshed_node": 1422,
+      "normal_shower_cycle": [
+        47,
+        51,
+        172,
+        193,
+        202,
+        179,
+        61,
+        47
+      ]
+    },
+    "corpo": {
+      "depot": "towercontinued\\housing_h1\\native\\corpo_services.scene",
+      "caller": [
+        "root/32",
+        12
+      ],
+      "scene_nodes": 255,
+      "blood_nodes_disconnected": [
+        175,
+        176,
+        209
+      ],
+      "refreshed_node": 1465,
+      "normal_shower_cycle": [
+        47,
+        51,
+        172,
+        193,
+        202,
+        179,
+        61,
+        47
+      ]
+    },
+    "kerry": {
+      "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+      "caller": [
+        "root/3",
+        4
+      ],
+      "scene_nodes": 44,
+      "blood_nodes_disconnected": [
+        175,
+        176,
+        209
+      ],
+      "refreshed_node": 1465,
+      "normal_shower_cycle": [
+        47,
+        51,
+        172,
+        193,
+        202,
+        179,
+        61,
+        47
+      ]
+    }
+  },
+  "gameplay": "PENDING"
+}

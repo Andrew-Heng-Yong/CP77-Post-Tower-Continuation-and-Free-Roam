@@ -1,0 +1,110 @@
+{
+  "status": "INSTALLED_VERIFIED",
+  "game_root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cyberpunk 2077",
+  "files": [
+    {
+      "path": "archive/pc/mod/ComputerAnywhere.archive",
+      "bytes": 53248,
+      "sha256": "575B5A6BCE19CBEF6F4BC5565CC86096FF1713B27BBB07CB0AB410F279271AD4"
+    },
+    {
+      "path": "archive/pc/mod/ComputerAnywhere.archive.xl",
+      "bytes": 67,
+      "sha256": "20D907B535935F58A5AEA05AE7A36303AC1398620FD656CAA3CCBB18779FFA91"
+    },
+    {
+      "path": "r6/tweaks/ComputerAnywhere.yaml",
+      "bytes": 129,
+      "sha256": "E1DDD59849A1F2AE598B76437D9ACB1A088D28267D878BCC5EC8D3FBC3B7136E"
+    },
+    {
+      "path": "r6/scripts/liftcheck.reds",
+      "bytes": 371,
+      "sha256": "C0F8DA99E54A65E1263C91C6D98B001186E86BF8BE29E2158175D76E644BBA8C"
+    },
+    {
+      "path": "archive/pc/mod/#AnywhereLogic.archive",
+      "bytes": 2486272,
+      "sha256": "BA36E13A9F777FDA5E33CCB1C648209807908B835FDBB5B23448C0B0803561F8"
+    },
+    {
+      "path": "archive/pc/mod/#AnywhereLogic.archive.xl",
+      "bytes": 79,
+      "sha256": "9D2FE0D16D714BD10E72635C182B57F6243F9A57DE3602D7464113D651B325C0"
+    },
+    {
+      "path": "r6/tweaks/AnywhereLogic/AnywhereLogic.yaml",
+      "bytes": 1606,
+      "sha256": "22CD5DA9432F294D36CCF5688F2FCAF3EB5986F8EB94C3418CB3B97A2A19E151"
+    },
+    {
+      "path": "r6/scripts/AnywhereLogic/AnywhereLogic.reds",
+      "bytes": 8240,
+      "sha256": "3F86B8C6CEB7B111E25FFF2012E433DBF81AB847C27573BDB666B492AFD45705"
+    }
+  ],
+  "zip_sha256": {
+    "Computer Anywhere 12520 2.2.1 2026-09-12T02-13Z hF7PF47Wt.zip": "C74B6E95CE7FE072BC94B05C2E2306C6C6029DE6DDFD1E55DEB63FDA8083D9F5",
+    "Radial Menu Upgrade for Anywhere mods 26764 1.3.1 2026-10-27T02-38Z psSjsvvho.zip": "0DE7C3B1EB01A59CC6BBF1B3EE9BE5A289A42DD5B3732B68517AC35EE36AF3EF"
+  },
+  "dependencies": [
+    {
+      "path": "archive/pc/mod/zDeceptiousQuestCore.archive",
+      "bytes": 3309568,
+      "sha256": "3FACDA3ACC559D7ECFD16AC2EAFEC9D013BD5E9DC4D6D7F54872EA2DB9FC3F6A"
+    },
+    {
+      "path": "archive/pc/mod/zDeceptiousQuestCore.archive.xl",
+      "bytes": 1206,
+      "sha256": "FACA9743BC6A53F72E7B6533C07C1C6E161A0DF90BFA555088A29FBED69BB2FE"
+    },
+    {
+      "path": "red4ext/RED4ext.dll",
+      "bytes": 1243648,
+      "sha256": "988F26CC714E795C5F4DBE93C381C8BF748551F4FD022D529A0D56E863D65D38"
+    },
+    {
+      "path": "red4ext/plugins/ArchiveXL/ArchiveXL.dll",
+      "bytes": 1979904,
+      "sha256": "B344A66255E1A98A82FCD5AFC47EDA540425373953D72D79C02C264D8555D568"
+    },
+    {
+      "path": "red4ext/plugins/TweakXL/TweakXL.dll",
+      "bytes": 1454080,
+      "sha256": "F313E8B21A3617211710189F28BF28F6C18C4A6474CA9BA6F361CF06C08C6BEA"
+    },
+    {
+      "path": "engine/tools/scc.exe",
+      "bytes": 430080,
+      "sha256": "F7BF0A5A0986AEC61D360AE79A3E957B8E21C0781309193A2A056C7BDE0E90BC"
+    },
+    {
+      "path": "r6/cache/final.redscripts",
+      "bytes": 19280419,
+      "sha256": "B78043064AE90FB80861B0D885D1C8DBCD22070F1DB71F20664D19F2D83C4AAC"
+    },
+    {
+      "path": "r6/cache/final.redscripts.ts",
+      "bytes": 16,
+      "sha256": "225E6BFFC82D8B440F33B19CB224479E34B6D865FAF6FACC66F31FE9B5ED93C4"
+    }
+  ],
+  "compiled_scripts": 167,
+  "compile_sha256": "D7505B0A334BA7CB1C497BDA968DBA4952B1797797EA6656E53B10185BE9809A",
+  "archive_checks": {
+    "status": "PASS",
+    "scan_sha256": "4FBDE8B3F86851DBF5D0799D701A60B91AD6F714175722F2CB0FD2D7A4240E42",
+    "installed_archives": 144,
+    "new_package_members": 31,
+    "native_asset_overlaps": 20,
+    "shared_mod_resource": "base\\quest\\deceptious_quests\\deceptious_quest_23.questphase",
+    "streaming_blocks": {
+      "ComputerAnywhere.archive": "base\\comp_anywhere\\comp.streamingblock",
+      "#AnywhereLogic.archive": "base\\anywhere_logic\\anywhere_sector.streamingblock"
+    }
+  },
+  "tower_sha256": "3E5E4CFFF98126BBAD2C4AAA09D7FA201C156E183C9DFD850EBF9F184CF93156",
+  "overwritten_files": 0,
+  "game_launches": 0,
+  "save_writes": 0
+}

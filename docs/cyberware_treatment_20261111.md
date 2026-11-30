@@ -2,6 +2,8 @@
 
 11 November 2026. Design for stock Cyberpunk 2077 2.5 and Phantom Liberty cyberware and physical recovery after genuine Tower completion. The installed profile is documented in [profiles/README.md](../profiles/README.md).
 
+The 19 November optics rule supersedes the Face and Basic Kiroshi entries in this design. Fitted optics retain optical zoom and the native Focus Mode access needed to use it. Model-specific equipment effects are suppressed. [Installed optics rule](../prealpha/cyberware_optics_20261119_01/REPORT.md)
+
 Reed identifies the Personal Link and simple coprocessors as tolerable. V says even simple muscle boosters are out, and Viktor finds that V’s cortex no longer responds to implant signals. Limited Function therefore retains a specific civilian, cosmetic, or structural function. [Reed’s diagnosis](../research/q307_extracted/json/ep1/quest/main_quests/q307/scenes/q307_03_hospital.scene.json#L23639) · [V’s holocall](../research/q307_extracted/json/ep1/quest/main_quests/q307/scenes/q307_03a_friends_holocall.scene.json#L44736) · [Viktor’s examination](../research/q307_extracted/json/ep1/quest/main_quests/q307/scenes/q307_06_viktor.scene.json#L32876)
 
 ## Cyberware by treatment level

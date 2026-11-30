@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "5D1BC5CE517A7810310BF7FC8C7FC064F98BFC0852ECAF73B14D0B3CA6FF451E",
+  "changed": [
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+      "bytes": 15110144,
+      "sha256": "8459F841F67C5A6583FA1AFB35241E1C40F47AE4BE47CE549FD63F3984B20CE5"
+    }
+  ],
+  "packed": {
+    "archives": 142,
+    "providers": {
+      "ep1\\quest\\main_quests\\q304\\phases\\q304_slider_stash.questphase": {
+        "archive": "archive/pc/ep1/ep1_2_gamedata.archive",
+        "sha256": "F00FBE5F669CE247043F047A0CAE99CD5520763C2D188490B5BA738C6BA7A28A"
+      },
+      "towercontinued\\sidejobs_s23\\ep1\\voodoo_boot.questphase": {
+        "archive": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+        "sha256": "130C276B05BCBAB1B977A97986ED3D17C5BB9B157B2E4BCE0452BC0762C116BD"
+      }
+    },
+    "predecessor": "67269FF5DF5C99A621264BE25487D90B99784018ACA9EC72D04B0E056D5A28E9",
+    "archive": "8459F841F67C5A6583FA1AFB35241E1C40F47AE4BE47CE549FD63F3984B20CE5",
+    "members": 1781,
+    "unchanged_members": 1779,
+    "wrapper": "EA70028F4A7CF451BF0B118C2F5C1B877E49D3B9998CA065160CD53756C72238",
+    "remote_body": "908A492027FE07DF29C550D1A2427B282B2AB25A35496E4D283FF0705C6B2FF3"
+  },
+  "registration": 6479,
+  "authorized_package": "package_03",
+  "admission_cases": 555,
+  "save_projections": {
+    "pre-open": {
+      "save_sha256": "6F10C1DB914336B3F554DBA4DB9997C729ACE21C2DC6DA92F1C054CD023FC65D",
+      "observed_facts": {
+        "PTFRS23_VOODOO_Permit": 0,
+        "PTFRS23_VOODOO_Ready": 1
+      },
+      "door_open": false,
+      "projected_remote": "remote",
+      "projected_loaded": "local"
+    },
+    "open and emptied before PTFR": {
+      "save_sha256": "7E5DE4FDB108215565EBD581B52298F02B414421668A5450CF41E39628CA5644",
+      "observed_facts": {
+        "941229": 1,
+        "PTFRS23_VOODOO_Permit": 0,
+        "PTFRS23_VOODOO_Ready": 1
+      },
+      "door_open": true,
+      "projected_remote": "wait",
+      "projected_loaded": "wait"
+    },
+    "partway through native loot": {
+      "save_sha256": "A3A6F1B7D2561E8CBB58CC6F7BBF7856C59C29B2D8F065D9D88AA0517D9B8009",
+      "observed_facts": {
+        "PTFRS23_VOODOO_Entered": 1,
+        "941229": 1,
+        "PTFRS23_VOODOO_Permit": 1,
+        "PTFRS23_VOODOO_Issued": 1,
+        "PTFRS23_VOODOO_Ready": 1
+      },
+      "door_open": true,
+      "projected_remote": "wait",
+      "projected_loaded": "wait"
+    }
+  },
+  "native_loot_operations": [
+    [
+      "Items.money",
+      8000
+    ],
+    [
+      "Items.q304_slider_stash_shard",
+      1
+    ],
+    [
+      "Items.Preset_Lexington_Rook",
+      1
+    ]
+  ],
+  "inputs": {
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\quest.ps1": "D433151AAA961FCC6A46CBB37CB7BEEAA6087ACEB4963504FDA0DFCE8F1BAF19",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\build.ps1": "33CE1F1D33B9B1896B4364829B468667DDE80EA255970E4BAD3694641C24C441",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\verify_quest.py": "48AE7F57EF2A6F6959E07465B24C08AE65824B36B8A14CC4943E6DF13700FE2E",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\work\\package_03\\readback.json": "0C4F999217702B7C899F499B8194B863E7AEB8B44F4EE0CD3CEDBAC587D953C9",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\work\\package_03\\review\\voodoo_boot.questphase.json": "66B250CFE2F44940B3AF0A36757095541022F93F9EEE198E0C868F6AB226C3EC",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\work\\package_03\\review\\packed_voodoo_boot.questphase.json": "C7A33B698D2AACD77F9EE15E42B4882FA7C6F456BBDFE6AAC4EE0CF28C44CD74",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\work\\package_03\\review\\q304_slider_stash.questphase.json": "A6B4523FCC1196E6C3753F443BC7E14B747CC1303B175DC984CB5667EDADE381",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\work\\package_03\\review\\packed_voodoo_stash_remote.questphase.json": "20147C1E34220AFE36534D9CED6F618C45A535E3DD68146320964614B43FFB9E",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\quest_entry_audit_20261124_01\\registrations.json": "07D644B8C21B84DE1DB8C1731F6E918149827205895BA1AC4361AB1D9B4AFF31",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_treasure_20261106_01\\nov06_autosave_readback.json": "BE4B39B0150486595DAE1F221C1ABD9085151D4554480BB840CFA825B4A047C7",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_treasure_20261106_01\\nov06_pass_readback.json": "A272DFC84A50D060342814FC79B0C43F53DF6732ABDDC0640A1D0EB55EABD9EC",
+    "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_treasure_20261106_01\\nov06_wait.json": "3B8A93E9ABAD4B3893DBD252AF1253C534792FCEE7482C19931CE5965BA4A4B0"
+  },
+  "gameplay": "Remote notification, streaming and save/reload await in-game observation."
+}

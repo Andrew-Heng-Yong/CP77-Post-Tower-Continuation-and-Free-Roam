@@ -1,0 +1,2300 @@
+{
+  "map_branches": [
+    {
+      "id": "sts_bls_ina_11",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_11_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/52",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        41
+      ]
+    },
+    {
+      "id": "sts_bls_ina_11",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_11_map1.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/71",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        41
+      ]
+    },
+    {
+      "id": "sts_bls_ina_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/51",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_bls_ina_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/50",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_bls_ina_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/51",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_bls_ina_09",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_09_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/52",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        39
+      ]
+    },
+    {
+      "id": "sts_bls_ina_09",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_09_map1.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/71",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        39
+      ]
+    },
+    {
+      "id": "sts_bls_ina_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/52",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_bls_ina_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_05_map1.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/72",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_bls_ina_08",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_08_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/51",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        39
+      ]
+    },
+    {
+      "id": "sts_bls_ina_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_04_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/52",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_bls_ina_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_04_map1.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/72",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_bls_ina_07",
+      "depot": "towercontinued\\native_gigs_u9\\sts_bls_ina_07_map0.questphase",
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "graph": "root/50",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_cct_dtn_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_cct_dtn_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "graph": "root/37",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        38
+      ]
+    },
+    {
+      "id": "sts_cct_dtn_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_cct_dtn_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "graph": "root/38",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        41
+      ]
+    },
+    {
+      "id": "sts_cct_dtn_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_cct_dtn_04_map0.questphase",
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "graph": "root/39",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        40
+      ]
+    },
+    {
+      "id": "sts_cct_cpz_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_cct_cpz_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "graph": "root/38",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        39,
+        40
+      ]
+    },
+    {
+      "id": "sts_cct_dtn_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_cct_dtn_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "graph": "root/39",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        39,
+        41
+      ]
+    },
+    {
+      "id": "sts_std_arr_11",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_11_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/49",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        23
+      ]
+    },
+    {
+      "id": "sts_std_arr_11",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_11_map1.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/69",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        23,
+        50
+      ]
+    },
+    {
+      "id": "sts_std_arr_10",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_10_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/49",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_std_arr_10",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_10_map1.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/74",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16,
+        47
+      ]
+    },
+    {
+      "id": "sts_std_rcr_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_rcr_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/51",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        38,
+        46
+      ]
+    },
+    {
+      "id": "sts_std_rcr_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_rcr_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/49",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        40
+      ]
+    },
+    {
+      "id": "sts_std_rcr_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_rcr_05_map1.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/69",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        40,
+        48
+      ]
+    },
+    {
+      "id": "sts_std_rcr_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_rcr_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/50",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        38,
+        45
+      ]
+    },
+    {
+      "id": "sts_std_arr_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/48",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            38,
+            "Out",
+            40,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_std_rcr_04"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        10,
+        38
+      ]
+    },
+    {
+      "id": "sts_std_arr_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/49",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_std_arr_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_arr_05_map1.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/69",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        52
+      ]
+    },
+    {
+      "id": "sts_pac_wwd_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_pac_wwd_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/50",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        40,
+        47
+      ]
+    },
+    {
+      "id": "sts_std_rcr_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_rcr_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/49",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        38
+      ]
+    },
+    {
+      "id": "sts_std_rcr_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_std_rcr_02_map1.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/74",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        38,
+        45
+      ]
+    },
+    {
+      "id": "sts_hey_spr_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_spr_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/97",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "sts_hey_gle_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_gle_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        23
+      ]
+    },
+    {
+      "id": "sts_hey_gle_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_gle_06_map1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/61",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            49,
+            "Out",
+            51,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_hey_spr_01"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        23,
+        49
+      ]
+    },
+    {
+      "id": "sts_hey_spr_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_spr_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        46
+      ]
+    },
+    {
+      "id": "sts_hey_spr_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_spr_01_map1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/61",
+      "tested_edges": 7,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            0,
+            "Out",
+            49,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_hey_gle_06"
+        },
+        {
+          "original_edge": [
+            0,
+            "Out",
+            50,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_hey_rey_06"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        46,
+        51
+      ]
+    },
+    {
+      "id": "sts_hey_gle_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_gle_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/46",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        50
+      ]
+    },
+    {
+      "id": "sts_hey_rey_08",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_rey_08_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        44
+      ]
+    },
+    {
+      "id": "sts_hey_rey_08",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_rey_08_map1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/65",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        50,
+        56
+      ]
+    },
+    {
+      "id": "sts_hey_gle_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_gle_04_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_hey_gle_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_gle_04_map1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/61",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            48,
+            "Out",
+            50,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_hey_rey_06"
+        },
+        {
+          "original_edge": [
+            48,
+            "Out",
+            51,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_hey_spr_01"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        16,
+        48
+      ]
+    },
+    {
+      "id": "sts_hey_rey_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_rey_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        42
+      ]
+    },
+    {
+      "id": "sts_hey_rey_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_rey_06_map1_alias1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/61",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            0,
+            "Out",
+            49,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_hey_gle_06"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        42,
+        50
+      ]
+    },
+    {
+      "id": "sts_hey_spr_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_spr_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/46",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        23,
+        52
+      ]
+    },
+    {
+      "id": "sts_wat_nid_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_04_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        30
+      ]
+    },
+    {
+      "id": "sts_wat_nid_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_04_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/199",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        30,
+        40
+      ]
+    },
+    {
+      "id": "sts_wat_kab_07",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_07_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        19
+      ]
+    },
+    {
+      "id": "sts_wat_kab_07",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_07_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/150",
+      "tested_edges": 7,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            39,
+            "Out",
+            41,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_nid_02"
+        },
+        {
+          "original_edge": [
+            39,
+            "Out",
+            42,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_nid_05"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        19,
+        39
+      ]
+    },
+    {
+      "id": "sts_wat_kab_101",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_101_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/68",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_wat_kab_101",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_101_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/158",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        19
+      ]
+    },
+    {
+      "id": "sts_wat_kab_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        18
+      ]
+    },
+    {
+      "id": "sts_wat_kab_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_06_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/167",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        18,
+        38
+      ]
+    },
+    {
+      "id": "sts_wat_lch_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/69",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        18
+      ]
+    },
+    {
+      "id": "sts_wat_lch_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_06_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/189",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        18,
+        33
+      ]
+    },
+    {
+      "id": "sts_wat_lch_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        25
+      ]
+    },
+    {
+      "id": "sts_wat_lch_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_01_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/154",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        25,
+        40
+      ]
+    },
+    {
+      "id": "sts_wat_kab_107",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_107_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        22
+      ]
+    },
+    {
+      "id": "sts_wat_kab_107",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_107_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/199",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        22,
+        39
+      ]
+    },
+    {
+      "id": "sts_wat_kab_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_wat_kab_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_02_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/150",
+      "tested_edges": 7,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            38,
+            "Out",
+            40,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_lch_05"
+        },
+        {
+          "original_edge": [
+            38,
+            "Out",
+            41,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_nid_02"
+        },
+        {
+          "original_edge": [
+            38,
+            "Out",
+            42,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_nid_05"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        10,
+        38
+      ]
+    },
+    {
+      "id": "sts_wat_nid_12",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_12_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/69",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        26
+      ]
+    },
+    {
+      "id": "sts_wat_nid_12",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_12_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/185",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        26,
+        30
+      ]
+    },
+    {
+      "id": "sts_wat_kab_102",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_102_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        21
+      ]
+    },
+    {
+      "id": "sts_wat_kab_102",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_102_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/199",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        21,
+        38
+      ]
+    },
+    {
+      "id": "sts_wat_kab_08",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_08_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        20
+      ]
+    },
+    {
+      "id": "sts_wat_kab_08",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_08_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/154",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        20,
+        39
+      ]
+    },
+    {
+      "id": "sts_wat_kab_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16
+      ]
+    },
+    {
+      "id": "sts_wat_kab_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_03_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/154",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16,
+        38
+      ]
+    },
+    {
+      "id": "sts_wat_kab_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        23
+      ]
+    },
+    {
+      "id": "sts_wat_kab_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_05_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/158",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        22,
+        27
+      ]
+    },
+    {
+      "id": "sts_wat_nid_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/69",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        25
+      ]
+    },
+    {
+      "id": "sts_wat_nid_06",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_06_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/185",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        25,
+        28
+      ]
+    },
+    {
+      "id": "sts_wat_lch_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/68",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        12
+      ]
+    },
+    {
+      "id": "sts_wat_lch_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_03_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/174",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        12,
+        27
+      ]
+    },
+    {
+      "id": "sts_wat_nid_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/69",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        24
+      ]
+    },
+    {
+      "id": "sts_wat_nid_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_01_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/189",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        24,
+        28
+      ]
+    },
+    {
+      "id": "sts_wat_nid_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        29
+      ]
+    },
+    {
+      "id": "sts_wat_nid_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_03_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/167",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        29,
+        39
+      ]
+    },
+    {
+      "id": "sts_wat_kab_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_04_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/69",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        4
+      ]
+    },
+    {
+      "id": "sts_wat_kab_04",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_kab_04_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/189",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        4,
+        35
+      ]
+    },
+    {
+      "id": "sts_wat_lch_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        26
+      ]
+    },
+    {
+      "id": "sts_wat_lch_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_lch_05_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/150",
+      "tested_edges": 7,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            0,
+            "Out",
+            39,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_kab_07"
+        },
+        {
+          "original_edge": [
+            40,
+            "Out",
+            42,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_nid_05"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        26,
+        40
+      ]
+    },
+    {
+      "id": "sts_wat_nid_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        31
+      ]
+    },
+    {
+      "id": "sts_wat_nid_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_05_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/150",
+      "tested_edges": 8,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            0,
+            "Out",
+            39,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_kab_07"
+        },
+        {
+          "original_edge": [
+            0,
+            "Out",
+            40,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_lch_05"
+        },
+        {
+          "original_edge": [
+            0,
+            "Out",
+            41,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_nid_02"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        31,
+        42
+      ]
+    },
+    {
+      "id": "sts_wat_nid_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/67",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        28
+      ]
+    },
+    {
+      "id": "sts_wat_nid_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wat_nid_02_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/150",
+      "tested_edges": 7,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            0,
+            "Out",
+            39,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_kab_07"
+        },
+        {
+          "original_edge": [
+            0,
+            "Out",
+            40,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wat_lch_05"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        28,
+        41
+      ]
+    },
+    {
+      "id": "sts_wbr_jpn_03",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wbr_jpn_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/71",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        38
+      ]
+    },
+    {
+      "id": "sts_hey_rey_09",
+      "depot": "towercontinued\\native_gigs_u9\\sts_hey_rey_09_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/70",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        39,
+        42
+      ]
+    },
+    {
+      "id": "sts_wbr_jpn_05",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wbr_jpn_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/70",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        40
+      ]
+    },
+    {
+      "id": "sts_wbr_jpn_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wbr_jpn_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/80",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        23,
+        43
+      ]
+    },
+    {
+      "id": "sts_wbr_hil_07",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wbr_hil_07_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/79",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16,
+        43
+      ]
+    },
+    {
+      "id": "sts_wbr_hil_01",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wbr_hil_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/80",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            42,
+            "Out",
+            44,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wbr_jpn_12"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        10,
+        42
+      ]
+    },
+    {
+      "id": "sts_wbr_jpn_02",
+      "depot": "towercontinued\\native_gigs_u9\\sts_wbr_jpn_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/79",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        18,
+        44
+      ]
+    },
+    {
+      "id": "sts_std_arr_03",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_std_arr_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "graph": "root/48",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16,
+        39
+      ]
+    },
+    {
+      "id": "sts_hey_gle_03",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_hey_gle_03_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10
+      ]
+    },
+    {
+      "id": "sts_hey_gle_03",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_hey_gle_03_map1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/65",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        48
+      ]
+    },
+    {
+      "id": "sts_hey_gle_05",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_hey_gle_05_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/47",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        49
+      ]
+    },
+    {
+      "id": "sts_hey_rey_01",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_hey_rey_01_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/45",
+      "tested_edges": 3,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        40
+      ]
+    },
+    {
+      "id": "sts_hey_rey_01",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_hey_rey_01_map1.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/65",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        49,
+        52
+      ]
+    },
+    {
+      "id": "sts_hey_rey_02",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_hey_rey_02_map0.questphase",
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "graph": "root/46",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        16,
+        51
+      ]
+    },
+    {
+      "id": "sts_wat_nid_07",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_wat_nid_07_map0.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/68",
+      "tested_edges": 4,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        14
+      ]
+    },
+    {
+      "id": "sts_wat_nid_07",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_wat_nid_07_map1.questphase",
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "graph": "root/174",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        28,
+        32
+      ]
+    },
+    {
+      "id": "sts_wbr_hil_06",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_wbr_hil_06_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/106",
+      "tested_edges": 5,
+      "isolated_foreign_pins": [],
+      "own_pin_writers_reachable": [
+        10,
+        38
+      ]
+    },
+    {
+      "id": "sts_wbr_jpn_12",
+      "depot": "towercontinued\\gigs_u10\\native\\sts_wbr_jpn_12_map0.questphase",
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "graph": "root/80",
+      "tested_edges": 6,
+      "isolated_foreign_pins": [
+        {
+          "original_edge": [
+            0,
+            "Out",
+            43,
+            "Active"
+          ],
+          "other_gig_pin": "points_of_interest/street_stories/sts_wbr_jpn_01"
+        }
+      ],
+      "own_pin_writers_reachable": [
+        19,
+        44
+      ]
+    }
+  ],
+  "tiers": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\bls_tier5_native.questphase",
+      "threshold": 5,
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\bls_tier7_native.questphase",
+      "threshold": 7,
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\bls_tier2_native.questphase",
+      "threshold": 2,
+      "source": "base\\open_world\\fixers\\dakota\\phases\\dakota.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier1_native.questphase",
+      "threshold": 1,
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier3_native.questphase",
+      "threshold": 3,
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier5_native.questphase",
+      "threshold": 5,
+      "source": "base\\open_world\\fixers\\dyno\\phases\\dyno.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier3_native.questphase",
+      "threshold": 3,
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier6_native.questphase",
+      "threshold": 6,
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier8_native.questphase",
+      "threshold": 8,
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier10_native.questphase",
+      "threshold": 10,
+      "source": "base\\open_world\\fixers\\el_capitan\\phases\\el_capitan.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier4_native.questphase",
+      "threshold": 4,
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier7_native.questphase",
+      "threshold": 7,
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier10_native.questphase",
+      "threshold": 10,
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier11_native.questphase",
+      "threshold": 11,
+      "source": "base\\open_world\\fixers\\padre\\phases\\padre.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier8_native_alias1.questphase",
+      "threshold": 8,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier11_native.questphase",
+      "threshold": 11,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier13_native.questphase",
+      "threshold": 13,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier15_native.questphase",
+      "threshold": 15,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier17_native.questphase",
+      "threshold": 17,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier19_native.questphase",
+      "threshold": 19,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier5_native.questphase",
+      "threshold": 5,
+      "source": "base\\open_world\\fixers\\reggie\\phases\\reggie.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier2_native.questphase",
+      "threshold": 2,
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier5_native.questphase",
+      "threshold": 5,
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier7_native.questphase",
+      "threshold": 7,
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    },
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier8_native.questphase",
+      "threshold": 8,
+      "source": "base\\open_world\\fixers\\wakako\\phases\\wakako.questphase",
+      "changed_nodes": [],
+      "unmatched_recipe_edges": []
+    }
+  ],
+  "ep1_tier3": {
+    "depot": "towercontinued\\special_gigs_u9\\ep1_tier3_gate.questphase",
+    "graph": "root/50/9",
+    "native_donor": "ep1\\openworld\\street_stories\\ep1_street_stories.questphase",
+    "nodes": 17,
+    "edges": 19,
+    "exact": true
+  },
+  "u10_region_request_writers": [
+    "sts_hey_gle_03",
+    "sts_hey_gle_05",
+    "sts_hey_rey_01",
+    "sts_hey_rey_02",
+    "sts_std_arr_03",
+    "sts_wat_nid_07",
+    "sts_wbr_hil_06",
+    "sts_wbr_jpn_12"
+  ],
+  "entry_poi_active_nodes": {
+    "sts_cct_dtn_03": [
+      {
+        "graph": "root",
+        "node": 51,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_03"
+      }
+    ],
+    "sts_bls_ina_11": [
+      {
+        "graph": "root",
+        "node": 45,
+        "path": "points_of_interest/street_stories/sts_bls_ina_11"
+      }
+    ],
+    "sts_cct_dtn_02": [
+      {
+        "graph": "root",
+        "node": 35,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_02"
+      },
+      {
+        "graph": "root",
+        "node": 42,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_02"
+      }
+    ],
+    "sts_cct_dtn_04": [
+      {
+        "graph": "root",
+        "node": 39,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_04"
+      },
+      {
+        "graph": "root",
+        "node": 43,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_04"
+      }
+    ],
+    "sts_hey_spr_06": [
+      {
+        "graph": "root",
+        "node": 34,
+        "path": "points_of_interest/street_stories/sts_hey_spr_06"
+      }
+    ],
+    "sts_hey_gle_06": [
+      {
+        "graph": "root",
+        "node": 68,
+        "path": "points_of_interest/street_stories/sts_hey_gle_06"
+      }
+    ],
+    "sts_hey_spr_01": [
+      {
+        "graph": "root",
+        "node": 46,
+        "path": "points_of_interest/street_stories/sts_hey_spr_01"
+      }
+    ],
+    "sts_std_arr_11": [
+      {
+        "graph": "root",
+        "node": 60,
+        "path": "points_of_interest/street_stories/sts_std_arr_11"
+      },
+      {
+        "graph": "root",
+        "node": 66,
+        "path": "points_of_interest/street_stories/sts_std_arr_11"
+      }
+    ],
+    "sts_std_arr_10": [
+      {
+        "graph": "root",
+        "node": 61,
+        "path": "points_of_interest/street_stories/sts_std_arr_10"
+      },
+      {
+        "graph": "root",
+        "node": 67,
+        "path": "points_of_interest/street_stories/sts_std_arr_10"
+      }
+    ],
+    "sts_wat_nid_04": [
+      {
+        "graph": "root",
+        "node": 68,
+        "path": "points_of_interest/street_stories/sts_wat_nid_04"
+      }
+    ],
+    "sts_wat_kab_07": [
+      {
+        "graph": "root",
+        "node": 165,
+        "path": "points_of_interest/street_stories/sts_wat_kab_07"
+      }
+    ],
+    "sts_wat_kab_101": [
+      {
+        "graph": "root",
+        "node": 103,
+        "path": "points_of_interest/street_stories/sts_wat_kab_101"
+      },
+      {
+        "graph": "root",
+        "node": 122,
+        "path": "points_of_interest/street_stories/sts_wat_kab_101"
+      }
+    ],
+    "sts_wat_kab_06": [
+      {
+        "graph": "root",
+        "node": 121,
+        "path": "points_of_interest/street_stories/sts_wat_kab_06"
+      }
+    ],
+    "sts_wat_lch_06": [
+      {
+        "graph": "root",
+        "node": 20,
+        "path": "points_of_interest/street_stories/sts_wat_lch_06"
+      },
+      {
+        "graph": "root",
+        "node": 45,
+        "path": "points_of_interest/street_stories/sts_wat_lch_06"
+      }
+    ],
+    "sts_wbr_jpn_03": [
+      {
+        "graph": "root",
+        "node": 29,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_03"
+      },
+      {
+        "graph": "root",
+        "node": 55,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_03"
+      }
+    ],
+    "sts_wat_lch_01": [
+      {
+        "graph": "root",
+        "node": 44,
+        "path": "points_of_interest/street_stories/sts_wat_lch_01"
+      }
+    ],
+    "sts_wat_kab_107": [
+      {
+        "graph": "root",
+        "node": 118,
+        "path": "points_of_interest/street_stories/sts_wat_kab_107"
+      }
+    ],
+    "sts_hey_gle_01": [
+      {
+        "graph": "root",
+        "node": 40,
+        "path": "points_of_interest/street_stories/sts_hey_gle_01"
+      },
+      {
+        "graph": "root",
+        "node": 49,
+        "path": "points_of_interest/street_stories/sts_hey_gle_01"
+      }
+    ],
+    "sts_hey_rey_08": [
+      {
+        "graph": "root",
+        "node": 43,
+        "path": "points_of_interest/street_stories/sts_hey_rey_08"
+      }
+    ],
+    "sts_std_rcr_01": [
+      {
+        "graph": "root",
+        "node": 61,
+        "path": "points_of_interest/street_stories/sts_std_rcr_01"
+      },
+      {
+        "graph": "root",
+        "node": 64,
+        "path": "points_of_interest/street_stories/sts_std_rcr_01"
+      }
+    ],
+    "sts_cct_cpz_01": [
+      {
+        "graph": "root",
+        "node": 13,
+        "path": "points_of_interest/street_stories/sts_cct_cpz_01"
+      },
+      {
+        "graph": "root",
+        "node": 15,
+        "path": "points_of_interest/street_stories/sts_cct_cpz_01"
+      }
+    ],
+    "sts_bls_ina_02": [
+      {
+        "graph": "root",
+        "node": 41,
+        "path": "points_of_interest/street_stories/sts_bls_ina_02"
+      }
+    ],
+    "sts_bls_ina_03": [
+      {
+        "graph": "root",
+        "node": 72,
+        "path": "points_of_interest/street_stories/sts_bls_ina_03"
+      },
+      {
+        "graph": "root/3",
+        "node": 5,
+        "path": "points_of_interest/street_stories/sts_bls_ina_03"
+      }
+    ],
+    "sts_bls_ina_06": [
+      {
+        "graph": "root",
+        "node": 40,
+        "path": "points_of_interest/street_stories/sts_bls_ina_06"
+      }
+    ],
+    "sts_bls_ina_09": [
+      {
+        "graph": "root",
+        "node": 44,
+        "path": "points_of_interest/street_stories/sts_bls_ina_09"
+      }
+    ],
+    "sts_bls_ina_05": [
+      {
+        "graph": "root",
+        "node": 46,
+        "path": "points_of_interest/street_stories/sts_bls_ina_05"
+      }
+    ],
+    "sts_bls_ina_08": [
+      {
+        "graph": "root",
+        "node": 42,
+        "path": "points_of_interest/street_stories/sts_bls_ina_08"
+      }
+    ],
+    "sts_bls_ina_04": [
+      {
+        "graph": "root",
+        "node": 43,
+        "path": "points_of_interest/street_stories/sts_bls_ina_04"
+      }
+    ],
+    "sts_cct_dtn_05": [
+      {
+        "graph": "root",
+        "node": 40,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_05"
+      },
+      {
+        "graph": "root",
+        "node": 44,
+        "path": "points_of_interest/street_stories/sts_cct_dtn_05"
+      }
+    ],
+    "sts_hey_gle_04": [
+      {
+        "graph": "root",
+        "node": 67,
+        "path": "points_of_interest/street_stories/sts_hey_gle_04"
+      }
+    ],
+    "sts_hey_rey_06": [
+      {
+        "graph": "root",
+        "node": 61,
+        "path": "points_of_interest/street_stories/sts_hey_rey_06"
+      }
+    ],
+    "sts_hey_spr_03": [
+      {
+        "graph": "root",
+        "node": 35,
+        "path": "points_of_interest/street_stories/sts_hey_spr_03"
+      },
+      {
+        "graph": "root",
+        "node": 37,
+        "path": "points_of_interest/street_stories/sts_hey_spr_03"
+      }
+    ],
+    "sts_pac_cvi_02": [
+      {
+        "graph": "root",
+        "node": 7,
+        "path": "points_of_interest/street_stories/sts_pac_cvi_02"
+      }
+    ],
+    "sts_std_rcr_05": [
+      {
+        "graph": "root",
+        "node": 53,
+        "path": "points_of_interest/street_stories/sts_std_rcr_05"
+      },
+      {
+        "graph": "root",
+        "node": 65,
+        "path": "points_of_interest/street_stories/sts_std_rcr_05"
+      }
+    ],
+    "sts_std_rcr_03": [
+      {
+        "graph": "root",
+        "node": 55,
+        "path": "points_of_interest/street_stories/sts_std_rcr_03"
+      },
+      {
+        "graph": "root",
+        "node": 67,
+        "path": "points_of_interest/street_stories/sts_std_rcr_03"
+      }
+    ],
+    "sts_std_arr_06": [
+      {
+        "graph": "root/9",
+        "node": 11,
+        "path": "points_of_interest/street_stories/sts_std_arr_06"
+      }
+    ],
+    "sts_std_arr_01": [
+      {
+        "graph": "root",
+        "node": 77,
+        "path": "points_of_interest/street_stories/sts_std_arr_01"
+      }
+    ],
+    "sts_wat_kab_02": [
+      {
+        "graph": "root",
+        "node": 164,
+        "path": "points_of_interest/street_stories/sts_wat_kab_02"
+      }
+    ],
+    "sts_wat_kab_01": [
+      {
+        "graph": "root/1",
+        "node": 5,
+        "path": "points_of_interest/street_stories/sts_wat_kab_01"
+      }
+    ],
+    "sts_wat_nid_12": [
+      {
+        "graph": "root",
+        "node": 30,
+        "path": "points_of_interest/street_stories/sts_wat_nid_12"
+      },
+      {
+        "graph": "root",
+        "node": 71,
+        "path": "points_of_interest/street_stories/sts_wat_nid_12"
+      }
+    ],
+    "sts_hey_rey_09": [
+      {
+        "graph": "root",
+        "node": 44,
+        "path": "points_of_interest/street_stories/sts_hey_rey_09"
+      },
+      {
+        "graph": "root",
+        "node": 54,
+        "path": "points_of_interest/street_stories/sts_hey_rey_09"
+      }
+    ],
+    "sts_wbr_jpn_05": [
+      {
+        "graph": "root",
+        "node": 28,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_05"
+      },
+      {
+        "graph": "root",
+        "node": 51,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_05"
+      }
+    ],
+    "sts_wat_kab_102": [
+      {
+        "graph": "root",
+        "node": 117,
+        "path": "points_of_interest/street_stories/sts_wat_kab_102"
+      }
+    ],
+    "sts_wat_kab_08": [
+      {
+        "graph": "root",
+        "node": 120,
+        "path": "points_of_interest/street_stories/sts_wat_kab_08"
+      }
+    ],
+    "sts_wat_kab_03": [
+      {
+        "graph": "root",
+        "node": 119,
+        "path": "points_of_interest/street_stories/sts_wat_kab_03"
+      }
+    ],
+    "sts_wat_kab_05": [
+      {
+        "graph": "root",
+        "node": 105,
+        "path": "points_of_interest/street_stories/sts_wat_kab_05"
+      },
+      {
+        "graph": "root",
+        "node": 123,
+        "path": "points_of_interest/street_stories/sts_wat_kab_05"
+      }
+    ],
+    "sts_wat_nid_06": [
+      {
+        "graph": "root",
+        "node": 28,
+        "path": "points_of_interest/street_stories/sts_wat_nid_06"
+      },
+      {
+        "graph": "root",
+        "node": 70,
+        "path": "points_of_interest/street_stories/sts_wat_nid_06"
+      }
+    ],
+    "sts_wat_lch_03": [
+      {
+        "graph": "root",
+        "node": 34,
+        "path": "points_of_interest/street_stories/sts_wat_lch_03"
+      },
+      {
+        "graph": "root",
+        "node": 43,
+        "path": "points_of_interest/street_stories/sts_wat_lch_03"
+      }
+    ],
+    "sts_std_arr_12": [
+      {
+        "graph": "root/10",
+        "node": 11,
+        "path": "points_of_interest/street_stories/sts_std_arr_12"
+      }
+    ],
+    "sts_std_arr_05": [
+      {
+        "graph": "root",
+        "node": 59,
+        "path": "points_of_interest/street_stories/sts_std_arr_05"
+      },
+      {
+        "graph": "root",
+        "node": 65,
+        "path": "points_of_interest/street_stories/sts_std_arr_05"
+      }
+    ],
+    "sts_wat_nid_01": [
+      {
+        "graph": "root",
+        "node": 29,
+        "path": "points_of_interest/street_stories/sts_wat_nid_01"
+      },
+      {
+        "graph": "root",
+        "node": 72,
+        "path": "points_of_interest/street_stories/sts_wat_nid_01"
+      }
+    ],
+    "sts_wat_nid_03": [
+      {
+        "graph": "root",
+        "node": 69,
+        "path": "points_of_interest/street_stories/sts_wat_nid_03"
+      }
+    ],
+    "sts_wbr_jpn_01": [
+      {
+        "graph": "root",
+        "node": 56,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_01"
+      }
+    ],
+    "sts_wat_kab_04": [
+      {
+        "graph": "root",
+        "node": 56,
+        "path": "points_of_interest/street_stories/sts_wat_kab_04"
+      },
+      {
+        "graph": "root",
+        "node": 124,
+        "path": "points_of_interest/street_stories/sts_wat_kab_04"
+      }
+    ],
+    "sts_wat_lch_05": [
+      {
+        "graph": "root",
+        "node": 64,
+        "path": "points_of_interest/street_stories/sts_wat_lch_05"
+      }
+    ],
+    "sts_bls_ina_07": [
+      {
+        "graph": "root",
+        "node": 73,
+        "path": "points_of_interest/street_stories/sts_bls_ina_07"
+      },
+      {
+        "graph": "root/3",
+        "node": 6,
+        "path": "points_of_interest/street_stories/sts_bls_ina_07"
+      }
+    ],
+    "sts_ep1_04": [
+      {
+        "graph": "root/50",
+        "node": 14,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_04"
+      }
+    ],
+    "sts_ep1_03": [
+      {
+        "graph": "root/50",
+        "node": 13,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_03"
+      }
+    ],
+    "sts_pac_wwd_05": [
+      {
+        "graph": "root",
+        "node": 68,
+        "path": "points_of_interest/street_stories/sts_pac_wwd_05"
+      }
+    ],
+    "sts_wat_nid_05": [
+      {
+        "graph": "root",
+        "node": 102,
+        "path": "points_of_interest/street_stories/sts_wat_nid_05"
+      }
+    ],
+    "sts_wbr_hil_07": [
+      {
+        "graph": "root",
+        "node": 45,
+        "path": "points_of_interest/street_stories/sts_wbr_hil_07"
+      }
+    ],
+    "sts_wbr_hil_01": [
+      {
+        "graph": "root",
+        "node": 34,
+        "path": "points_of_interest/street_stories/sts_wbr_hil_01"
+      }
+    ],
+    "sts_ep1_13": [
+      {
+        "graph": "root/50",
+        "node": 5,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_13"
+      }
+    ],
+    "sts_ep1_01": [
+      {
+        "graph": "root/50",
+        "node": 12,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_01"
+      }
+    ],
+    "sts_ep1_12": [
+      {
+        "graph": "root/50",
+        "node": 16,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_12"
+      }
+    ],
+    "sts_ep1_10": [
+      {
+        "graph": "root/50",
+        "node": 15,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_10"
+      }
+    ],
+    "sts_ep1_08": [
+      {
+        "graph": "root/50",
+        "node": 17,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_08"
+      }
+    ],
+    "sts_ep1_07": [
+      {
+        "graph": "root/50",
+        "node": 18,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_07"
+      }
+    ],
+    "sts_wat_nid_02": [
+      {
+        "graph": "root",
+        "node": 101,
+        "path": "points_of_interest/street_stories/sts_wat_nid_02"
+      }
+    ],
+    "sts_wbr_jpn_02": [
+      {
+        "graph": "root",
+        "node": 72,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_02"
+      }
+    ],
+    "sts_ep1_06": [
+      {
+        "graph": "root/50",
+        "node": 3,
+        "path": "ep1/points_of_interest/street_stories/sts_ep1_06"
+      }
+    ],
+    "sts_std_rcr_02": [
+      {
+        "graph": "root",
+        "node": 66,
+        "path": "points_of_interest/street_stories/sts_std_rcr_02"
+      }
+    ],
+    "sts_hey_gle_03": [
+      {
+        "graph": "root",
+        "node": 46,
+        "path": "points_of_interest/street_stories/sts_hey_gle_03"
+      }
+    ],
+    "sts_hey_gle_05": [
+      {
+        "graph": "root",
+        "node": 50,
+        "path": "points_of_interest/street_stories/sts_hey_gle_05"
+      }
+    ],
+    "sts_hey_rey_01": [
+      {
+        "graph": "root",
+        "node": 44,
+        "path": "points_of_interest/street_stories/sts_hey_rey_01"
+      }
+    ],
+    "sts_hey_rey_02": [
+      {
+        "graph": "root",
+        "node": 45,
+        "path": "points_of_interest/street_stories/sts_hey_rey_02"
+      }
+    ],
+    "sts_std_arr_03": [
+      {
+        "graph": "root",
+        "node": 78,
+        "path": "points_of_interest/street_stories/sts_std_arr_03"
+      }
+    ],
+    "sts_wat_nid_07": [
+      {
+        "graph": "root",
+        "node": 67,
+        "path": "points_of_interest/street_stories/sts_wat_nid_07"
+      }
+    ],
+    "sts_wbr_hil_06": [
+      {
+        "graph": "root",
+        "node": 21,
+        "path": "points_of_interest/street_stories/sts_wbr_hil_06"
+      }
+    ],
+    "sts_wbr_jpn_12": [
+      {
+        "graph": "root",
+        "node": 57,
+        "path": "points_of_interest/street_stories/sts_wbr_jpn_12"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "verification_sha256": "2B69733F967539FC61559AC98DA4E83FC1E11358F7291F827C447EA2D3716FFB",
+  "cases": [
+    "install and rollback",
+    "interruption after replacement",
+    "unknown target drift"
+  ]
+}

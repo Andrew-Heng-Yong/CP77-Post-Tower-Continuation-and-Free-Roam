@@ -1,0 +1,169 @@
+{
+  "scope": "Seven district awards and Quartz Bandit. Matching native journal writers only. Requires separate earned-owner and actual delivery review.",
+  "rows": [
+    {
+      "id": "badlands_reward",
+      "title": "Every Grain of Sand",
+      "journal": "quests/street_stories/badlands/badlands_reward",
+      "writers": [
+        {
+          "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+          "sites": [
+            [
+              "root/4/7",
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city_center_reward",
+      "title": "Gas Gas Gas",
+      "journal": "quests/street_stories/city_center/city_center_reward",
+      "writers": [
+        {
+          "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+          "sites": [
+            [
+              "root/4/3",
+              12
+            ],
+            [
+              "root/4/3",
+              30
+            ],
+            [
+              "root/4/5",
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heywood_reward",
+      "title": "God Bless This Mess",
+      "journal": "quests/street_stories/heywood/heywood_reward",
+      "writers": [
+        {
+          "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+          "sites": [
+            [
+              "root/4/4",
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "santo_domingo_reward",
+      "title": "Ride Captain Ride",
+      "journal": "quests/street_stories/santo_domingo/santo_domingo_reward",
+      "writers": [
+        {
+          "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+          "sites": [
+            [
+              "root/4/5",
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watson_reward",
+      "title": "Last Call",
+      "journal": "quests/street_stories/watson/watson_reward",
+      "writers": [
+        {
+          "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+          "sites": [
+            [
+              "root/4/2",
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "westbrook_reward",
+      "title": "Professional Widow",
+      "journal": "quests/street_stories/wesbrook/westbrook_reward",
+      "writers": [
+        {
+          "depot": "base\\open_world\\street_stories\\street_stories_new_fixer_loop.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "D02AB1709E8F80653532DB869DF6842D8E74BB0C09F33A700C488214CE477C5F",
+          "sites": [
+            [
+              "root/4/6",
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archer_bandit",
+      "title": "Quartz \"Bandit\"",
+      "journal": "quests/vehicle_metaquest/archer_bandit",
+      "writers": [
+        {
+          "depot": "base\\open_world\\vendors\\vehicles_metaquest\\phases\\vehicles_metaquest_new.questphase",
+          "provider": "archive/pc/content/basegame_4_gamedata.archive",
+          "sha256": "7745182EB508DC5C8D5A4436FB6349F6CEEF0B435480F9F4EFC070458447E298",
+          "sites": [
+            [
+              "root/3",
+              45
+            ],
+            [
+              "root/4/28/54/15",
+              14
+            ],
+            [
+              "root/4/28/54/27",
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combat_zone_reward",
+      "title": "Hi Ho Silver Lining",
+      "journal": "ep1/quests/street_stories/combat_zone_reward",
+      "writers": [
+        {
+          "depot": "ep1\\openworld\\fixers\\mr_hands\\phases\\mr_hands_fixers_loop.questphase",
+          "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+          "sha256": "62186CFE9A52C5B5E09C7E9EBF71DFA4A779D672ADDCA561892C5F7C094E3149",
+          "sites": [
+            [
+              "root/20",
+              3
+            ],
+            [
+              "root/20",
+              28
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

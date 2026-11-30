@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "74521DCD370D7A90C33D5F4768308C6D051D0B6A51A583B3E38118718A987BA5",
+  "changed": [
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+      "bytes": 15106048,
+      "sha256": "67269FF5DF5C99A621264BE25487D90B99784018ACA9EC72D04B0E056D5A28E9"
+    }
+  ],
+  "packed": {
+    "archive": "67269FF5DF5C99A621264BE25487D90B99784018ACA9EC72D04B0E056D5A28E9",
+    "members": 1780,
+    "unchanged_members": 1779,
+    "changes": {
+      "kerry": {
+        "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+        "before": "AAC44AF49167474CFA3C8EDDB844270B4BDD83B839DE2ED9027D3AFA923B7B29",
+        "after": "A6648A67402A144254CB0AD981A03F9015328F64907C338ADF58C85E7006561A"
+      }
+    }
+  },
+  "provider_inventory_sha256": "DDA52C6FB883A446D91891E436138BEDD10369DE1660B3894E63566E0962857B",
+  "archives_scanned": 142,
+  "findings_sha256": "4497B51D6B8831B01D860EE01757C328515372E7501AAA3647D446BBB36794A6",
+  "captured_slots": 1,
+  "player_slot": 0,
+  "retained_native_reference": "dlc\\dlc6_apart\\scenes\\lipsync\\en\\dlc6_apart_kerry_villa_interactions\\v.anims",
+  "control_scenes": {
+    "northside": {
+      "player_slot": 0,
+      "slots": 1
+    },
+    "japantown": {
+      "player_slot": 0,
+      "slots": 1
+    },
+    "glen": {
+      "player_slot": 0,
+      "slots": 1
+    },
+    "corpo": {
+      "player_slot": 0,
+      "slots": 1
+    },
+    "mirror": {
+      "player_slot": 0,
+      "slots": 1
+    }
+  },
+  "interaction_cycles": {
+    "seat": [
+      4,
+      8,
+      10,
+      33,
+      40,
+      504,
+      4
+    ],
+    "shower": [
+      47,
+      51,
+      172,
+      193,
+      202,
+      179,
+      61,
+      47
+    ],
+    "bedroom_seat": [
+      1616,
+      1618,
+      1624,
+      1626,
+      1632,
+      1634,
+      1616
+    ],
+    "wardrobe": [
+      1739,
+      1737,
+      1741,
+      1735,
+      1739
+    ]
+  },
+  "saved_graph_nodes_preserved": 44,
+  "gameplay": "PENDING"
+}

@@ -1,0 +1,157 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "E6EFC9B44F2472936343B4400073C698A8B9C8480D279B88A5FF3F54A62B6B27",
+  "changed": [
+    {
+      "path": "r6/scripts/PTFR_Consolidated/PTFR_Housing.reds",
+      "bytes": 82940,
+      "sha256": "E72FE8FDBBB2B8F2C4A4363B3B08D22CC486A1273DB76E93998B798559CA1D74"
+    }
+  ],
+  "archive": "8459F841F67C5A6583FA1AFB35241E1C40F47AE4BE47CE549FD63F3984B20CE5",
+  "archive_source": "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\voodoo_entry_20261124_01\\work\\package_03\\source",
+  "compiled_sources": 165,
+  "compile_proof": "C0F6788677FFD45EF95472B68C124C1B596B8AF850FDCB9D25EA6A61114BA6E0",
+  "compiled_readback": "DE917DD22B820300B145F77EF9916B4C7F5CEC4EC7E3D7C38BCAE7FAE7B5F5EF",
+  "provider_readback": "64F356A7E6E073D12E21278C5F51F59C7F78725C020852EB801A36FFC57AA416",
+  "providers": {
+    "archives": 144,
+    "members": [
+      {
+        "name": "regular",
+        "depot": "base\\gameplay\\gui\\world\\internet\\internet_content.questphase",
+        "provider": "archive/pc/content/basegame_4_gamedata.archive",
+        "file": "basegame_4_gamedata_regular.questphase",
+        "sha256": "F0674A134C251FDABD5BA92FA83216B610729A5A150B8BD3FE9AD74927A66BFC"
+      },
+      {
+        "name": "basejournal",
+        "depot": "base\\journal\\cooked_journal.journal",
+        "provider": "archive/pc/content/basegame_4_gamedata.archive",
+        "file": "basegame_4_gamedata_basejournal.journal",
+        "sha256": "36881E13EC32B63EA1D253496FF762A097634AC1A51A4391F9378BA36C3FE57E"
+      },
+      {
+        "name": "epilogue",
+        "depot": "ep1\\gameplay\\gui\\world\\internet\\internet_2_years_later\\internet_2_years_later.questphase",
+        "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+        "file": "ep1_2_gamedata_epilogue.questphase",
+        "sha256": "11BF2C2391AAD100ABDBE5533EC6E06A5CA34F583D87A9D5E34C66BBAD5CD3C5"
+      },
+      {
+        "name": "media",
+        "depot": "ep1\\quest\\bugfixing\\additional_content\\ep1_media_bugfixing.questphase",
+        "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+        "file": "ep1_2_gamedata_media.questphase",
+        "sha256": "6068410937BF4773F20A572455306D21295888633B7FC2ADA91391CE8286EE03"
+      },
+      {
+        "name": "epjournal",
+        "depot": "ep1\\journal\\cooked_journal.journal",
+        "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+        "file": "ep1_2_gamedata_epjournal.journal",
+        "sha256": "66C1DA56B776490428683832D86776BBF63A4A7B054E2925917B2F7C65C47D1C"
+      },
+      {
+        "name": "basejournal",
+        "depot": "base\\journal\\cooked_journal.journal",
+        "provider": "archive/pc/ep1/ep1_2_gamedata.archive",
+        "file": "ep1_2_gamedata_basejournal.journal",
+        "sha256": "EEACDD83B242429EB977F49AE967E71B5B812AE4455DD50CD1465825AEA38AE6"
+      }
+    ]
+  },
+  "home_address": "NETdir://ncity.pub",
+  "landing_pages": {
+    "NETdir://arasaka.corp": "ep1/internet_sites/internet_2_years_later/arasaka_website_after/01_core",
+    "NETdir://delamain.corp/about": "ep1/internet_sites/internet_2_years_later/delamain_website_after/01_about",
+    "NETdir://militech.corp": "ep1/internet_sites/internet_2_years_later/militech_website_after/00_home",
+    "NETdir://msm.eurodyne.corp/about": "ep1/internet_sites/internet_2_years_later/eurodyne_website_after/01_about",
+    "NETdir://ncinquirer.web/news": "ep1/internet_sites/internet_2_years_later/nc_inquirer_website_after/01_nc_news",
+    "NETdir://ncity.mayor.pub/home": "ep1/internet_sites/internet_2_years_later/nc_mayor_office_website_after/01_office1",
+    "NETdir://timetowakeup.web": "ep1/internet_sites/internet_2_years_later/bartmoss_collective_website_after/00_front_page",
+    "NETdir://zetatech.corp/about": "ep1/internet_sites/internet_2_years_later/zetatech_website_after/01_about"
+  },
+  "save": {
+    "slot": "AutoSave-8",
+    "sha256": "57EB5FB012CEF25D887A68E31644AD99AD4AF6EE1AC1200269EDC167CC673686",
+    "intro_state": [
+      2
+    ],
+    "accessed": 1,
+    "directory_state": "not serialized",
+    "landing_states": {
+      "ep1/internet_sites/internet_2_years_later/arasaka_website_after/01_core": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/delamain_website_after/01_about": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/militech_website_after/00_home": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/eurodyne_website_after/01_about": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/nc_inquirer_website_after/01_nc_news": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/nc_mayor_office_website_after/01_office1": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/bartmoss_collective_website_after/00_front_page": [
+        2
+      ],
+      "ep1/internet_sites/internet_2_years_later/zetatech_website_after/01_about": [
+        2
+      ]
+    }
+  },
+  "in_ending_control": "5CDB8EBA1BAA3FFC2351B8DBCB6B576C4B3B804B1CC2ABD6CF2FB0C832CC6743",
+  "fixture_cases": [
+    "H10 home on retained save",
+    "During the ending",
+    "Pre-ending even after reading",
+    "First read",
+    "Negative read flag",
+    "Open first article",
+    "Click Home after first read",
+    "Reopen computer after modeled reload",
+    "PostTowerFreeRoamActive outside eligibility",
+    "PTFRP0_DR13 outside eligibility",
+    "q307_done outside eligibility",
+    "q307_finished outside eligibility",
+    "q307_2079 outside eligibility",
+    "q307_main_game_killed outside eligibility",
+    "q307_ep1_killed outside eligibility",
+    "q307_active outside eligibility",
+    "q307_debug_reset outside eligibility",
+    "PTFRPA2_Finished outside eligibility",
+    "PTFRPA2_Fault outside eligibility",
+    "Unavailable released False",
+    "Unavailable manager False",
+    "Unavailable state False",
+    "Unavailable directory None",
+    "Unavailable directory NETdir://wrong.example",
+    "Keep native result ep1/internet_sites/ep1_home_page/02_q307",
+    "Keep native result None",
+    "Keep native result internet_sites/home/00_home",
+    "Keep native result ep1/internet_sites/ep1_home_page/00_home1",
+    "Keep native result modded/home",
+    "Keep native result page_not_found",
+    "NETdir://arasaka.corp",
+    "NETdir://delamain.corp/about",
+    "NETdir://militech.corp",
+    "NETdir://msm.eurodyne.corp/about",
+    "NETdir://ncinquirer.web/news",
+    "NETdir://ncity.mayor.pub/home",
+    "NETdir://timetowakeup.web",
+    "NETdir://zetatech.corp/about",
+    "Device-specific or external NETdir://atelier.pub",
+    "Device-specific or external NETdir://ezestates.web/for_rent/offers/watson/purchase",
+    "Device-specific or external NETdir://page_not_found",
+    "Device-specific or external ",
+    "Device-specific or external NETdir://private-computer"
+  ],
+  "gameplay": "Awaiting a visit to Net after installation."
+}

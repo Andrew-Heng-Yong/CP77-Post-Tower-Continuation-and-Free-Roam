@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "71C30B0DDB2CA677C2861165935FF8A30515634A72FBBE3B6C51D6D861EF3B20",
+  "changed": [
+    {
+      "path": "r6/scripts/PTFR_Consolidated/PTFR_Housing.reds",
+      "bytes": 81744,
+      "sha256": "88B51547AD46E01BCD125BC7F3A6F236E8AD20E23F486C5433797890941009A0"
+    }
+  ],
+  "package_files": 53,
+  "archive": "67269FF5DF5C99A621264BE25487D90B99784018ACA9EC72D04B0E056D5A28E9",
+  "archive_source": "C:\\Users\\Ayong\\Documents\\cp77 modding\\tower ws\\prealpha\\kerry_villa_walkin_20261124_02\\work\\package_01\\source",
+  "compile_proof": "9CD0BB3A15E4DCADE9ED14862F379D519885776A121603BA803C0370D62BFE07",
+  "registered_sources": 151,
+  "compiled_readback": "E80CACEC4103A3170A55DB56100B09DEAB067ED4654FC13682DA8896F552399A",
+  "decompiler_sha256": "CDCBED2E0C943322BBCBBAC4A9C62EF29ADC5620E4B0934F0D2A31A8282B5B62",
+  "door_evidence": "DA813C14483ACF3F15818750308C74B5F2694596FC5CE87AEE034F72A7173040",
+  "provider_readback": "3486707765C1A10C340A0AE4CBD27BB2FFDF7A8FE63FF20997CE679987278E7A",
+  "compiled_branch_fixtures": [
+    "AutoSave-10",
+    "AutoSave-13",
+    "ManualSave-10",
+    "ready defer and retry",
+    "released defer and retry",
+    "issued defer and retry",
+    "finished_quest defer and retry",
+    "friend defer and retry",
+    "streamed defer and retry",
+    "player defer and retry",
+    "replacer defer and retry",
+    "initialized defer and retry",
+    "logic_ready defer and retry",
+    "has_ps defer and retry",
+    "locked defer and retry",
+    "sealed defer and retry",
+    "busy defer and retry",
+    "powered defer and retry",
+    "distance defer and retry",
+    "controller open False, visible open False",
+    "controller open True, visible open False",
+    "controller open False, visible open True",
+    "relationship-only access",
+    "manual open persisted across modeled reload",
+    "manual close persisted across modeled reload"
+  ],
+  "gameplay": "PENDING"
+}

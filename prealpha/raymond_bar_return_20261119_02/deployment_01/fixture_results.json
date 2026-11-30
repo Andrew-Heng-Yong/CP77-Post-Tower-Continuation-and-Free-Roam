@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "cases": [
+    "round_trip",
+    "after_archive",
+    "after_script"
+  ],
+  "changed_paths": [
+    "archive/pc/mod/zzzz_PTFR_Combined.archive",
+    "r6/scripts/PTFR_Consolidated/PTFR_SideJobsS29.reds"
+  ],
+  "game_writes": 0,
+  "save_writes": 0
+}

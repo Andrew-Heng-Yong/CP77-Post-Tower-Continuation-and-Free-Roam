@@ -1,0 +1,48 @@
+{
+  "local_crash_time": "2026-11-24 14:04:51 America/Toronto",
+  "user_observation": "Walking in, no prompt selected",
+  "save": "AutoSave-10",
+  "captured_save_sha256": "8EAF1BB67126EED34D518A520DB1654482E10BE2BD78D7ECD58F8FE14DB9A33E",
+  "save_time": "14:04:20, 24.11.2026",
+  "save_position": {
+    "X": 222.2552947998047,
+    "Y": 1076.9923095703125,
+    "Z": 200.57154846191406
+  },
+  "save_listener": "1/64078/3 node 3",
+  "crash_observer": [
+    144,
+    1071,
+    204
+  ],
+  "trigger_geometry": {
+    "villa": {
+      "inside_xy": true,
+      "inside_z": true,
+      "horizontal_distance_to_edge_m": 22.03
+    },
+    "mirror": {
+      "inside_xy": false,
+      "inside_z": true,
+      "horizontal_distance_to_edge_m": 16.82
+    }
+  },
+  "distance_to_gate_devices_m": {
+    "stash": 30.51,
+    "wardrobe": 41.85
+  },
+  "dump_sha256": "E108B36DF0D66C33244BE5E22FBE320E618FDAF2FB075AEDF25F5493FAE5357D",
+  "exe_fault": "Cyberpunk2077.exe+0x6a4d20",
+  "unwound_job_labels": {
+    "0x5470d2": "UI/Anim/ApplyValuesPerGroup",
+    "0x546fbb": "UI/Anim/CalculateInterpolators"
+  },
+  "previous_gate_fault_match": true,
+  "upstream_job_differs": true,
+  "captured_scene_key_counts": {
+    "towercontinued\\housing_h1\\native\\kerry_services.scene": 3,
+    "towercontinued\\relationship_mirrors\\m20.scene": 0,
+    "dlc\\dlc6_apart\\scenes\\dlc6_apart_kerry_villa_interactions.scene": 0
+  },
+  "attribution": "The dump identifies UI animation scheduling. It does not identify a specific widget, prop, or source of the invalid state."
+}

@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "build": "build_02",
+  "package": [
+    {
+      "path": "archive/pc/mod/PTFR_ComputerAnywhere_Compat.archive",
+      "bytes": 12288,
+      "sha256": "11F07F658F7F2A42F5A358D0138FDB6BEF00E40A99F44B6122DB2A491FB31FD9"
+    },
+    {
+      "path": "archive/pc/mod/PTFR_ComputerAnywhere_Compat.archive.xl",
+      "bytes": 175,
+      "sha256": "E1161DAACDA13160CE3765874AA3CA7437E398D42816AE8CAA7055AA589647AF"
+    }
+  ],
+  "archive_checks": {
+    "archives": 146,
+    "member_matches": 8,
+    "xl_files_including_patch": 66,
+    "native_ids": 5,
+    "ep1_registrations": 836,
+    "bridge_id": 962
+  },
+  "structural": {
+    "wrapper_connections": 23,
+    "tablet_connections": 18,
+    "tablet_graphs": 3,
+    "retained_scene_paths": 2
+  },
+  "fixture_cases": [
+    "reported H10 save, authored delay, reload and native activation",
+    "leaving H10, re-entering and duplicate bootstrap during a running session",
+    "author reset, confirmed child exit, next separate H10 visit",
+    "existing deceptious_quest_23=-1",
+    "existing deceptious_quest_23=1",
+    "existing can_do_comp=1",
+    "existing can_do_comp=-1",
+    "existing PTFR_ComputerAnywhere_H10Claim=1",
+    "blocked #mq000_tr_vs_apartment",
+    "blocked $/03_night_city/#AnywhereComp_tr",
+    "blocked $/03_night_city/ne3/#AnywhereLogic/#AnywhereLogic_tr",
+    "blocked #deceptious_qc_23",
+    "blocked incoming",
+    "blocked entitlement",
+    "blocked journal",
+    "blocked in-ending",
+    "changed during delay #mq000_tr_vs_apartment",
+    "changed during delay $/03_night_city/#AnywhereComp_tr",
+    "changed during delay $/03_night_city/ne3/#AnywhereLogic/#AnywhereLogic_tr",
+    "changed during delay #deceptious_qc_23",
+    "changed during delay incoming",
+    "changed during delay deceptious_quest_23",
+    "changed during delay can_do_comp"
+  ],
+  "saved_evidence_sha256": "74A632885C20D03D5F3A47085CAB3E80FB22AD16FB83D47A40A62B35E8DF187F",
+  "gameplay": "pending"
+}

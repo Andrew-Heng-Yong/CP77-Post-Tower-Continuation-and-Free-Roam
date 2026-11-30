@@ -1,0 +1,137 @@
+{
+  "status": "VERIFIED_GATE_TEST",
+  "crash": {
+    "dump_sha256": "9FE0452C0999E4F0BDE14F78230421C1CA6D6D007DB870BF68F2A203B71BC599",
+    "fault": "Cyberpunk2077.exe+0x607005",
+    "thread": 12424,
+    "observer": [
+      211,
+      1074,
+      202
+    ],
+    "layer": "inkAdvertisementsLayer",
+    "object": "worlduiAdvertisementWidgetNodeInstanceWrapper",
+    "table_difference_bytes": 1,
+    "individual_advertisement": "world instance data absent from minidump",
+    "save_sha256": "45E53F9DCEF6C3D098D6329527AAB46ED16E9491FCA91A1697F5A5931DE210BE",
+    "player_report": "approaching the villa or front gate"
+  },
+  "package": {
+    "baseline": "ED02C104FB1F2164D0358EB70BC1BB1B12C5E0E9792492C7F51D0584743C16DF",
+    "archive": "B352CEF19095ABB484FF0BFA11C96DBCCA50F054B2DB62F6382356B04E1B73A2",
+    "old_owner": "44FB1941A911AA211AE8D237E93EE09B70158AAD9A30CB8E36FBF962F02156E4",
+    "new_owner": "F740DAB1BBFA775BF5AA5AB293E7F6E6FDAC7EE0EF59BF1511C59CA1826ADFBF",
+    "preserved": 1778,
+    "members": 1779,
+    "depot": "towercontinued\\housing_h1\\native\\kerry_visitor_owner.questphase"
+  },
+  "targets": {
+    "dlc6_apart_kerry_villa_apartment_scene_stash": {
+      "position": [
+        128.68074,
+        1097.39038,
+        203.863312
+      ],
+      "reference": "$/03_night_city/c_westbrook/north_oaks/loc_q108_kerrys_villa_prefabIKUFJJA/loc_q108_kerrys_villa_questdesign_prefab5U7U74A/#dlc6_apart_kerry_villa/dlc6_apart_kerry_villa_interactions_prefabZ56FNII/#dlc6_apart_kerry_villa_apartment_scene_stash",
+      "streaming_distance": 50
+    },
+    "dlc6_apart_kerry_invis_wardrobe": {
+      "position": [
+        124.149857,
+        1107.56165,
+        208.537308
+      ],
+      "reference": "$/03_night_city/c_westbrook/north_oaks/loc_q108_kerrys_villa_prefabIKUFJJA/loc_q108_kerrys_villa_questdesign_prefab5U7U74A/#dlc6_apart_kerry_villa/dlc6_apart_kerry_villa_interactions_prefabZ56FNII/#dlc6_apart_kerry_invis_wardrobe",
+      "streaming_distance": 50
+    }
+  },
+  "geometry": {
+    "radius_m": 32,
+    "entry_distances_m": {
+      "autosave": [
+        95.83,
+        103.07
+      ],
+      "09:45": [
+        84.92,
+        92.78
+      ],
+      "09:55": [
+        86.17,
+        94.08
+      ],
+      "12:30": [
+        85.6,
+        93.34
+      ]
+    },
+    "prompt_distances_m": {
+      "4": [
+        13.16,
+        11.6
+      ],
+      "47": [
+        8.83,
+        18.95
+      ],
+      "1616": [
+        14.87,
+        9.31
+      ],
+      "1739": [
+        11.81,
+        0.27
+      ]
+    },
+    "latest_at_native_boundary": {
+      "inside_xy": true,
+      "inside_z": true,
+      "horizontal_distance_to_edge_m": 0.47
+    }
+  },
+  "saved_listener": "1/64078/3 node 3",
+  "native_villa_listener": false,
+  "providers": {
+    "archives": 137,
+    "members": [
+      {
+        "label": "donor",
+        "depot": "base\\quest\\side_quests\\sq028\\phases\\sq028_kerrys_sms.questphase",
+        "archive": "basegame_4_gamedata.archive",
+        "sha256": "C66281507208AB595036DBF155D16A1BEF35BD267A8DD0D65C63A70053B97E79"
+      },
+      {
+        "label": "owner",
+        "depot": "towercontinued\\housing_h1\\native\\kerry_visitor_owner.questphase",
+        "archive": "zzzz_PTFR_Combined.archive",
+        "sha256": "44FB1941A911AA211AE8D237E93EE09B70158AAD9A30CB8E36FBF962F02156E4"
+      },
+      {
+        "label": "scene",
+        "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+        "archive": "zzzz_PTFR_Combined.archive",
+        "sha256": "8824520DFB6D8BFF508C2F6F0C2CEA3157BD853C6F3360E7C2459809D43C9A6A"
+      },
+      {
+        "label": "sector",
+        "depot": "base\\worlds\\03_night_city\\_compiled\\default\\quest_a0d9d95e675f2f21.streamingsector",
+        "archive": "basegame_3_nightcity.archive",
+        "sha256": "35C96AB359513513493F3EE01D33F74B34B79E834036C71145BE72CE7B219D3B"
+      },
+      {
+        "label": "stash",
+        "depot": "base\\gameplay\\devices\\stash\\invisiblescenestash.ent",
+        "archive": "basegame_3_nightcity.archive",
+        "sha256": "AEA5C95E9B79CC6B8FD168461875CE20095ABF6BA083DF86745E5749458CA08D"
+      },
+      {
+        "label": "wardrobe",
+        "depot": "base\\gameplay\\devices\\wardrobe\\wardrobe.ent",
+        "archive": "basegame_3_nightcity.archive",
+        "sha256": "91BBDE3FB7B14F2C7C6A6A28590D8821C9B0EC85EC5931A0F6ADD9A73B99DF93"
+      }
+    ]
+  },
+  "same_scene_and_exit": true,
+  "live_result": "pending"
+}

@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "baseline_manifest": "27174ADD146EEF9E67BBAD9556D525EA94429426A307C6CEA9EEE3DB0509E5EA",
+  "changed": [
+    {
+      "path": "archive/pc/mod/zzzz_PTFR_Combined.archive",
+      "bytes": 15106048,
+      "sha256": "D660E1D7D987355DD17C2337C7D739C391904A3C409A189FA1739D6800336892"
+    }
+  ],
+  "packed": {
+    "archive": "D660E1D7D987355DD17C2337C7D739C391904A3C409A189FA1739D6800336892",
+    "members": 1780,
+    "unchanged_members": 1779,
+    "changes": {
+      "kerry": {
+        "depot": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+        "before": "B8B905E7729126D9449048E222281DA7C5029EB3B9C94E638C8CF0219815F5C0",
+        "after": "AAC44AF49167474CFA3C8EDDB844270B4BDD83B839DE2ED9027D3AFA923B7B29"
+      }
+    }
+  },
+  "disabled_entry_props": [
+    "shower",
+    "coffee_mug",
+    "guitar",
+    "guitar_pick"
+  ],
+  "provider_inventory_sha256": "09346ABB92922A2483B75CF84E21EDE868BC09166E64DD5254DF0BEB2EBE021E",
+  "archives_scanned": 142,
+  "scene_nodes": 44,
+  "reachable_nodes": 41,
+  "entry_radius_m": 32,
+  "interaction_cycles": {
+    "seat": [
+      4,
+      8,
+      10,
+      33,
+      40,
+      504,
+      4
+    ],
+    "shower": [
+      47,
+      51,
+      172,
+      193,
+      202,
+      179,
+      61,
+      47
+    ],
+    "bedroom_seat": [
+      1616,
+      1618,
+      1624,
+      1626,
+      1632,
+      1634,
+      1616
+    ],
+    "wardrobe": [
+      1739,
+      1737,
+      1741,
+      1735,
+      1739
+    ]
+  },
+  "gameplay": "PENDING"
+}

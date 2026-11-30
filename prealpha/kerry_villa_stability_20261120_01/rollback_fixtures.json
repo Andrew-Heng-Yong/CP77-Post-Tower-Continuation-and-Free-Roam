@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "candidate": "ED02C104FB1F2164D0358EB70BC1BB1B12C5E0E9792492C7F51D0584743C16DF",
+  "baseline": "4C1F5055345F6B0F5E69AA01AEE45039E89D8B161B8D43C31045CCA7115D10CB",
+  "cases": [
+    "install and restore",
+    "interrupted verification",
+    "refuse changed live archive"
+  ]
+}

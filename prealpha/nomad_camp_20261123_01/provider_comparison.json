@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "archives": 142,
+  "matching_original_members": 193,
+  "private_addition": {
+    "label": "owner",
+    "depot": "towercontinued\\nomad_camp\\relocated_services.questphase",
+    "archive": "zzzz_PTFR_Combined.archive",
+    "sha256": "3CC671BF130845C0DD5623C6937259D98863AF32FC3D6A9AA6C5F05BE78D1A52",
+    "matches": []
+  },
+  "preserved_after_first_recovery": true,
+  "fixtures": [
+    "same records in different orders",
+    "missing provider",
+    "changed member bytes",
+    "duplicate provider"
+  ],
+  "comparison_source_sha256": "F59FF22751E1EDE179844AD79A824524DDC4D4236BFAB5A15E7C0D9F173E5DE1",
+  "stage_capture_sha256": "528611F8D474970A4B28FAACFE889551F28EE379D658413ABFD6ADCC94F135A6"
+}

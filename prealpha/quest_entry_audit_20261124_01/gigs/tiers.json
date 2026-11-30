@@ -1,0 +1,977 @@
+{
+  "sts_bls_ina_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\bls_tier2_native.questphase",
+      "writer": 5,
+      "threshold": [
+        {
+          "fact": "bls_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 2
+        }
+      ],
+      "request": [
+        "PTFRU9_bls_TierRequest"
+      ]
+    }
+  ],
+  "sts_bls_ina_tier_3_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\bls_tier5_native.questphase",
+      "writer": 68,
+      "threshold": [
+        {
+          "fact": "bls_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_bls_TierRequest"
+      ]
+    }
+  ],
+  "sts_bls_ina_tier_3_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\bls_tier7_native.questphase",
+      "writer": 67,
+      "threshold": [
+        {
+          "fact": "bls_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 7
+        }
+      ],
+      "request": [
+        "PTFRU9_bls_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_dtn_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier1_native.questphase",
+      "writer": 5,
+      "threshold": [
+        {
+          "fact": "cct_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 1
+        }
+      ],
+      "request": [
+        "PTFRU9_cct_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_cpz_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier1_native.questphase",
+      "writer": 9,
+      "threshold": [
+        {
+          "fact": "cct_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 1
+        }
+      ],
+      "request": [
+        "PTFRU9_cct_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_dtn_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier3_native.questphase",
+      "writer": 6,
+      "threshold": [
+        {
+          "fact": "cct_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 3
+        }
+      ],
+      "request": [
+        "PTFRU9_cct_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_cpz_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier3_native.questphase",
+      "writer": 10,
+      "threshold": [
+        {
+          "fact": "cct_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 3
+        }
+      ],
+      "request": [
+        "PTFRU9_cct_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_dtn_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier5_native.questphase",
+      "writer": 7,
+      "threshold": [
+        {
+          "fact": "cct_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_cct_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_cpz_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\cct_tier5_native.questphase",
+      "writer": 11,
+      "threshold": [
+        {
+          "fact": "cct_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_cct_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_gle_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier10_native.questphase",
+      "writer": 6,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 10
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_rey_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier10_native.questphase",
+      "writer": 10,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 10
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_spr_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier10_native.questphase",
+      "writer": 14,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 10
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_gle_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier11_native.questphase",
+      "writer": 7,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 11
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_rey_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier11_native.questphase",
+      "writer": 11,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 11
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_spr_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier11_native.questphase",
+      "writer": 15,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 11
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_gle_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier4_native.questphase",
+      "writer": 62,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 4
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_rey_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier4_native.questphase",
+      "writer": 63,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 4
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_spr_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier4_native.questphase",
+      "writer": 64,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 4
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_gle_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier7_native.questphase",
+      "writer": 5,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 7
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_rey_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier7_native.questphase",
+      "writer": 9,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 7
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_hey_spr_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\hey_tier7_native.questphase",
+      "writer": 13,
+      "threshold": [
+        {
+          "fact": "hey_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 7
+        }
+      ],
+      "request": [
+        "PTFRU9_hey_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_arr_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier10_native.questphase",
+      "writer": 7,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 10
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_rcr_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier10_native.questphase",
+      "writer": 47,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 10
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_arr_tier_2_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier3_native.questphase",
+      "writer": 67,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 3
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_rcr_tier_2_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier3_native.questphase",
+      "writer": 68,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 3
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_arr_tier_2_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier6_native.questphase",
+      "writer": 72,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 6
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_rcr_tier_2_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier6_native.questphase",
+      "writer": 73,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 6
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_arr_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier8_native.questphase",
+      "writer": 6,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_std_rcr_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\std_tier8_native.questphase",
+      "writer": 46,
+      "threshold": [
+        {
+          "fact": "std_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_std_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_1_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier11_native.questphase",
+      "writer": 162,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 11
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_1_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier11_native.questphase",
+      "writer": 163,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 11
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_1_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier11_native.questphase",
+      "writer": 164,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 11
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_2_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier13_native.questphase",
+      "writer": 155,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 13
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_2_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier13_native.questphase",
+      "writer": 156,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 13
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_2_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier13_native.questphase",
+      "writer": 157,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 13
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_2_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier15_native.questphase",
+      "writer": 171,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 15
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_2_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier15_native.questphase",
+      "writer": 172,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 15
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_2_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier15_native.questphase",
+      "writer": 173,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 15
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_3_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier17_native.questphase",
+      "writer": 182,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 17
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_3_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier17_native.questphase",
+      "writer": 183,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 17
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_3_1": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier17_native.questphase",
+      "writer": 184,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 17
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_3_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier19_native.questphase",
+      "writer": 186,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 19
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_3_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier19_native.questphase",
+      "writer": 187,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 19
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_3_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier19_native.questphase",
+      "writer": 188,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 19
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier5_native.questphase",
+      "writer": 196,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier5_native.questphase",
+      "writer": 197,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier5_native.questphase",
+      "writer": 198,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_kab_tier_1_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier8_native_alias1.questphase",
+      "writer": 151,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_lch_tier_1_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier8_native_alias1.questphase",
+      "writer": 152,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wat_nid_tier_1_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wat_tier8_native_alias1.questphase",
+      "writer": 153,
+      "threshold": [
+        {
+          "fact": "wat_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_wat_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_hil_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier2_native.questphase",
+      "writer": 76,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 2
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_jpn_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier2_native.questphase",
+      "writer": 77,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 2
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "ma_wbr_nok_tier_1_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier2_native.questphase",
+      "writer": 78,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 2
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_hil_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier5_native.questphase",
+      "writer": 64,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_jpn_tier_2": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier5_native.questphase",
+      "writer": 67,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 5
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_hil_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier7_native.questphase",
+      "writer": 65,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 7
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_jpn_tier_3": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier7_native.questphase",
+      "writer": 68,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 7
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_hil_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier8_native.questphase",
+      "writer": 66,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_wbr_jpn_tier_4": [
+    {
+      "depot": "towercontinued\\native_gigs_u9\\wbr_tier8_native.questphase",
+      "writer": 69,
+      "threshold": [
+        {
+          "fact": "wbr_sts_counter",
+          "op": "GreaterOrEqual",
+          "value": 8
+        }
+      ],
+      "request": [
+        "PTFRU9_wbr_TierRequest"
+      ]
+    }
+  ],
+  "sts_cct_dtn_tier_1": [],
+  "sts_bls_ina_tier_3": [],
+  "sts_hey_gle_tier_1_1": [],
+  "sts_hey_gle_tier_1": [],
+  "sts_hey_spr_tier_1_1": [],
+  "sts_hey_spr_tier_1": [],
+  "sts_std_arr_tier_2": [],
+  "sts_wat_nid_tier_1_1": [],
+  "sts_wat_nid_tier_1": [],
+  "sts_wat_kab_tier_1_1": [],
+  "sts_wat_kab_tier_1": [],
+  "sts_wat_kab_tier_2": [],
+  "sts_wat_lch_tier_3": [],
+  "sts_wat_lch_tier_1_1": [],
+  "sts_wat_lch_tier_1": [],
+  "sts_hey_rey_tier_1_1": [],
+  "sts_hey_rey_tier_1": [],
+  "sts_bls_ina_tier_1": [],
+  "sts_pac_cvi_tier_1": [],
+  "sts_std_rcr_tier_2": [],
+  "sts_std_arr_tier_1": [],
+  "sts_wat_kab_tier_3": [],
+  "sts_wat_nid_tier_3": [],
+  "sts_wat_lch_tier_2": [],
+  "sts_wbr_jpn_tier_1_1": [],
+  "sts_wbr_jpn_tier_1": [],
+  "sts_ep1_tier_2": [],
+  "sts_wbr_hil_tier_1_1": [],
+  "sts_wbr_hil_tier_1": [],
+  "PTFRU9_EP1Tier3_Ready": [],
+  "sts_wat_nid_tier_2": []
+}

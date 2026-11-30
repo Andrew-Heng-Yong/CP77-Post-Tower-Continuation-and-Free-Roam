@@ -1,0 +1,17 @@
+# Idle Anywhere on the restored H10 apartment
+
+On 25 November 2026 the player requested installation of the downloaded Idle Anywhere 2.4.1 and approved a separate H10 compatibility add-on. The author archive, ArchiveXL registration and TweakXL food definitions were installed. The elevator script was already present through Computer Anywhere and matched the ZIP byte for byte. Both mods ship identical definitions for the distance tester and identical bytes for its entity. The 20 ArchiveXL references and seven prop templates resolve on this installation. [Download receipt](installed.json) · [Package checks](verification.json) · [Author’s mod page](https://www.nexusmods.com/cyberpunk2077/mods/8038)
+
+## Post-Tower activation
+
+Deceptious Quest Core calls its fifth slot from the original H10 apartment quest. That quest’s parent ends during The Tower. Quest Core checks for the player inside `#deceptious_qc_05`. The idle download supplies `#AnywhereIdle_tr`, whose trigger volume matches the installed radial menu trigger. AutoSave-8 records a succeeded Tower journal, access to H10 and a zero idle registration. Its event table has no saved wait for the original apartment entry, slot 05 trigger or a descendant of the idle controller. AutoSave-13 provides an in-ending control. [Read-only save observations](work/saved.json)
+
+The optional add-on registers one private H10 entry phase under the expansion root. It waits for genuine post-Tower free roam, restored H10 access, the original apartment conditions, the installed mod markers and the author’s one-second delay. After rechecking the conditions it calls the installed author phase directly. Slot 05 and its two nested branches have no prefab leases. The apartment prefab request belongs to the old H10 parent. The add-on uses the restored apartment trigger and supplies no prefab requests of its own.
+
+The author’s controller owns registration, the radial and legacy scenes, readiness, and reset. The add-on sets one private claim. It yields to an existing idle registration, active use flag, pending reset or the original Quest Core trigger. After its own controller exits normally, a new visit can activate it again. With the installed archive order, Idle Anywhere supplies slot 05 ahead of Quest Core’s placeholder. [Archive load order](https://github.com/CDPR-Modding-Documentation/Cyberpunk-Modding-Docs/blob/main/for-mod-users/users-modding-cyberpunk-2077/load-order.md)
+
+## Verification
+
+The packed entry passed 31 offline cases covering arrival, conditions changing during the delay, an already active portable computer, reset, re-entry and duplicate ownership. The installed radial scene listens for the four action selections for smoking, alcohol, soda and food. The add-on’s phase ID is unique among 837 expansion-root registrations and five native nodes. Four download recovery cases and five add-on recovery cases passed. [Activation checks](h10_verification.json) · [Add-on recovery checks](h10_rollback_fixtures.json)
+
+The closed-game installation verified both add-on files, the 53 managed Tower files, 841 other files and links, and all 553 save files. The player has confirmed Computer Anywhere. Idle Anywhere’s first post-Tower visit and animations await an in-game observation. To check, enter V’s H10 apartment, stand still with empty hands, and use the bottom slot of the weapon wheel. [Add-on installation receipt](h10_installed.json)

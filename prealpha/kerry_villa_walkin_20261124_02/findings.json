@@ -1,0 +1,25 @@
+{
+  "status": "MATCHED_PRIVATE_VILLA_PLAYER_LIPSYNC",
+  "report": "Cyberpunk2077-20261124-142819-25480-31012",
+  "local_time": "2026-11-24 14:28:19 America/Toronto",
+  "baseline_manifest_sha256": "74521DCD370D7A90C33D5F4768308C6D051D0B6A51A583B3E38118718A987BA5",
+  "save": "AutoSave-10",
+  "save_sha256": "8EAF1BB67126EED34D518A520DB1654482E10BE2BD78D7ECD58F8FE14DB9A33E",
+  "dump_sha256": "11E1343205A77630663CDE70B2C1B7649813A5338A4FBF5EA200A385A5928B06",
+  "fault": "Cyberpunk2077.exe+0x220bc2e",
+  "scene": "towercontinued\\housing_h1\\native\\kerry_services.scene",
+  "scene_sha256_at_crash": "AAC44AF49167474CFA3C8EDDB844270B4BDD83B839DE2ED9027D3AFA923B7B29",
+  "player_actor_id": 2,
+  "resource_kind": 7,
+  "requested_slot": 1,
+  "live_slots": 1,
+  "live_capacity": 1,
+  "observer": [
+    148,
+    1072,
+    204
+  ],
+  "distance_to_previous_observer_m": 4.12,
+  "distance_to_stash_m": 31.9,
+  "previous_fault": "Cyberpunk2077.exe+0x6a4d20"
+}

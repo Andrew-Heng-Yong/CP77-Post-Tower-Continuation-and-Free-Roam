@@ -1,0 +1,87 @@
+{
+  "status": "PACKED_RANGE_VERIFIED",
+  "candidate": "ED02C104FB1F2164D0358EB70BC1BB1B12C5E0E9792492C7F51D0584743C16DF",
+  "before": "4C1F5055345F6B0F5E69AA01AEE45039E89D8B161B8D43C31045CCA7115D10CB",
+  "existing_members_preserved": 1776,
+  "candidate_members": 1779,
+  "save_sha256": "45E53F9DCEF6C3D098D6329527AAB46ED16E9491FCA91A1697F5A5931DE210BE",
+  "crash": {
+    "thread": 26616,
+    "fault": "Cyberpunk2077.exe+0xb0c78a",
+    "report_sha256": "FD40D925F473B022B7F3837E2BE723E30334F0BD6BDBB9CD289729E09C317DC6",
+    "entity_status": "Uninitializing",
+    "template": "base\\gameplay\\loot\\shard_cases\\shard_case_container.ent",
+    "entity_type": "gameContainerObjectSingleItem",
+    "appearance": "shard_case_container_neokitsch_c",
+    "item": "Items.generic_kerry_negative_review_1_shard",
+    "global_id": "8774094472838342647",
+    "world_position": [
+      164.38136291503906,
+      1061.7921142578125,
+      207.49986267089844
+    ],
+    "last_observer": [
+      125,
+      1094,
+      204
+    ],
+    "attachments": 6,
+    "attachment_index": 1,
+    "aligned_neighbour_type": "entHardAttachment",
+    "dispatch_table_difference_bytes": 4
+  },
+  "distance_at_crash": 50.995,
+  "old_range": 50,
+  "new_case_range": 110,
+  "placements": 18,
+  "range_min": 90,
+  "range_max": 130,
+  "sectors": [
+    {
+      "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_1_17_3_0.streamingsector",
+      "source": "95D51E57D31D56AB6B035EB9164AE16DC66F6018EFC86D8D99E682428A3E9154",
+      "packed": "51D2067597CCE7745870FF6F7C96796122E0941ACAB4C46C22AC10BD63BF099D",
+      "instances": 222,
+      "edits": 3,
+      "unchanged_auxiliary_buffers": 16
+    },
+    {
+      "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_2_16_3_0.streamingsector",
+      "source": "B16A0C09C75C868321A50A1243BFFA7704CF4246CCE612CA248C761AB205AD60",
+      "packed": "66BC85E53AF1CF66A8A4642A1FA2F53052B474C4F49205FB59ECA863C246FE5C",
+      "instances": 776,
+      "edits": 9,
+      "unchanged_auxiliary_buffers": 23
+    },
+    {
+      "depot": "base\\worlds\\03_night_city\\_compiled\\default\\exterior_2_17_3_0.streamingsector",
+      "source": "5887E2DF22245BC9D80DC9F461319A19F93DFA51725ED35D9BBD39CC55381B50",
+      "packed": "CF28B6AAC7E40D316310A006E1845791A9B54DCCC6C24BF92B6D1DC589C21BF7",
+      "instances": 885,
+      "edits": 6,
+      "unchanged_auxiliary_buffers": 16
+    }
+  ],
+  "property_corners_tested": 20,
+  "complete_root_equality_after_range_substitution": true,
+  "original_placement_ids": [
+    "15861848226710352153",
+    "2760753078159362962",
+    "2336064711321097679",
+    "8774094472838342647",
+    "13262201535760922370",
+    "12948052628953726934",
+    "1393323403015720180",
+    "1841175128690155957",
+    "3423853059226707040",
+    "12240578989321097478",
+    "11008958763886583309",
+    "12214009443487480824",
+    "11306860492592684479",
+    "5381133294021541172",
+    "12921730925740010189",
+    "15407157012843389641",
+    "8939040171561206736",
+    "2562088519656222563"
+  ]
+}

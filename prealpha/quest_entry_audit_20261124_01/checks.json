@@ -1,0 +1,348 @@
+{
+  "installed_manifest": "5D1BC5CE517A7810310BF7FC8C7FC064F98BFC0852ECAF73B14D0B3CA6FF451E",
+  "selection": "EFD36CE09340E85FB2E8FD870C07DB9FB139A0697588F6363AE50FCD1DCE1735",
+  "selected": 160,
+  "separate_scope": [
+    "ue_metro_start",
+    "mq043_cyberpsychos",
+    "mq056_race_replay",
+    "sq_cyberpsychos_regina",
+    "badlands_reward",
+    "city_center_reward",
+    "heywood_reward",
+    "santo_domingo_reward",
+    "watson_reward",
+    "westbrook_reward",
+    "archer_bandit",
+    "courier_intro_journal",
+    "courier_outro_dock",
+    "courier_test",
+    "combat_zone_reward"
+  ],
+  "activity_families": {
+    "ncpd_scanner_n1": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\ncpd_scanner_n1\\build\\n1_01\\build.json",
+          "manifest_sha256": "4A5490C9F5F1AC4997BBC308EF2BC0FB6C77F7376ED6CCECDC6A1C6762764EAC",
+          "matched": 4,
+          "total": 4
+        }
+      ],
+      "registrations": [
+        "towercontinued\\ncpd_scanner_n1\\ma_wat_lch_01.questphase",
+        "towercontinued\\ncpd_scanner_n1\\ma_wat_lch_02.questphase",
+        "towercontinued\\ncpd_scanner_n1\\ma_wat_lch_03.questphase",
+        "towercontinued\\ncpd_scanner_n1\\support.questphase"
+      ],
+      "roots_with_saved_handler": 4
+    },
+    "ncpd_scanners_n2": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\ncpd_scanners_n2\\build\\n2_04\\build.json",
+          "manifest_sha256": "F5E30D70496EE8039B001A13B67F57204D75F0D7757960B4CE29DFC601D4818F",
+          "matched": 153,
+          "total": 154
+        },
+        {
+          "source": "prealpha\\ncpd_scanners_n2\\build\\n2_05\\build.json",
+          "manifest_sha256": "DE4A625A6EE5158D5DEB17B4E0A61229F012566D64207680BC302AA8C17EF4AF",
+          "matched": 154,
+          "total": 154
+        }
+      ],
+      "registrations": [
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_16.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_17.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_19.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_20.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_21.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_18.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_23.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_11.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_16.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se5_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_cpz_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_cpz_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_cpz_10.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_cpz_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_cpz_16.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_cpz_17.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_dtn_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_dtn_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_dtn_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_dtn_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_dtn_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_cct_dtn_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_11.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_gle_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_rey_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_rey_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_rey_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_rey_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_rey_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_rey_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_spr_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_spr_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_spr_10.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_spr_11.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_hey_spr_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_10.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_11.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_cvi_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_wwd_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_wwd_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_wwd_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_wwd_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_pac_wwd_08.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_08.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_10.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_11.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_arr_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_08.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_10.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_16.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_17.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_std_rcr_18.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_bls_ina_se1_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_05_id1.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_kab_16.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_11.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_08.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_lch_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_08.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_10.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_14.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_19.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_20.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_23.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_26.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_27.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wat_nid_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_hil_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_hil_02.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_hil_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_hil_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_hil_05.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_hil_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_06.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_07.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_08.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_09.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_12.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_13.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_15.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_16.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_19.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_jpn_20.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_nok_01.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_nok_03.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_nok_04.questphase",
+        "towercontinued\\ncpd_scanners_n2\\ma_wbr_nok_05.questphase"
+      ],
+      "roots_with_saved_handler": 154
+    },
+    "ncpd_repair_n21": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\ncpd_repair_n21\\build\\n21_01\\build.json",
+          "manifest_sha256": "9D04D0B257FF92A0A8318CBF6F2138CCE50F718607373A2E6078136446FBECE4",
+          "matched": 6,
+          "total": 6
+        }
+      ],
+      "registrations": [
+        "towercontinued\\ncpd_repair_n21\\ma_cct_cpz_16.questphase",
+        "towercontinued\\ncpd_repair_n21\\ma_std_rcr_07.questphase",
+        "towercontinued\\ncpd_repair_n21\\ma_wbr_hil_02.questphase",
+        "towercontinued\\ncpd_repair_n21\\ma_wbr_hil_03.questphase",
+        "towercontinued\\ncpd_repair_n21\\ma_wbr_hil_04.questphase",
+        "towercontinued\\ncpd_repair_n21\\ma_wbr_nok_05.questphase"
+      ],
+      "roots_with_saved_handler": 6
+    },
+    "cyberpsycho_p1": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\cyberpsycho_p1\\build\\p1_04\\build.json",
+          "manifest_sha256": "9DC48DED76885C85EB6DC44F56C00E328743BDBFBB20D246AF05B752A58F2962",
+          "matched": 0,
+          "total": 20
+        },
+        {
+          "source": "prealpha\\cyberpsycho_p1\\build\\p1_05\\build.json",
+          "manifest_sha256": "30CCFB25AFAAB8629EB0F743E77ED0C20B6683C50C53C0B18E1E62884FD63047",
+          "matched": 2,
+          "total": 20
+        },
+        {
+          "source": "prealpha\\cyberpsycho_p1\\build\\p1_06\\build.json",
+          "manifest_sha256": "08DC7BA3A1C5FA5206DEAA4DB5B6E8AAE0EA70E938A17A07345A3A85F8059233",
+          "matched": 3,
+          "total": 20
+        },
+        {
+          "source": "prealpha\\cyberpsycho_p1\\build\\p1_07\\build.json",
+          "manifest_sha256": "105F80B28823891695D315B5322ABC98AD7E982780B20DEBF826CB9B3BE616E8",
+          "matched": 20,
+          "total": 20
+        }
+      ],
+      "registrations": [
+        "towercontinued\\cyberpsycho_p1\\ma_bls_ina_se1_07.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_bls_ina_se1_08.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_bls_ina_se1_22.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_cct_dtn_03.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_cct_dtn_07.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_hey_spr_04.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_hey_spr_06.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_pac_cvi_08.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_pac_cvi_15.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_std_arr_06.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_std_rcr_11.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_wat_kab_02.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_wat_kab_08.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_wat_lch_06.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_wat_nid_15.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_wat_nid_22.questphase",
+        "towercontinued\\cyberpsycho_p1\\ma_wat_nid_03.questphase",
+        "towercontinued\\cyberpsycho_p1\\report.questphase",
+        "towercontinued\\cyberpsycho_p1\\reward.questphase",
+        "towercontinued\\cyberpsycho_p1\\test_only.questphase"
+      ],
+      "roots_with_saved_handler": 20
+    },
+    "courier_c1": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\courier_c1\\build\\c1_01\\build.json",
+          "manifest_sha256": "689C6E1058CBB51C254BB8748074A982B02D527DD38568007FFE58508990DC7F",
+          "matched": 2,
+          "total": 2
+        },
+        {
+          "source": "prealpha\\courier_c1\\build\\c1_02\\build.json",
+          "manifest_sha256": "9B288F31B94437FCF23D10F7996E101FDEEE5274036B196C1E014AEF1A0ED6B7",
+          "matched": 2,
+          "total": 2
+        }
+      ],
+      "registrations": [
+        "towercontinued\\courier_c1\\support.questphase",
+        "towercontinued\\courier_c1\\courier.questphase"
+      ],
+      "roots_with_saved_handler": 2
+    },
+    "races_r1": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\races_r1\\build\\r1_01\\build.json",
+          "manifest_sha256": "864A40BDE6F27A44DFCFFE4DF6AE443EE9BABA97654B473C4DE27D4F6498882C",
+          "matched": 3,
+          "total": 3
+        }
+      ],
+      "registrations": [
+        "towercontinued\\races_r1\\boot.questphase"
+      ],
+      "roots_with_saved_handler": 1
+    },
+    "airdrop_d1": {
+      "donor_comparisons": [
+        {
+          "source": "prealpha\\airdrop_d1\\build\\d1_02\\build.json",
+          "manifest_sha256": "E8CA7D65ADB25650DF99FEA2555A8A0462B2EC60FB577C4693BE44B2BB5C07BC",
+          "matched": 2,
+          "total": 2
+        }
+      ],
+      "registrations": [
+        "towercontinued\\airdrop_d1\\boot.questphase"
+      ],
+      "roots_with_saved_handler": 0
+    }
+  },
+  "private_graph_files": 703,
+  "embedded_and_root_graphs": 1478,
+  "registrations_traversed": 576,
+  "matched_phase_targets_outside_decoded_set": 455,
+  "matched_providers_for_those_targets": 461,
+  "missing_phase_depots": [],
+  "missing_named_gameplay_inputs": [],
+  "native_cut_destination_is_control_signal": true,
+  "current_xl_files": 61,
+  "root_registrations_in_log": 835,
+  "current_archives": 142,
+  "managed_members": 1780,
+  "live_session_started": false,
+  "game_writes": 0,
+  "save_writes": 0
+}
